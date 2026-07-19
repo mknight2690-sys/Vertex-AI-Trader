@@ -1,0 +1,18 @@
+{
+  "days": [
+    {
+      "date": "2026-07-19",
+      "timestamp_est": "2026-07-19T08:27:46.522560-04:00",
+      "equity": 37.7945,
+      "sliding_pnl": 0.5739,
+      "realized_today": -1.6277,
+      "unrealized": 2.2016,
+      "closed_count": 9,
+      "open_count": 8,
+      "trades_today": 9,
+      "lessons": 17,
+      "peak_equity": 40.0
+    }
+  ],
+  "baseline_taken": true
+}

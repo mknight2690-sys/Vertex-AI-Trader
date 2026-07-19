@@ -1,0 +1,108 @@
+{
+  "mode": "perfect_offline_params_only",
+  "note": "Offline engine identical to $880.74 discovery; no live learning. Demo not touched.",
+  "params_label_final_equity": 880.74,
+  "params": {
+    "strategy": "mean_reversion",
+    "sma_period": 20,
+    "atr_period": 14,
+    "cooldown_bars": 0,
+    "base_size_pct": 12.34648807798219,
+    "leverage_scale": 4.959229046689101,
+    "max_leverage": 10,
+    "max_notional_per_trade": 133.8763460917708,
+    "sl_atr_mult": 1.1751264138474125,
+    "tp_atr_mult": 3.5687211549978013,
+    "min_volume_ratio": 1.1034869211738751,
+    "fee_rate": 0.0007156541724081106,
+    "max_open_trades": 8,
+    "max_new_per_bar": 1,
+    "min_momentum_pct": 1.6414824240140438,
+    "seed": 775053407,
+    "mean_reversion_threshold": 1.9895962376736203
+  },
+  "full_90d_from_40": {
+    "final_equity": 880.74,
+    "return_pct": 2101.85,
+    "total_trades": 783,
+    "min_equity": 15.18,
+    "max_equity": 951.68
+  },
+  "fresh_40_each_month": [
+    {
+      "month_index": 1,
+      "label": "month_1",
+      "note": "oldest=1 ... newest=3",
+      "assets": 434,
+      "bars": 720,
+      "final_equity": 29.58,
+      "gain_usd": -10.42,
+      "return_pct": -26.04,
+      "total_trades": 221,
+      "win_rate": 0.2624,
+      "min_equity": 16.06,
+      "max_equity": 73.48,
+      "target_met_120": false
+    },
+    {
+      "month_index": 2,
+      "label": "month_2",
+      "note": "oldest=1 ... newest=3",
+      "assets": 459,
+      "bars": 721,
+      "final_equity": 18.6,
+      "gain_usd": -21.4,
+      "return_pct": -53.49,
+      "total_trades": 372,
+      "win_rate": 0.2581,
+      "min_equity": 7.28,
+      "max_equity": 42.38,
+      "target_met_120": false
+    },
+    {
+      "month_index": 3,
+      "label": "month_3",
+      "note": "oldest=1 ... newest=3",
+      "assets": 481,
+      "bars": 721,
+      "final_equity": 103.47,
+      "gain_usd": 63.47,
+      "return_pct": 158.67,
+      "total_trades": 321,
+      "win_rate": 0.2866,
+      "min_equity": 21.01,
+      "max_equity": 257.69,
+      "target_met_120": false
+    }
+  ],
+  "average_monthly_end_equity_fresh_40": 50.55,
+  "average_monthly_gain_usd_fresh_40": 10.55,
+  "average_monthly_return_pct_fresh_40": 26.38,
+  "compounded_carry_path": [
+    {
+      "month": 1,
+      "equity_before": 40.0,
+      "equity_after": 29.58,
+      "trades": 221,
+      "min_equity": 16.06,
+      "max_equity": 73.48
+    },
+    {
+      "month": 2,
+      "equity_before": 29.58,
+      "equity_after": 18.75,
+      "trades": 372,
+      "min_equity": 7.41,
+      "max_equity": 30.66
+    },
+    {
+      "month": 3,
+      "equity_before": 18.75,
+      "equity_after": 10.27,
+      "trades": 324,
+      "min_equity": 0.59,
+      "max_equity": 58.18
+    }
+  ],
+  "compounded_end_equity": 10.27
+}

@@ -1,0 +1,3 @@
+data/candle_cache_3m.pkl filter=lfs diff=lfs merge=lfs -text
+data/candle_cache_1m_30d.pkl filter=lfs diff=lfs merge=lfs -text
+data/candle_cache.pkl filter=lfs diff=lfs merge=lfs -text

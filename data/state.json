@@ -1,0 +1,4181 @@
+{
+  "started_at": 1784453780.1292741,
+  "cycles": 367,
+  "research_notes": [],
+  "trades": [
+    {
+      "action": "open",
+      "instId": "SKL-USDT",
+      "side": "buy",
+      "ok": true,
+      "ts": 1784458119.7788231,
+      "response": {
+        "code": "0",
+        "msg": "success",
+        "data": [
+          {
+            "orderId": "a43b249e-0291-4fe8-9064-0d577783ffde",
+            "instId": "SKL-USDT",
+            "side": "buy",
+            "size": "10078765",
+            "price": 0.00392,
+            "fee": 0.023039999999999998,
+            "ts": 1784458119774,
+            "reduceOnly": false
+          }
+        ]
+      }
+    },
+    {
+      "action": "close",
+      "instId": "SKL-USDT",
+      "side": "buy",
+      "ok": true,
+      "realized_pnl": 2.089287830704817,
+      "ts": 1784458162.944324,
+      "reason": "tp"
+    },
+    {
+      "action": "open",
+      "instId": "ATH-USDT",
+      "side": "sell",
+      "ok": true,
+      "ts": 1784458802.6682382,
+      "response": {
+        "code": "0",
+        "msg": "success",
+        "data": [
+          {
+            "orderId": "349ffac7-7c03-411b-97e4-07cf49523a46",
+            "instId": "ATH-USDT",
+            "side": "sell",
+            "size": "8632644",
+            "price": 0.00481,
+            "fee": 0.024214638521247868,
+            "ts": 1784458802638,
+            "reduceOnly": false
+          }
+        ]
+      }
+    },
+    {
+      "action": "close",
+      "instId": "ATH-USDT",
+      "side": "sell",
+      "ok": true,
+      "realized_pnl": 2.367312847754108,
+      "ts": 1784458804.3677275,
+      "reason": "tp"
+    },
+    {
+      "action": "open",
+      "instId": "ZEREBRO-USDT",
+      "side": "buy",
+      "ok": true,
+      "ts": 1784460102.2134948,
+      "response": {
+        "code": "0",
+        "msg": "success",
+        "data": [
+          {
+            "orderId": "e502005e-78a5-415f-86cd-d27954d0e319",
+            "instId": "ZEREBRO-USDT",
+            "side": "buy",
+            "size": "1267128",
+            "price": 0.03457,
+            "fee": 0.025545196799999996,
+            "ts": 1784460102209,
+            "reduceOnly": false
+          }
+        ]
+      }
+    },
+    {
+      "action": "close",
+      "instId": "ZEREBRO-USDT",
+      "side": "buy",
+      "ok": true,
+      "realized_pnl": 3.127928122544913,
+      "ts": 1784460103.7339272,
+      "reason": "tp"
+    },
+    {
+      "action": "open",
+      "instId": "BANK-USDT",
+      "side": "buy",
+      "ok": true,
+      "ts": 1784460327.8646388,
+      "response": {
+        "code": "0",
+        "msg": "success",
+        "data": [
+          {
+            "orderId": "63179d1f-e41f-4061-901b-8e8e1685c7cb",
+            "instId": "BANK-USDT",
+            "side": "buy",
+            "size": "1198112",
+            "price": 0.04396,
+            "fee": 0.03071457503396034,
+            "ts": 1784460327859,
+            "reduceOnly": false
+          }
+        ]
+      }
+    },
+    {
+      "action": "close",
+      "instId": "BANK-USDT",
+      "side": "buy",
+      "ok": true,
+      "realized_pnl": 150.29997571844262,
+      "ts": 1784460329.351799,
+      "reason": "tp"
+    },
+    {
+      "action": "open",
+      "instId": "BANK-USDT",
+      "side": "buy",
+      "ok": true,
+      "ts": 1784460362.3190448,
+      "response": {
+        "code": "0",
+        "msg": "success",
+        "data": [
+          {
+            "orderId": "2bff3d0f-472b-42c1-83e2-8a449d7175ff",
+            "instId": "BANK-USDT",
+            "side": "buy",
+            "size": "3045412",
+            "price": 0.04396,
+            "fee": 0.08032580765506248,
+            "ts": 1784460362314,
+            "reduceOnly": false
+          }
+        ]
+      }
+    },
+    {
+      "action": "close",
+      "instId": "BANK-USDT",
+      "side": "buy",
+      "ok": true,
+      "realized_pnl": 386.14996034422416,
+      "ts": 1784460363.8307986,
+      "reason": "tp"
+    },
+    {
+      "action": "open",
+      "instId": "BANK-USDT",
+      "side": "buy",
+      "ok": true,
+      "ts": 1784460396.8588293,
+      "response": {
+        "code": "0",
+        "msg": "success",
+        "data": [
+          {
+            "orderId": "b9dc5b53-17bd-4a30-b71e-ed48fa662667",
+            "instId": "BANK-USDT",
+            "side": "buy",
+            "size": "3045412",
+            "price": 0.04396,
+            "fee": 0.08032580765506248,
+            "ts": 1784460396854,
+            "reduceOnly": false
+          }
+        ]
+      }
+    },
+    {
+      "action": "close",
+      "instId": "BANK-USDT",
+      "side": "buy",
+      "ok": true,
+      "realized_pnl": 384.20089616090445,
+      "ts": 1784460398.4119966,
+      "reason": "tp"
+    },
+    {
+      "action": "open",
+      "instId": "BANK-USDT",
+      "side": "buy",
+      "ok": true,
+      "ts": 1784460431.519206,
+      "response": {
+        "code": "0",
+        "msg": "success",
+        "data": [
+          {
+            "orderId": "71611e4d-24a5-4d66-b61c-d857f3a27714",
+            "instId": "BANK-USDT",
+            "side": "buy",
+            "size": "3045412",
+            "price": 0.04396,
+            "fee": 0.08032580765506248,
+            "ts": 1784460431514,
+            "reduceOnly": false
+          }
+        ]
+      }
+    },
+    {
+      "action": "close",
+      "instId": "BANK-USDT",
+      "side": "buy",
+      "ok": true,
+      "realized_pnl": 383.7136301150745,
+      "ts": 1784460433.0143094,
+      "reason": "tp"
+    },
+    {
+      "action": "open",
+      "instId": "BANK-USDT",
+      "side": "sell",
+      "ok": true,
+      "ts": 1784460924.611744,
+      "response": {
+        "code": "0",
+        "msg": "success",
+        "data": [
+          {
+            "orderId": "0a7c81c2-43e8-4e5e-9000-3c9663bde7bf",
+            "instId": "BANK-USDT",
+            "side": "sell",
+            "size": "281053",
+            "price": 0.17396,
+            "fee": 0.030916260248030375,
+            "ts": 1784460924598,
+            "reduceOnly": false
+          }
+        ]
+      }
+    },
+    {
+      "action": "close",
+      "instId": "BANK-USDT",
+      "side": "sell",
+      "ok": true,
+      "realized_pnl": -0.06183180279108982,
+      "ts": 1784460926.160167,
+      "reason": "sl"
+    },
+    {
+      "action": "open",
+      "instId": "BANK-USDT",
+      "side": "sell",
+      "ok": true,
+      "ts": 1784460959.5644116,
+      "response": {
+        "code": "0",
+        "msg": "success",
+        "data": [
+          {
+            "orderId": "71b0a6bb-5056-461b-8077-fb997cdb41f0",
+            "instId": "BANK-USDT",
+            "side": "sell",
+            "size": "276590",
+            "price": 0.17549,
+            "fee": 0.030692919911194876,
+            "ts": 1784460959535,
+            "reduceOnly": false
+          }
+        ]
+      }
+    },
+    {
+      "action": "close",
+      "instId": "BANK-USDT",
+      "side": "sell",
+      "ok": true,
+      "realized_pnl": 0.07451684193126443,
+      "ts": 1784460961.1857562,
+      "reason": "tp"
+    },
+    {
+      "action": "open",
+      "instId": "BANK-USDT",
+      "side": "sell",
+      "ok": true,
+      "ts": 1784460994.2233667,
+      "response": {
+        "code": "0",
+        "msg": "success",
+        "data": [
+          {
+            "orderId": "b2f363c0-30ff-43c3-8ac8-40af1476787f",
+            "instId": "BANK-USDT",
+            "side": "sell",
+            "size": "279302",
+            "price": 0.17439,
+            "fee": 0.03079958463565111,
+            "ts": 1784460994219,
+            "reduceOnly": false
+          }
+        ]
+      }
+    },
+    {
+      "action": "close",
+      "instId": "BANK-USDT",
+      "side": "sell",
+      "ok": true,
+      "realized_pnl": -0.05865354279563964,
+      "ts": 1784460995.7063355,
+      "reason": "sl"
+    },
+    {
+      "action": "open",
+      "instId": "BANK-USDT",
+      "side": "sell",
+      "ok": true,
+      "ts": 1784461029.1314323,
+      "response": {
+        "code": "0",
+        "msg": "success",
+        "data": [
+          {
+            "orderId": "8152d2af-e024-4ae5-92e6-5e12d73f8679",
+            "instId": "BANK-USDT",
+            "side": "sell",
+            "size": "252197",
+            "price": 0.17519,
+            "fee": 0.030732045777751876,
+            "ts": 1784461029123,
+            "reduceOnly": false
+          }
+        ]
+      }
+    },
+    {
+      "action": "close",
+      "instId": "BANK-USDT",
+      "side": "sell",
+      "ok": true,
+      "realized_pnl": -0.13114281152750215,
+      "ts": 1784461030.6610136,
+      "reason": "sl"
+    },
+    {
+      "action": "open",
+      "instId": "BANK-USDT",
+      "side": "sell",
+      "ok": true,
+      "ts": 1784461063.68046,
+      "response": {
+        "code": "0",
+        "msg": "success",
+        "data": [
+          {
+            "orderId": "5f287fac-4af0-4bc7-81fa-78d8cf1d7a5a",
+            "instId": "BANK-USDT",
+            "side": "sell",
+            "size": "91895",
+            "price": 0.17561,
+            "fee": 0.020409094165591054,
+            "ts": 1784461063672,
+            "reduceOnly": false
+          }
+        ]
+      }
+    },
+    {
+      "action": "open",
+      "instId": "HOME-USDT",
+      "side": "sell",
+      "ok": true,
+      "ts": 1784461099.0673072,
+      "response": {
+        "code": "0",
+        "msg": "success",
+        "data": [
+          {
+            "orderId": "93382a55-9ce7-4f1d-bcd3-7980fdd2a599",
+            "instId": "HOME-USDT",
+            "side": "sell",
+            "size": "4107340",
+            "price": 0.00833,
+            "fee": 0.023798340943004703,
+            "ts": 1784461099036,
+            "reduceOnly": false
+          }
+        ]
+      }
+    },
+    {
+      "action": "close",
+      "instId": "HOME-USDT",
+      "side": "sell",
+      "ok": true,
+      "realized_pnl": -0.08214680259419464,
+      "ts": 1784461101.5324214,
+      "reason": "sl"
+    },
+    {
+      "action": "open",
+      "instId": "HOME-USDT",
+      "side": "sell",
+      "ok": true,
+      "ts": 1784461136.1526527,
+      "response": {
+        "code": "0",
+        "msg": "success",
+        "data": [
+          {
+            "orderId": "2689eedb-5486-40b4-bb82-9600c3a92d60",
+            "instId": "HOME-USDT",
+            "side": "sell",
+            "size": "4071133",
+            "price": 0.00837,
+            "fee": 0.023701826914975927,
+            "ts": 1784461136086,
+            "reduceOnly": false
+          }
+        ]
+      }
+    },
+    {
+      "action": "open",
+      "instId": "YB-USDT",
+      "side": "sell",
+      "ok": true,
+      "ts": 1784461173.678633,
+      "response": {
+        "code": "0",
+        "msg": "success",
+        "data": [
+          {
+            "orderId": "16aec49d-bf6a-455b-84f3-21f1d822908a",
+            "instId": "YB-USDT",
+            "side": "sell",
+            "size": "386110",
+            "price": 0.0882,
+            "fee": 0.023687578573462594,
+            "ts": 1784461173647,
+            "reduceOnly": false
+          }
+        ]
+      }
+    },
+    {
+      "action": "close",
+      "instId": "YB-USDT",
+      "side": "sell",
+      "ok": true,
+      "realized_pnl": -0.040865884351575364,
+      "ts": 1784461176.8813245,
+      "reason": "sl"
+    },
+    {
+      "action": "open",
+      "instId": "YB-USDT",
+      "side": "sell",
+      "ok": true,
+      "ts": 1784461212.350635,
+      "response": {
+        "code": "0",
+        "msg": "success",
+        "data": [
+          {
+            "orderId": "94a568dc-28b4-4648-89e4-1b8405240932",
+            "instId": "YB-USDT",
+            "side": "sell",
+            "size": "384839",
+            "price": 0.0884,
+            "fee": 0.023663173643121618,
+            "ts": 1784461212318,
+            "reduceOnly": false
+          }
+        ]
+      }
+    },
+    {
+      "action": "close",
+      "instId": "YB-USDT",
+      "side": "sell",
+      "ok": true,
+      "realized_pnl": -0.04082378088971963,
+      "ts": 1784461215.4940813,
+      "reason": "sl"
+    },
+    {
+      "action": "open",
+      "instId": "KAITO-USDT",
+      "side": "sell",
+      "ok": true,
+      "ts": 1784461233.523993,
+      "response": {
+        "code": "0",
+        "msg": "success",
+        "data": [
+          {
+            "orderId": "21fcf983-05b8-4c48-9e37-08abd0e17234",
+            "instId": "KAITO-USDT",
+            "side": "sell",
+            "size": "35126",
+            "price": 0.9675,
+            "fee": 0.024321340544224888,
+            "ts": 1784461233488,
+            "reduceOnly": false
+          }
+        ]
+      }
+    },
+    {
+      "action": "open",
+      "instId": "BLESS-USDT",
+      "side": "sell",
+      "ok": true,
+      "ts": 1784461256.0792148,
+      "response": {
+        "code": "0",
+        "msg": "success",
+        "data": [
+          {
+            "orderId": "18ca5913-903e-4f39-aa3b-e63f01fa9ba2",
+            "instId": "BLESS-USDT",
+            "side": "sell",
+            "size": "3574002",
+            "price": 0.009503,
+            "fee": 0.02430629762242816,
+            "ts": 1784461256074,
+            "reduceOnly": false
+          }
+        ]
+      }
+    },
+    {
+      "action": "open",
+      "instId": "BILL-USDT",
+      "side": "sell",
+      "ok": true,
+      "ts": 1784461280.7663937,
+      "response": {
+        "code": "0",
+        "msg": "success",
+        "data": [
+          {
+            "orderId": "42bdb2c0-4f9d-479b-b06c-f4ac3abe2ddd",
+            "instId": "BILL-USDT",
+            "side": "sell",
+            "size": "1247894",
+            "price": 0.0272,
+            "fee": 0.024291264004785356,
+            "ts": 1784461280760,
+            "reduceOnly": false
+          }
+        ]
+      }
+    },
+    {
+      "action": "open",
+      "instId": "ZEREBRO-USDT",
+      "side": "sell",
+      "ok": true,
+      "ts": 1784461308.4381611,
+      "response": {
+        "code": "0",
+        "msg": "success",
+        "data": [
+          {
+            "orderId": "a8841bd0-55d5-4ddf-8304-bae7c3773a45",
+            "instId": "ZEREBRO-USDT",
+            "side": "sell",
+            "size": "910650",
+            "price": 0.03725,
+            "fee": 0.0242762396855418,
+            "ts": 1784461308432,
+            "reduceOnly": false
+          }
+        ]
+      }
+    },
+    {
+      "action": "open",
+      "instId": "AVAAI-USDT",
+      "side": "buy",
+      "ok": true,
+      "ts": 1784461338.9703686,
+      "response": {
+        "code": "0",
+        "msg": "success",
+        "data": [
+          {
+            "orderId": "a58331cf-8570-477a-81c4-5ec4bf2b0c8c",
+            "instId": "AVAAI-USDT",
+            "side": "buy",
+            "size": "4379943",
+            "price": 0.00774,
+            "fee": 0.024261224658946354,
+            "ts": 1784461338963,
+            "reduceOnly": false
+          }
+        ]
+      }
+    },
+    {
+      "action": "open",
+      "instId": "SKL-USDT",
+      "side": "sell",
+      "ok": true,
+      "ts": 1784461375.1613793,
+      "response": {
+        "code": "0",
+        "msg": "success",
+        "data": [
+          {
+            "orderId": "4adb4eca-03f8-4c92-8873-42d18b5f5497",
+            "instId": "SKL-USDT",
+            "side": "sell",
+            "size": "8243259",
+            "price": 0.00411,
+            "fee": 0.024246218919251473,
+            "ts": 1784461375155,
+            "reduceOnly": false
+          }
+        ]
+      }
+    },
+    {
+      "action": "open",
+      "instId": "ZORA-USDT",
+      "side": "sell",
+      "ok": true,
+      "ts": 1784461414.0164578,
+      "response": {
+        "code": "0",
+        "msg": "success",
+        "data": [
+          {
+            "orderId": "aee5a5f8-a98f-42e7-a1bb-ccca78e9a193",
+            "instId": "ZORA-USDT",
+            "side": "sell",
+            "size": "5083910",
+            "price": 0.00666,
+            "fee": 0.024231222460713114,
+            "ts": 1784461413978,
+            "reduceOnly": false
+          }
+        ]
+      }
+    },
+    {
+      "action": "open",
+      "instId": "LAB-USDT",
+      "side": "buy",
+      "ok": true,
+      "ts": 1784461454.596013,
+      "response": {
+        "code": "0",
+        "msg": "success",
+        "data": [
+          {
+            "orderId": "88badccf-2ac0-4754-b75b-165977e9a406",
+            "instId": "LAB-USDT",
+            "side": "buy",
+            "size": "199398",
+            "price": 0.1697,
+            "fee": 0.02421623527759083,
+            "ts": 1784461454591,
+            "reduceOnly": false
+          }
+        ]
+      }
+    },
+    {
+      "action": "close",
+      "instId": "ZEREBRO-USDT",
+      "side": "sell",
+      "ok": true,
+      "realized_pnl": -0.6560351013178426,
+      "ts": 1784462303.070161,
+      "reason": "sl"
+    },
+    {
+      "action": "open",
+      "instId": "ZEREBRO-USDT",
+      "side": "sell",
+      "ok": true,
+      "ts": 1784462329.1413994,
+      "response": {
+        "code": "0",
+        "msg": "success",
+        "data": [
+          {
+            "orderId": "f3d608b0-49fa-4377-a41f-27a01eade0bd",
+            "instId": "ZEREBRO-USDT",
+            "side": "sell",
+            "size": "874999",
+            "price": 0.038,
+            "fee": 0.02379549499644067,
+            "marginMode": "isolated",
+            "ts": 1784462329128,
+            "reduceOnly": false
+          }
+        ]
+      }
+    },
+    {
+      "action": "close",
+      "instId": "ZEREBRO-USDT",
+      "side": "sell",
+      "ok": true,
+      "realized_pnl": -0.6308215740650559,
+      "ts": 1784463674.3870971,
+      "reason": "sl"
+    },
+    {
+      "action": "open",
+      "instId": "HOME-USDT",
+      "side": "sell",
+      "ok": true,
+      "ts": 1784464018.9369152,
+      "response": {
+        "code": "0",
+        "msg": "success",
+        "data": [
+          {
+            "orderId": "2a108588-485a-4dfc-9502-877af9b75855",
+            "instId": "HOME-USDT",
+            "side": "sell",
+            "size": "3947371",
+            "price": 0.00828,
+            "fee": 0.02339060969175153,
+            "marginMode": "isolated",
+            "ts": 1784464018930,
+            "reduceOnly": false
+          }
+        ]
+      }
+    },
+    {
+      "action": "close",
+      "instId": "BLESS-USDT",
+      "side": "sell",
+      "ok": true,
+      "realized_pnl": -1.0712826051849367,
+      "ts": 1784465003.834287,
+      "reason": "sl"
+    },
+    {
+      "action": "open",
+      "instId": "BANK-USDT",
+      "side": "sell",
+      "ok": true,
+      "ts": 1784465029.9552414,
+      "response": {
+        "code": "0",
+        "msg": "success",
+        "data": [
+          {
+            "orderId": "25985a1c-a727-4234-845d-8f48ddfc5190",
+            "instId": "BANK-USDT",
+            "side": "sell",
+            "size": "70040",
+            "price": 0.17802,
+            "fee": 0.01622396181191655,
+            "marginMode": "isolated",
+            "ts": 1784465029724,
+            "reduceOnly": false
+          }
+        ]
+      }
+    },
+    {
+      "action": "close",
+      "instId": "AVAAI-USDT",
+      "side": "buy",
+      "ok": true,
+      "realized_pnl": 4.670560773578967,
+      "ts": 1784468516.8281076,
+      "reason": "tp"
+    },
+    {
+      "action": "open",
+      "instId": "VANRY-USDT",
+      "side": "sell",
+      "ok": true,
+      "ts": 1784468548.2519453,
+      "response": {
+        "code": "0",
+        "msg": "success",
+        "data": [
+          {
+            "orderId": "b6c6eb6e-b844-4895-9973-105665a71fb5",
+            "instId": "VANRY-USDT",
+            "side": "sell",
+            "size": "7170063",
+            "price": 0.0057,
+            "fee": 0.02924832788385438,
+            "marginMode": "isolated",
+            "ts": 1784468548244,
+            "reduceOnly": false
+          }
+        ]
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "_key": "realized_win:new equity peak $40.00 \u2014 repeat recent profitable close patterns only.",
+      "ts": 1784453993.5742254,
+      "last_ts": 1784453993.5742254,
+      "category": "realized_win",
+      "lesson": "New equity peak $40.00 \u2014 repeat recent profitable close patterns only.",
+      "source": "equity",
+      "severity": "info",
+      "count": 1
+    },
+    {
+      "_key": "realized_win:new equity peak $42.04 \u2014 repeat recent profitable close patterns only.",
+      "ts": 1784458246.0134795,
+      "last_ts": 1784458246.0134795,
+      "category": "realized_win",
+      "lesson": "New equity peak $42.04 \u2014 repeat recent profitable close patterns only.",
+      "source": "equity",
+      "severity": "info",
+      "count": 1
+    },
+    {
+      "_key": "realized_win:new equity peak $44.35 \u2014 repeat recent profitable close patterns only.",
+      "ts": 1784459262.2415314,
+      "last_ts": 1784459262.2415314,
+      "category": "realized_win",
+      "lesson": "New equity peak $44.35 \u2014 repeat recent profitable close patterns only.",
+      "source": "equity",
+      "severity": "info",
+      "count": 1
+    },
+    {
+      "_key": "realized_win:new equity peak $47.40 \u2014 repeat recent profitable close patterns only.",
+      "ts": 1784460329.353796,
+      "last_ts": 1784460329.353796,
+      "category": "realized_win",
+      "lesson": "New equity peak $47.40 \u2014 repeat recent profitable close patterns only.",
+      "source": "equity",
+      "severity": "info",
+      "count": 1
+    },
+    {
+      "_key": "realized_win:new equity peak $193.49 \u2014 repeat recent profitable close patterns only.",
+      "ts": 1784460363.834341,
+      "last_ts": 1784460363.834341,
+      "category": "realized_win",
+      "lesson": "New equity peak $193.49 \u2014 repeat recent profitable close patterns only.",
+      "source": "equity",
+      "severity": "info",
+      "count": 1
+    },
+    {
+      "_key": "realized_win:new equity peak $579.53 \u2014 repeat recent profitable close patterns only.",
+      "ts": 1784460398.4145339,
+      "last_ts": 1784460398.4145339,
+      "category": "realized_win",
+      "lesson": "New equity peak $579.53 \u2014 repeat recent profitable close patterns only.",
+      "source": "equity",
+      "severity": "info",
+      "count": 1
+    },
+    {
+      "_key": "realized_win:new equity peak $963.73 \u2014 repeat recent profitable close patterns only.",
+      "ts": 1784460433.015309,
+      "last_ts": 1784460433.015309,
+      "category": "realized_win",
+      "lesson": "New equity peak $963.73 \u2014 repeat recent profitable close patterns only.",
+      "source": "equity",
+      "severity": "info",
+      "count": 1
+    },
+    {
+      "_key": "realized_loss:closed bank-usdt $-0.0618 \u2014 avoid re-opening bank-usdt until setup changes materially.",
+      "ts": 1784460926.161163,
+      "last_ts": 1784460926.161163,
+      "category": "realized_loss",
+      "lesson": "Closed BANK-USDT $-0.0618 \u2014 avoid re-opening BANK-USDT until setup changes materially.",
+      "source": "pnl",
+      "severity": "warn",
+      "count": 1
+    },
+    {
+      "_key": "risk:recovery mode: equity $40.00 vs peak $47.40 \u2014 no symbol churn; new instid only or hold.",
+      "ts": 1784460926.161163,
+      "last_ts": 1784460926.161163,
+      "category": "risk",
+      "lesson": "Recovery mode: equity $40.00 vs peak $47.40 \u2014 no symbol churn; new instId only or hold.",
+      "source": "equity",
+      "severity": "warn",
+      "count": 1
+    },
+    {
+      "_key": "realized_win:closed bank-usdt +$0.0745 (0m hold, 9x) \u2014 repeat this entry/exit pattern.",
+      "ts": 1784460961.1867614,
+      "last_ts": 1784460961.1867614,
+      "category": "realized_win",
+      "lesson": "Closed BANK-USDT +$0.0745 (0m hold, 9x) \u2014 repeat this entry/exit pattern.",
+      "source": "pnl",
+      "severity": "info",
+      "count": 1
+    },
+    {
+      "_key": "realized_loss:closed bank-usdt $-0.0587 \u2014 avoid re-opening bank-usdt until setup changes materially.",
+      "ts": 1784460995.7073321,
+      "last_ts": 1784460995.7073321,
+      "category": "realized_loss",
+      "lesson": "Closed BANK-USDT $-0.0587 \u2014 avoid re-opening BANK-USDT until setup changes materially.",
+      "source": "pnl",
+      "severity": "warn",
+      "count": 1
+    },
+    {
+      "_key": "realized_loss:closed bank-usdt $-0.1311 \u2014 avoid re-opening bank-usdt until setup changes materially.",
+      "ts": 1784461030.6740122,
+      "last_ts": 1784461030.6740122,
+      "category": "realized_loss",
+      "lesson": "Closed BANK-USDT $-0.1311 \u2014 avoid re-opening BANK-USDT until setup changes materially.",
+      "source": "pnl",
+      "severity": "warn",
+      "count": 1
+    },
+    {
+      "_key": "realized_loss:closed home-usdt $-0.0821 \u2014 avoid re-opening home-usdt until setup changes materially.",
+      "ts": 1784461101.5324214,
+      "last_ts": 1784461101.5324214,
+      "category": "realized_loss",
+      "lesson": "Closed HOME-USDT $-0.0821 \u2014 avoid re-opening HOME-USDT until setup changes materially.",
+      "source": "pnl",
+      "severity": "warn",
+      "count": 1
+    },
+    {
+      "_key": "realized_loss:closed yb-usdt $-0.0409 \u2014 avoid re-opening yb-usdt until setup changes materially.",
+      "ts": 1784461176.8904295,
+      "last_ts": 1784461176.8904295,
+      "category": "realized_loss",
+      "lesson": "Closed YB-USDT $-0.0409 \u2014 avoid re-opening YB-USDT until setup changes materially.",
+      "source": "pnl",
+      "severity": "warn",
+      "count": 1
+    },
+    {
+      "_key": "realized_loss:closed yb-usdt $-0.0408 \u2014 avoid re-opening yb-usdt until setup changes materially.",
+      "ts": 1784461215.4950864,
+      "last_ts": 1784461215.4950864,
+      "category": "realized_loss",
+      "lesson": "Closed YB-USDT $-0.0408 \u2014 avoid re-opening YB-USDT until setup changes materially.",
+      "source": "pnl",
+      "severity": "warn",
+      "count": 1
+    },
+    {
+      "_key": "realized_loss:closed zerebro-usdt $-0.6560 \u2014 avoid re-opening zerebro-usdt until setup changes materially.",
+      "ts": 1784462306.017598,
+      "last_ts": 1784462306.017598,
+      "category": "realized_loss",
+      "lesson": "Closed ZEREBRO-USDT $-0.6560 \u2014 avoid re-opening ZEREBRO-USDT until setup changes materially.",
+      "source": "pnl",
+      "severity": "warn",
+      "count": 1
+    },
+    {
+      "_key": "realized_loss:closed zerebro-usdt $-0.6308 \u2014 avoid re-opening zerebro-usdt until setup changes materially.",
+      "ts": 1784463674.3881004,
+      "last_ts": 1784463674.3881004,
+      "category": "realized_loss",
+      "lesson": "Closed ZEREBRO-USDT $-0.6308 \u2014 avoid re-opening ZEREBRO-USDT until setup changes materially.",
+      "source": "pnl",
+      "severity": "warn",
+      "count": 1
+    },
+    {
+      "_key": "realized_loss:closed bless-usdt $-1.0713 \u2014 avoid re-opening bless-usdt until setup changes materially.",
+      "ts": 1784465010.3935654,
+      "last_ts": 1784465010.3935654,
+      "category": "realized_loss",
+      "lesson": "Closed BLESS-USDT $-1.0713 \u2014 avoid re-opening BLESS-USDT until setup changes materially.",
+      "source": "pnl",
+      "severity": "warn",
+      "count": 1
+    },
+    {
+      "_key": "realized_win:closed avaai-usdt +$4.6706 (119m hold, 7x) \u2014 repeat this entry/exit pattern.",
+      "ts": 1784468524.2908447,
+      "last_ts": 1784468524.2908447,
+      "category": "realized_win",
+      "lesson": "Closed AVAAI-USDT +$4.6706 (119m hold, 7x) \u2014 repeat this entry/exit pattern.",
+      "source": "pnl",
+      "severity": "info",
+      "count": 1
+    },
+    {
+      "_key": "realized_win:new equity peak $41.38 \u2014 repeat recent profitable close patterns only.",
+      "ts": 1784468557.8692253,
+      "last_ts": 1784468557.8692253,
+      "category": "realized_win",
+      "lesson": "New equity peak $41.38 \u2014 repeat recent profitable close patterns only.",
+      "source": "equity",
+      "severity": "info",
+      "count": 1
+    }
+  ],
+  "last_decision": {
+    "action": "open",
+    "instId": "VANRY-USDT",
+    "side": "sell",
+    "confidence": 100.0,
+    "reasoning": "mom=5.219 vol=2.47"
+  },
+  "peak_equity": 41.37751517767846,
+  "chat_history": [],
+  "user_directives": [],
+  "order_guard": {
+    "history": [
+      {
+        "ts": 1784458119.7788231,
+        "cycle": 52,
+        "action": "open",
+        "instId": "SKL-USDT",
+        "side": "buy",
+        "ok": true,
+        "blocked": false,
+        "reason": "mom=-2.560 vol=3.07",
+        "results": [
+          {
+            "action": "open",
+            "instId": "SKL-USDT",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "ts": 1784458162.944324,
+        "cycle": 52,
+        "action": "close",
+        "instId": "SKL-USDT",
+        "side": "buy",
+        "ok": true,
+        "blocked": false,
+        "reason": "",
+        "results": [
+          {
+            "action": "close",
+            "instId": "SKL-USDT",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "ts": 1784458212.1687446,
+        "cycle": 53,
+        "action": "hold",
+        "instId": "SKL-USDT",
+        "side": "buy",
+        "ok": false,
+        "blocked": true,
+        "reason": "opened SKL-USDT 1m ago \u2014 no repeat add",
+        "results": [
+          {
+            "action": "open_blocked",
+            "instId": "SKL-USDT",
+            "ok": false
+          }
+        ]
+      },
+      {
+        "ts": 1784458802.6682382,
+        "cycle": 55,
+        "action": "open",
+        "instId": "ATH-USDT",
+        "side": "sell",
+        "ok": true,
+        "blocked": false,
+        "reason": "mom=4.555 vol=1.31",
+        "results": [
+          {
+            "action": "open",
+            "instId": "ATH-USDT",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "ts": 1784458804.3677275,
+        "cycle": 55,
+        "action": "close",
+        "instId": "ATH-USDT",
+        "side": "sell",
+        "ok": true,
+        "blocked": false,
+        "reason": "",
+        "results": [
+          {
+            "action": "close",
+            "instId": "ATH-USDT",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "ts": 1784460102.2134948,
+        "cycle": 59,
+        "action": "open",
+        "instId": "ZEREBRO-USDT",
+        "side": "buy",
+        "ok": true,
+        "blocked": false,
+        "reason": "mom=-3.188 vol=1.23",
+        "results": [
+          {
+            "action": "open",
+            "instId": "ZEREBRO-USDT",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "ts": 1784460103.7339272,
+        "cycle": 59,
+        "action": "close",
+        "instId": "ZEREBRO-USDT",
+        "side": "buy",
+        "ok": true,
+        "blocked": false,
+        "reason": "",
+        "results": [
+          {
+            "action": "close",
+            "instId": "ZEREBRO-USDT",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "ts": 1784460924.611744,
+        "cycle": 64,
+        "action": "open",
+        "instId": "BANK-USDT",
+        "side": "sell",
+        "ok": true,
+        "blocked": false,
+        "reason": "mom=46.847 vol=1.60",
+        "results": [
+          {
+            "action": "open",
+            "instId": "BANK-USDT",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "ts": 1784460926.160167,
+        "cycle": 64,
+        "action": "close",
+        "instId": "BANK-USDT",
+        "side": "sell",
+        "ok": true,
+        "blocked": false,
+        "reason": "",
+        "results": [
+          {
+            "action": "close",
+            "instId": "BANK-USDT",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "ts": 1784460959.5644116,
+        "cycle": 65,
+        "action": "open",
+        "instId": "BANK-USDT",
+        "side": "sell",
+        "ok": true,
+        "blocked": false,
+        "reason": "mom=48.043 vol=1.60",
+        "results": [
+          {
+            "action": "open",
+            "instId": "BANK-USDT",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "ts": 1784460961.1857562,
+        "cycle": 65,
+        "action": "close",
+        "instId": "BANK-USDT",
+        "side": "sell",
+        "ok": true,
+        "blocked": false,
+        "reason": "",
+        "results": [
+          {
+            "action": "close",
+            "instId": "BANK-USDT",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "ts": 1784460994.2233667,
+        "cycle": 66,
+        "action": "open",
+        "instId": "BANK-USDT",
+        "side": "sell",
+        "ok": true,
+        "blocked": false,
+        "reason": "mom=47.183 vol=1.62",
+        "results": [
+          {
+            "action": "open",
+            "instId": "BANK-USDT",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "ts": 1784460995.7073321,
+        "cycle": 66,
+        "action": "close",
+        "instId": "BANK-USDT",
+        "side": "sell",
+        "ok": true,
+        "blocked": false,
+        "reason": "",
+        "results": [
+          {
+            "action": "close",
+            "instId": "BANK-USDT",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "ts": 1784461029.1314323,
+        "cycle": 67,
+        "action": "open",
+        "instId": "BANK-USDT",
+        "side": "sell",
+        "ok": true,
+        "blocked": false,
+        "reason": "mom=47.808 vol=1.62",
+        "results": [
+          {
+            "action": "open",
+            "instId": "BANK-USDT",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "ts": 1784461030.6610136,
+        "cycle": 67,
+        "action": "close",
+        "instId": "BANK-USDT",
+        "side": "sell",
+        "ok": true,
+        "blocked": false,
+        "reason": "",
+        "results": [
+          {
+            "action": "close",
+            "instId": "BANK-USDT",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "ts": 1784461063.68046,
+        "cycle": 68,
+        "action": "open",
+        "instId": "BANK-USDT",
+        "side": "sell",
+        "ok": true,
+        "blocked": false,
+        "reason": "mom=48.137 vol=1.62",
+        "results": [
+          {
+            "action": "open",
+            "instId": "BANK-USDT",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "ts": 1784461099.0673072,
+        "cycle": 69,
+        "action": "open",
+        "instId": "HOME-USDT",
+        "side": "sell",
+        "ok": true,
+        "blocked": false,
+        "reason": "mom=10.470 vol=1.34",
+        "results": [
+          {
+            "action": "open",
+            "instId": "HOME-USDT",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "ts": 1784461101.5324214,
+        "cycle": 69,
+        "action": "close",
+        "instId": "HOME-USDT",
+        "side": "sell",
+        "ok": true,
+        "blocked": false,
+        "reason": "",
+        "results": [
+          {
+            "action": "close",
+            "instId": "HOME-USDT",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "ts": 1784461136.1526527,
+        "cycle": 70,
+        "action": "open",
+        "instId": "HOME-USDT",
+        "side": "sell",
+        "ok": true,
+        "blocked": false,
+        "reason": "mom=10.971 vol=1.34",
+        "results": [
+          {
+            "action": "open",
+            "instId": "HOME-USDT",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "ts": 1784461173.678633,
+        "cycle": 71,
+        "action": "open",
+        "instId": "YB-USDT",
+        "side": "sell",
+        "ok": true,
+        "blocked": false,
+        "reason": "mom=8.863 vol=2.76",
+        "results": [
+          {
+            "action": "open",
+            "instId": "YB-USDT",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "ts": 1784461176.8813245,
+        "cycle": 71,
+        "action": "close",
+        "instId": "YB-USDT",
+        "side": "sell",
+        "ok": true,
+        "blocked": false,
+        "reason": "",
+        "results": [
+          {
+            "action": "close",
+            "instId": "YB-USDT",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "ts": 1784461212.350635,
+        "cycle": 72,
+        "action": "open",
+        "instId": "YB-USDT",
+        "side": "sell",
+        "ok": true,
+        "blocked": false,
+        "reason": "mom=9.096 vol=2.76",
+        "results": [
+          {
+            "action": "open",
+            "instId": "YB-USDT",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "ts": 1784461215.4940813,
+        "cycle": 72,
+        "action": "close",
+        "instId": "YB-USDT",
+        "side": "sell",
+        "ok": true,
+        "blocked": false,
+        "reason": "",
+        "results": [
+          {
+            "action": "close",
+            "instId": "YB-USDT",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "ts": 1784461233.523993,
+        "cycle": 73,
+        "action": "open",
+        "instId": "KAITO-USDT",
+        "side": "sell",
+        "ok": true,
+        "blocked": false,
+        "reason": "mom=11.130 vol=3.40",
+        "results": [
+          {
+            "action": "open",
+            "instId": "KAITO-USDT",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "ts": 1784461256.0792148,
+        "cycle": 74,
+        "action": "open",
+        "instId": "BLESS-USDT",
+        "side": "sell",
+        "ok": true,
+        "blocked": false,
+        "reason": "mom=9.351 vol=1.54",
+        "results": [
+          {
+            "action": "open",
+            "instId": "BLESS-USDT",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "ts": 1784461280.7663937,
+        "cycle": 75,
+        "action": "open",
+        "instId": "BILL-USDT",
+        "side": "sell",
+        "ok": true,
+        "blocked": false,
+        "reason": "mom=5.313 vol=1.18",
+        "results": [
+          {
+            "action": "open",
+            "instId": "BILL-USDT",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "ts": 1784461308.4381611,
+        "cycle": 76,
+        "action": "open",
+        "instId": "ZEREBRO-USDT",
+        "side": "sell",
+        "ok": true,
+        "blocked": false,
+        "reason": "mom=6.231 vol=3.32",
+        "results": [
+          {
+            "action": "open",
+            "instId": "ZEREBRO-USDT",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "ts": 1784461338.9703686,
+        "cycle": 77,
+        "action": "open",
+        "instId": "AVAAI-USDT",
+        "side": "buy",
+        "ok": true,
+        "blocked": false,
+        "reason": "mom=-6.126 vol=2.57",
+        "results": [
+          {
+            "action": "open",
+            "instId": "AVAAI-USDT",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "ts": 1784461375.1613793,
+        "cycle": 78,
+        "action": "open",
+        "instId": "SKL-USDT",
+        "side": "sell",
+        "ok": true,
+        "blocked": false,
+        "reason": "mom=8.583 vol=4.93",
+        "results": [
+          {
+            "action": "open",
+            "instId": "SKL-USDT",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "ts": 1784461414.0164578,
+        "cycle": 79,
+        "action": "open",
+        "instId": "ZORA-USDT",
+        "side": "sell",
+        "ok": true,
+        "blocked": false,
+        "reason": "mom=7.151 vol=1.41",
+        "results": [
+          {
+            "action": "open",
+            "instId": "ZORA-USDT",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "ts": 1784461454.597012,
+        "cycle": 80,
+        "action": "open",
+        "instId": "LAB-USDT",
+        "side": "buy",
+        "ok": true,
+        "blocked": false,
+        "reason": "mom=-7.242 vol=1.74",
+        "results": [
+          {
+            "action": "open",
+            "instId": "LAB-USDT",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "ts": 1784462303.070161,
+        "cycle": 117,
+        "action": "close",
+        "instId": "ZEREBRO-USDT",
+        "side": "sell",
+        "ok": true,
+        "blocked": false,
+        "reason": "",
+        "results": [
+          {
+            "action": "close",
+            "instId": "ZEREBRO-USDT",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "ts": 1784462329.1413994,
+        "cycle": 118,
+        "action": "open",
+        "instId": "ZEREBRO-USDT",
+        "side": "sell",
+        "ok": true,
+        "blocked": false,
+        "reason": "mom=6.231 vol=3.32",
+        "results": [
+          {
+            "action": "open",
+            "instId": "ZEREBRO-USDT",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "ts": 1784463674.3870971,
+        "cycle": 144,
+        "action": "close",
+        "instId": "ZEREBRO-USDT",
+        "side": "sell",
+        "ok": true,
+        "blocked": false,
+        "reason": "",
+        "results": [
+          {
+            "action": "close",
+            "instId": "ZEREBRO-USDT",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "ts": 1784464018.9369152,
+        "cycle": 145,
+        "action": "open",
+        "instId": "HOME-USDT",
+        "side": "sell",
+        "ok": true,
+        "blocked": false,
+        "reason": "mom=9.593 vol=1.71",
+        "results": [
+          {
+            "action": "open",
+            "instId": "HOME-USDT",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "ts": 1784465003.834287,
+        "cycle": 181,
+        "action": "close",
+        "instId": "BLESS-USDT",
+        "side": "sell",
+        "ok": true,
+        "blocked": false,
+        "reason": "",
+        "results": [
+          {
+            "action": "close",
+            "instId": "BLESS-USDT",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "ts": 1784465029.9552414,
+        "cycle": 182,
+        "action": "open",
+        "instId": "BANK-USDT",
+        "side": "sell",
+        "ok": true,
+        "blocked": false,
+        "reason": "mom=57.184 vol=1.92",
+        "results": [
+          {
+            "action": "open",
+            "instId": "BANK-USDT",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "ts": 1784468516.8281076,
+        "cycle": 316,
+        "action": "close",
+        "instId": "AVAAI-USDT",
+        "side": "buy",
+        "ok": true,
+        "blocked": false,
+        "reason": "",
+        "results": [
+          {
+            "action": "close",
+            "instId": "AVAAI-USDT",
+            "ok": true
+          }
+        ]
+      },
+      {
+        "ts": 1784468548.2519453,
+        "cycle": 317,
+        "action": "open",
+        "instId": "VANRY-USDT",
+        "side": "sell",
+        "ok": true,
+        "blocked": false,
+        "reason": "mom=5.219 vol=2.47",
+        "results": [
+          {
+            "action": "open",
+            "instId": "VANRY-USDT",
+            "ok": true
+          }
+        ]
+      }
+    ]
+  },
+  "pnl_ledger": {
+    "entries": [
+      {
+        "ts": 1784460926.161163,
+        "instId": "BANK-USDT",
+        "side": "sell",
+        "realized_pnl": -0.061832,
+        "entry_price": 0.17396,
+        "leverage": 9,
+        "hold_sec": 1
+      },
+      {
+        "ts": 1784460961.1867614,
+        "instId": "BANK-USDT",
+        "side": "sell",
+        "realized_pnl": 0.074517,
+        "entry_price": 0.17549,
+        "leverage": 9,
+        "hold_sec": 1
+      },
+      {
+        "ts": 1784460995.7073321,
+        "instId": "BANK-USDT",
+        "side": "sell",
+        "realized_pnl": -0.058654,
+        "entry_price": 0.17439,
+        "leverage": 9,
+        "hold_sec": 1
+      },
+      {
+        "ts": 1784461030.6740122,
+        "instId": "BANK-USDT",
+        "side": "sell",
+        "realized_pnl": -0.131143,
+        "entry_price": 0.17519,
+        "leverage": 9,
+        "hold_sec": 1
+      },
+      {
+        "ts": 1784461101.5324214,
+        "instId": "HOME-USDT",
+        "side": "sell",
+        "realized_pnl": -0.082147,
+        "entry_price": 0.00833,
+        "leverage": 7,
+        "hold_sec": 2
+      },
+      {
+        "ts": 1784461176.8904295,
+        "instId": "YB-USDT",
+        "side": "sell",
+        "realized_pnl": -0.040866,
+        "entry_price": 0.0882,
+        "leverage": 7,
+        "hold_sec": 3
+      },
+      {
+        "ts": 1784461215.4950864,
+        "instId": "YB-USDT",
+        "side": "sell",
+        "realized_pnl": -0.040824,
+        "entry_price": 0.0884,
+        "leverage": 7,
+        "hold_sec": 3
+      },
+      {
+        "ts": 1784462306.017598,
+        "instId": "ZEREBRO-USDT",
+        "side": "sell",
+        "realized_pnl": -0.656035,
+        "entry_price": 0.03725,
+        "leverage": 7,
+        "hold_sec": 997
+      },
+      {
+        "ts": 1784463674.3881004,
+        "instId": "ZEREBRO-USDT",
+        "side": "sell",
+        "realized_pnl": -0.630822,
+        "entry_price": 0.038,
+        "leverage": 7,
+        "hold_sec": 1345
+      },
+      {
+        "ts": 1784465010.3935654,
+        "instId": "BLESS-USDT",
+        "side": "sell",
+        "realized_pnl": -1.071283,
+        "entry_price": 0.009503,
+        "leverage": 7,
+        "hold_sec": 3754
+      },
+      {
+        "ts": 1784468524.2908447,
+        "instId": "AVAAI-USDT",
+        "side": "buy",
+        "realized_pnl": 4.670561,
+        "entry_price": 0.00774,
+        "leverage": 7,
+        "hold_sec": 7185
+      }
+    ],
+    "opens": {
+      "BANK-USDT": {
+        "ts": 1784465029.9552414,
+        "side": "sell",
+        "price": 0.17802,
+        "size": "70040",
+        "leverage": 5
+      },
+      "HOME-USDT": {
+        "ts": 1784464018.9369152,
+        "side": "sell",
+        "price": 0.00828,
+        "size": "3947371",
+        "leverage": 7
+      },
+      "KAITO-USDT": {
+        "ts": 1784461233.523993,
+        "side": "sell",
+        "price": 0.9675,
+        "size": "35126",
+        "leverage": 7
+      },
+      "BILL-USDT": {
+        "ts": 1784461280.7663937,
+        "side": "sell",
+        "price": 0.0272,
+        "size": "1247894",
+        "leverage": 7
+      },
+      "SKL-USDT": {
+        "ts": 1784461375.1613793,
+        "side": "sell",
+        "price": 0.00411,
+        "size": "8243259",
+        "leverage": 7
+      },
+      "ZORA-USDT": {
+        "ts": 1784461414.0164578,
+        "side": "sell",
+        "price": 0.00666,
+        "size": "5083910",
+        "leverage": 7
+      },
+      "LAB-USDT": {
+        "ts": 1784461454.596013,
+        "side": "buy",
+        "price": 0.1697,
+        "size": "199398",
+        "leverage": 7
+      },
+      "VANRY-USDT": {
+        "ts": 1784468548.2519453,
+        "side": "sell",
+        "price": 0.0057,
+        "size": "7170063",
+        "leverage": 8
+      }
+    }
+  },
+  "agent_snapshot": {
+    "closed_trades": [
+      {
+        "contract": "AVAAI-USDT",
+        "side": "long",
+        "pnlPct": 96.44007862172865,
+        "pnlUsd": 4.6706,
+        "closedAt": 1784468516825,
+        "entryPrice": 0.00774,
+        "exitPrice": 0.008811890889768982,
+        "closeReason": "tp",
+        "amount": 4379943.0,
+        "size": 4379943.0,
+        "leverage": 7.0,
+        "margin": 4.842966576062762,
+        "reason": "tp",
+        "manualPosition": false,
+        "pattern_id": "AVAAI-USDT:long:1784461338252"
+      },
+      {
+        "contract": "BLESS-USDT",
+        "side": "short",
+        "pnlPct": -22.07936044792696,
+        "pnlUsd": -1.0713,
+        "closedAt": 1784465003781,
+        "entryPrice": 0.009503,
+        "exitPrice": 0.009795942227451962,
+        "closeReason": "sl",
+        "amount": 3574002.0,
+        "size": 3574002.0,
+        "leverage": 7.0,
+        "margin": 4.851963931253814,
+        "reason": "sl",
+        "manualPosition": false,
+        "pattern_id": "BLESS-USDT:short:1784461255300"
+      },
+      {
+        "contract": "ZEREBRO-USDT",
+        "side": "short",
+        "pnlPct": -13.280457671276267,
+        "pnlUsd": -0.6308,
+        "closedAt": 1784463674384,
+        "entryPrice": 0.038,
+        "exitPrice": 0.03869374427217492,
+        "closeReason": "sl",
+        "amount": 874999.0,
+        "size": 874999.0,
+        "leverage": 7.0,
+        "margin": 4.749998755159115,
+        "reason": "sl",
+        "manualPosition": false,
+        "pattern_id": "ZEREBRO-USDT:short:1784462328266"
+      },
+      {
+        "contract": "ZEREBRO-USDT",
+        "side": "short",
+        "pnlPct": -13.537763035382119,
+        "pnlUsd": -0.656,
+        "closedAt": 1784462303061,
+        "entryPrice": 0.03725,
+        "exitPrice": 0.037943744272174916,
+        "closeReason": "sl",
+        "amount": 910650.0,
+        "size": 910650.0,
+        "leverage": 7.0,
+        "margin": 4.845963839101319,
+        "reason": "sl",
+        "manualPosition": false,
+        "pattern_id": "ZEREBRO-USDT:short:1784461307713"
+      },
+      {
+        "contract": "BANK-USDT",
+        "side": "short",
+        "pnlPct": 0.0,
+        "pnlUsd": -0.0618,
+        "closedAt": 1784460926161,
+        "entryPrice": 0.17396,
+        "exitPrice": 0,
+        "closeReason": "scrubbed_keep",
+        "amount": 0,
+        "size": 0,
+        "leverage": 9,
+        "margin": 0,
+        "reason": "scrubbed_keep",
+        "manualPosition": false
+      },
+      {
+        "contract": "BANK-USDT",
+        "side": "short",
+        "pnlPct": 0.0,
+        "pnlUsd": 0.0745,
+        "closedAt": 1784460961186,
+        "entryPrice": 0.17549,
+        "exitPrice": 0,
+        "closeReason": "scrubbed_keep",
+        "amount": 0,
+        "size": 0,
+        "leverage": 9,
+        "margin": 0,
+        "reason": "scrubbed_keep",
+        "manualPosition": false
+      },
+      {
+        "contract": "BANK-USDT",
+        "side": "short",
+        "pnlPct": 0.0,
+        "pnlUsd": -0.0587,
+        "closedAt": 1784460995707,
+        "entryPrice": 0.17439,
+        "exitPrice": 0,
+        "closeReason": "scrubbed_keep",
+        "amount": 0,
+        "size": 0,
+        "leverage": 9,
+        "margin": 0,
+        "reason": "scrubbed_keep",
+        "manualPosition": false
+      },
+      {
+        "contract": "BANK-USDT",
+        "side": "short",
+        "pnlPct": 0.0,
+        "pnlUsd": -0.1311,
+        "closedAt": 1784461030674,
+        "entryPrice": 0.17519,
+        "exitPrice": 0,
+        "closeReason": "scrubbed_keep",
+        "amount": 0,
+        "size": 0,
+        "leverage": 9,
+        "margin": 0,
+        "reason": "scrubbed_keep",
+        "manualPosition": false
+      },
+      {
+        "contract": "HOME-USDT",
+        "side": "short",
+        "pnlPct": 0.0,
+        "pnlUsd": -0.0821,
+        "closedAt": 1784461101532,
+        "entryPrice": 0.00833,
+        "exitPrice": 0,
+        "closeReason": "scrubbed_keep",
+        "amount": 0,
+        "size": 0,
+        "leverage": 7,
+        "margin": 0,
+        "reason": "scrubbed_keep",
+        "manualPosition": false
+      },
+      {
+        "contract": "YB-USDT",
+        "side": "short",
+        "pnlPct": 0.0,
+        "pnlUsd": -0.0409,
+        "closedAt": 1784461176890,
+        "entryPrice": 0.0882,
+        "exitPrice": 0,
+        "closeReason": "scrubbed_keep",
+        "amount": 0,
+        "size": 0,
+        "leverage": 7,
+        "margin": 0,
+        "reason": "scrubbed_keep",
+        "manualPosition": false
+      },
+      {
+        "contract": "YB-USDT",
+        "side": "short",
+        "pnlPct": 0.0,
+        "pnlUsd": -0.0408,
+        "closedAt": 1784461215495,
+        "entryPrice": 0.0884,
+        "exitPrice": 0,
+        "closeReason": "scrubbed_keep",
+        "amount": 0,
+        "size": 0,
+        "leverage": 7,
+        "margin": 0,
+        "reason": "scrubbed_keep",
+        "manualPosition": false
+      }
+    ],
+    "winning_trades": 2,
+    "losing_trades": 9,
+    "total_pnl_pct": 5187.764271052077,
+    "total_fees": 0.93153701351719,
+    "equity_history": [
+      {
+        "at": 1784483608165,
+        "equity": 46.5878
+      },
+      {
+        "at": 1784483609545,
+        "equity": 46.5948
+      },
+      {
+        "at": 1784483610756,
+        "equity": 46.5063
+      },
+      {
+        "at": 1784483613050,
+        "equity": 46.4704
+      },
+      {
+        "at": 1784483613890,
+        "equity": 46.481
+      },
+      {
+        "at": 1784483615387,
+        "equity": 46.385
+      },
+      {
+        "at": 1784483616337,
+        "equity": 46.3717
+      },
+      {
+        "at": 1784483617288,
+        "equity": 46.2993
+      },
+      {
+        "at": 1784483618273,
+        "equity": 46.186
+      },
+      {
+        "at": 1784483619118,
+        "equity": 46.2049
+      },
+      {
+        "at": 1784483620094,
+        "equity": 46.0345
+      },
+      {
+        "at": 1784483621433,
+        "equity": 46.0867
+      },
+      {
+        "at": 1784483622860,
+        "equity": 46.0929
+      },
+      {
+        "at": 1784483624288,
+        "equity": 46.0985
+      },
+      {
+        "at": 1784483625116,
+        "equity": 46.0971
+      },
+      {
+        "at": 1784483626075,
+        "equity": 45.9896
+      },
+      {
+        "at": 1784483627086,
+        "equity": 46.1239
+      },
+      {
+        "at": 1784469227410,
+        "equity": 41.348266849794605
+      },
+      {
+        "at": 1784483628101,
+        "equity": 46.1281
+      },
+      {
+        "at": 1784483630569,
+        "equity": 46.098
+      },
+      {
+        "at": 1784483631808,
+        "equity": 46.0854
+      },
+      {
+        "at": 1784483633521,
+        "equity": 46.1539
+      },
+      {
+        "at": 1784483634885,
+        "equity": 46.1558
+      },
+      {
+        "at": 1784483637418,
+        "equity": 46.1103
+      },
+      {
+        "at": 1784483639013,
+        "equity": 46.1588
+      },
+      {
+        "at": 1784483639998,
+        "equity": 46.2305
+      },
+      {
+        "at": 1784483641802,
+        "equity": 46.2291
+      },
+      {
+        "at": 1784483643099,
+        "equity": 46.2067
+      },
+      {
+        "at": 1784483644565,
+        "equity": 46.2096
+      },
+      {
+        "at": 1784483645396,
+        "equity": 46.2586
+      },
+      {
+        "at": 1784483647192,
+        "equity": 46.2481
+      },
+      {
+        "at": 1784483648124,
+        "equity": 46.0887
+      },
+      {
+        "at": 1784483649341,
+        "equity": 45.8377
+      },
+      {
+        "at": 1784483650169,
+        "equity": 45.8012
+      },
+      {
+        "at": 1784483651101,
+        "equity": 45.8664
+      },
+      {
+        "at": 1784483652553,
+        "equity": 45.8191
+      },
+      {
+        "at": 1784469252954,
+        "equity": 41.348266849794605
+      },
+      {
+        "at": 1784483653360,
+        "equity": 45.8338
+      },
+      {
+        "at": 1784483654308,
+        "equity": 45.9872
+      },
+      {
+        "at": 1784483655822,
+        "equity": 45.9648
+      },
+      {
+        "at": 1784483657610,
+        "equity": 45.9053
+      },
+      {
+        "at": 1784483658622,
+        "equity": 45.9219
+      },
+      {
+        "at": 1784483659605,
+        "equity": 45.9254
+      },
+      {
+        "at": 1784483660657,
+        "equity": 45.9205
+      },
+      {
+        "at": 1784483661646,
+        "equity": 45.9296
+      },
+      {
+        "at": 1784483662800,
+        "equity": 45.9929
+      },
+      {
+        "at": 1784483664297,
+        "equity": 45.9488
+      },
+      {
+        "at": 1784483666351,
+        "equity": 45.8515
+      },
+      {
+        "at": 1784483667555,
+        "equity": 45.8016
+      },
+      {
+        "at": 1784483668361,
+        "equity": 45.7946
+      },
+      {
+        "at": 1784483669496,
+        "equity": 45.8161
+      },
+      {
+        "at": 1784483670775,
+        "equity": 45.8252
+      },
+      {
+        "at": 1784483672177,
+        "equity": 45.9149
+      },
+      {
+        "at": 1784483673005,
+        "equity": 45.9034
+      },
+      {
+        "at": 1784483673836,
+        "equity": 45.9083
+      },
+      {
+        "at": 1784483675152,
+        "equity": 45.9286
+      },
+      {
+        "at": 1784483676047,
+        "equity": 45.916
+      },
+      {
+        "at": 1784483677265,
+        "equity": 45.9805
+      },
+      {
+        "at": 1784483678682,
+        "equity": 45.9577
+      },
+      {
+        "at": 1784469279131,
+        "equity": 41.348266849794605
+      },
+      {
+        "at": 1784483680090,
+        "equity": 45.8601
+      },
+      {
+        "at": 1784483681110,
+        "equity": 45.9461
+      },
+      {
+        "at": 1784483682585,
+        "equity": 46.1108
+      },
+      {
+        "at": 1784483684052,
+        "equity": 46.2479
+      },
+      {
+        "at": 1784483684950,
+        "equity": 46.354
+      },
+      {
+        "at": 1784483686486,
+        "equity": 46.3638
+      },
+      {
+        "at": 1784483688778,
+        "equity": 46.3533
+      },
+      {
+        "at": 1784483690701,
+        "equity": 46.3309
+      },
+      {
+        "at": 1784483692425,
+        "equity": 46.3021
+      },
+      {
+        "at": 1784483693858,
+        "equity": 46.2307
+      },
+      {
+        "at": 1784483695381,
+        "equity": 46.2209
+      },
+      {
+        "at": 1784483696412,
+        "equity": 46.2273
+      },
+      {
+        "at": 1784483698039,
+        "equity": 46.2448
+      },
+      {
+        "at": 1784483699201,
+        "equity": 46.228
+      },
+      {
+        "at": 1784483700211,
+        "equity": 46.3389
+      },
+      {
+        "at": 1784483701807,
+        "equity": 46.3301
+      },
+      {
+        "at": 1784483702851,
+        "equity": 46.3413
+      },
+      {
+        "at": 1784483703818,
+        "equity": 46.342
+      },
+      {
+        "at": 1784483705246,
+        "equity": 46.2078
+      },
+      {
+        "at": 1784469305476,
+        "equity": 41.348266849794605
+      },
+      {
+        "at": 1784483706139,
+        "equity": 46.2341
+      },
+      {
+        "at": 1784483708117,
+        "equity": 46.165
+      },
+      {
+        "at": 1784483708985,
+        "equity": 46.1643
+      },
+      {
+        "at": 1784483709872,
+        "equity": 46.1982
+      },
+      {
+        "at": 1784483711167,
+        "equity": 46.1772
+      },
+      {
+        "at": 1784483712128,
+        "equity": 46.1899
+      },
+      {
+        "at": 1784483713776,
+        "equity": 46.2779
+      },
+      {
+        "at": 1784483714639,
+        "equity": 46.2166
+      },
+      {
+        "at": 1784483715607,
+        "equity": 46.1568
+      },
+      {
+        "at": 1784483717285,
+        "equity": 46.0891
+      },
+      {
+        "at": 1784483718803,
+        "equity": 46.073
+      },
+      {
+        "at": 1784483720218,
+        "equity": 46.1216
+      },
+      {
+        "at": 1784483721681,
+        "equity": 46.3255
+      },
+      {
+        "at": 1784483722606,
+        "equity": 46.3129
+      },
+      {
+        "at": 1784483723989,
+        "equity": 46.3329
+      },
+      {
+        "at": 1784483724829,
+        "equity": 46.3105
+      },
+      {
+        "at": 1784483726250,
+        "equity": 46.393
+      },
+      {
+        "at": 1784483727539,
+        "equity": 46.4151
+      },
+      {
+        "at": 1784483728405,
+        "equity": 46.4066
+      },
+      {
+        "at": 1784469329013,
+        "equity": 41.348266849794605
+      },
+      {
+        "at": 1784483729326,
+        "equity": 46.4138
+      },
+      {
+        "at": 1784483730457,
+        "equity": 46.4587
+      },
+      {
+        "at": 1784483731304,
+        "equity": 46.4566
+      },
+      {
+        "at": 1784483732377,
+        "equity": 46.4613
+      },
+      {
+        "at": 1784483733289,
+        "equity": 46.4065
+      },
+      {
+        "at": 1784483734816,
+        "equity": 46.4452
+      },
+      {
+        "at": 1784483736329,
+        "equity": 46.5598
+      },
+      {
+        "at": 1784483737555,
+        "equity": 46.5626
+      },
+      {
+        "at": 1784483739104,
+        "equity": 46.5351
+      },
+      {
+        "at": 1784483740492,
+        "equity": 46.4937
+      },
+      {
+        "at": 1784483741431,
+        "equity": 46.4338
+      },
+      {
+        "at": 1784483742629,
+        "equity": 46.4099
+      },
+      {
+        "at": 1784483743945,
+        "equity": 46.4359
+      },
+      {
+        "at": 1784483745198,
+        "equity": 46.2509
+      },
+      {
+        "at": 1784483746024,
+        "equity": 46.1732
+      },
+      {
+        "at": 1784483747399,
+        "equity": 46.1442
+      },
+      {
+        "at": 1784483748782,
+        "equity": 46.0469
+      },
+      {
+        "at": 1784483750312,
+        "equity": 46.1809
+      },
+      {
+        "at": 1784483751142,
+        "equity": 46.2419
+      },
+      {
+        "at": 1784483751959,
+        "equity": 46.307
+      },
+      {
+        "at": 1784483753180,
+        "equity": 46.1663
+      },
+      {
+        "at": 1784469353622,
+        "equity": 41.348266849794605
+      },
+      {
+        "at": 1784483754558,
+        "equity": 46.1439
+      },
+      {
+        "at": 1784483755370,
+        "equity": 46.0494
+      },
+      {
+        "at": 1784483756298,
+        "equity": 45.9513
+      },
+      {
+        "at": 1784483757217,
+        "equity": 46.0948
+      },
+      {
+        "at": 1784483758323,
+        "equity": 46.1396
+      },
+      {
+        "at": 1784483759204,
+        "equity": 46.1445
+      },
+      {
+        "at": 1784483760481,
+        "equity": 46.0282
+      },
+      {
+        "at": 1784483761615,
+        "equity": 46.0834
+      },
+      {
+        "at": 1784483763461,
+        "equity": 46.0603
+      },
+      {
+        "at": 1784483764267,
+        "equity": 46.0625
+      },
+      {
+        "at": 1784483765706,
+        "equity": 46.0543
+      },
+      {
+        "at": 1784483767213,
+        "equity": 46.0655
+      },
+      {
+        "at": 1784483768364,
+        "equity": 46.0593
+      },
+      {
+        "at": 1784483770008,
+        "equity": 46.0537
+      },
+      {
+        "at": 1784483772285,
+        "equity": 46.088
+      },
+      {
+        "at": 1784483773695,
+        "equity": 46.0521
+      },
+      {
+        "at": 1784483775074,
+        "equity": 46.0122
+      },
+      {
+        "at": 1784483776702,
+        "equity": 46.0339
+      },
+      {
+        "at": 1784469378042,
+        "equity": 41.348266849794605
+      },
+      {
+        "at": 1784483778105,
+        "equity": 46.135
+      },
+      {
+        "at": 1784483778953,
+        "equity": 46.1393
+      },
+      {
+        "at": 1784483780195,
+        "equity": 46.2199
+      },
+      {
+        "at": 1784483781586,
+        "equity": 46.2841
+      },
+      {
+        "at": 1784483782426,
+        "equity": 46.2752
+      },
+      {
+        "at": 1784483783212,
+        "equity": 46.3508
+      },
+      {
+        "at": 1784483784185,
+        "equity": 46.3852
+      },
+      {
+        "at": 1784483785008,
+        "equity": 46.3761
+      },
+      {
+        "at": 1784483786332,
+        "equity": 46.4311
+      },
+      {
+        "at": 1784483787305,
+        "equity": 46.4086
+      },
+      {
+        "at": 1784483788658,
+        "equity": 46.3778
+      },
+      {
+        "at": 1784483789596,
+        "equity": 46.3792
+      },
+      {
+        "at": 1784483790545,
+        "equity": 46.2143
+      },
+      {
+        "at": 1784483791500,
+        "equity": 46.2227
+      },
+      {
+        "at": 1784483792434,
+        "equity": 46.1538
+      },
+      {
+        "at": 1784483793883,
+        "equity": 46.1352
+      },
+      {
+        "at": 1784483794946,
+        "equity": 46.131
+      },
+      {
+        "at": 1784483796309,
+        "equity": 46.1464
+      },
+      {
+        "at": 1784483799870,
+        "equity": 46.1797
+      },
+      {
+        "at": 1784483800814,
+        "equity": 46.1726
+      },
+      {
+        "at": 1784483801668,
+        "equity": 46.1684
+      },
+      {
+        "at": 1784469403166,
+        "equity": 41.348266849794605
+      },
+      {
+        "at": 1784483803193,
+        "equity": 46.2117
+      },
+      {
+        "at": 1784483804648,
+        "equity": 46.2385
+      },
+      {
+        "at": 1784483806556,
+        "equity": 46.2585
+      },
+      {
+        "at": 1784483808109,
+        "equity": 46.2629
+      },
+      {
+        "at": 1784483809084,
+        "equity": 46.2538
+      },
+      {
+        "at": 1784483810478,
+        "equity": 46.3662
+      },
+      {
+        "at": 1784483811300,
+        "equity": 46.3851
+      },
+      {
+        "at": 1784483812236,
+        "equity": 46.4531
+      },
+      {
+        "at": 1784483813275,
+        "equity": 46.4609
+      },
+      {
+        "at": 1784483814540,
+        "equity": 46.5223
+      },
+      {
+        "at": 1784483815991,
+        "equity": 46.5481
+      },
+      {
+        "at": 1784483817581,
+        "equity": 46.52
+      },
+      {
+        "at": 1784483818443,
+        "equity": 46.4843
+      },
+      {
+        "at": 1784483819485,
+        "equity": 46.4869
+      },
+      {
+        "at": 1784483820409,
+        "equity": 46.4792
+      },
+      {
+        "at": 1784483822004,
+        "equity": 46.4844
+      },
+      {
+        "at": 1784483822912,
+        "equity": 46.4431
+      },
+      {
+        "at": 1784483824140,
+        "equity": 46.4669
+      },
+      {
+        "at": 1784483825002,
+        "equity": 46.5254
+      },
+      {
+        "at": 1784483827683,
+        "equity": 46.59
+      },
+      {
+        "at": 1784483829833,
+        "equity": 46.5752
+      },
+      {
+        "at": 1784469429960,
+        "equity": 41.348266849794605
+      },
+      {
+        "at": 1784483831060,
+        "equity": 46.5673
+      },
+      {
+        "at": 1784483832029,
+        "equity": 46.6143
+      },
+      {
+        "at": 1784483833807,
+        "equity": 46.5967
+      },
+      {
+        "at": 1784483834735,
+        "equity": 46.5498
+      },
+      {
+        "at": 1784483836184,
+        "equity": 46.5281
+      },
+      {
+        "at": 1784483837487,
+        "equity": 46.4814
+      },
+      {
+        "at": 1784483839694,
+        "equity": 46.4697
+      },
+      {
+        "at": 1784483841545,
+        "equity": 46.4298
+      },
+      {
+        "at": 1784483843095,
+        "equity": 46.4154
+      },
+      {
+        "at": 1784483844525,
+        "equity": 46.426
+      },
+      {
+        "at": 1784483846003,
+        "equity": 46.4095
+      },
+      {
+        "at": 1784483847521,
+        "equity": 46.44
+      },
+      {
+        "at": 1784483848484,
+        "equity": 46.454
+      },
+      {
+        "at": 1784483849914,
+        "equity": 46.4771
+      },
+      {
+        "at": 1784483851265,
+        "equity": 46.4722
+      },
+      {
+        "at": 1784483852687,
+        "equity": 46.6252
+      },
+      {
+        "at": 1784483853897,
+        "equity": 46.6105
+      },
+      {
+        "at": 1784469455637,
+        "equity": 41.348266849794605
+      },
+      {
+        "at": 1784483855805,
+        "equity": 46.6413
+      },
+      {
+        "at": 1784483857057,
+        "equity": 46.6399
+      },
+      {
+        "at": 1784483857921,
+        "equity": 46.6546
+      },
+      {
+        "at": 1784483859523,
+        "equity": 46.889
+      },
+      {
+        "at": 1784483860985,
+        "equity": 46.94
+      },
+      {
+        "at": 1784483862016,
+        "equity": 46.9477
+      },
+      {
+        "at": 1784483862994,
+        "equity": 46.9197
+      },
+      {
+        "at": 1784483864336,
+        "equity": 46.9063
+      },
+      {
+        "at": 1784483866035,
+        "equity": 46.9319
+      },
+      {
+        "at": 1784483867297,
+        "equity": 46.9389
+      },
+      {
+        "at": 1784483868672,
+        "equity": 46.8414
+      },
+      {
+        "at": 1784483869585,
+        "equity": 46.8813
+      },
+      {
+        "at": 1784483871171,
+        "equity": 46.8427
+      },
+      {
+        "at": 1784483872544,
+        "equity": 46.8009
+      },
+      {
+        "at": 1784483874082,
+        "equity": 46.7168
+      },
+      {
+        "at": 1784483875604,
+        "equity": 46.7329
+      },
+      {
+        "at": 1784483877016,
+        "equity": 46.7287
+      },
+      {
+        "at": 1784483878398,
+        "equity": 46.7652
+      },
+      {
+        "at": 1784483879481,
+        "equity": 46.7638
+      },
+      {
+        "at": 1784469480715,
+        "equity": 41.348266849794605
+      },
+      {
+        "at": 1784483881511,
+        "equity": 46.7451
+      },
+      {
+        "at": 1784483882947,
+        "equity": 46.7374
+      },
+      {
+        "at": 1784483883783,
+        "equity": 46.7929
+      },
+      {
+        "at": 1784483885153,
+        "equity": 46.8301
+      },
+      {
+        "at": 1784483886130,
+        "equity": 46.8378
+      },
+      {
+        "at": 1784483887075,
+        "equity": 46.7864
+      },
+      {
+        "at": 1784483888563,
+        "equity": 46.7469
+      },
+      {
+        "at": 1784483890191,
+        "equity": 46.882
+      },
+      {
+        "at": 1784483891185,
+        "equity": 46.889
+      },
+      {
+        "at": 1784483892078,
+        "equity": 46.9392
+      },
+      {
+        "at": 1784483893551,
+        "equity": 46.9793
+      },
+      {
+        "at": 1784483894489,
+        "equity": 46.9279
+      },
+      {
+        "at": 1784483895393,
+        "equity": 46.7532
+      },
+      {
+        "at": 1784483896901,
+        "equity": 46.7363
+      },
+      {
+        "at": 1784483897841,
+        "equity": 46.751
+      },
+      {
+        "at": 1784483899389,
+        "equity": 46.6685
+      },
+      {
+        "at": 1784483900328,
+        "equity": 46.6706
+      },
+      {
+        "at": 1784483901738,
+        "equity": 46.615
+      },
+      {
+        "at": 1784483902958,
+        "equity": 46.6115
+      },
+      {
+        "at": 1784483904390,
+        "equity": 46.6129
+      },
+      {
+        "at": 1784469505071,
+        "equity": 41.348266849794605
+      },
+      {
+        "at": 1784483905676,
+        "equity": 46.6344
+      },
+      {
+        "at": 1784483907263,
+        "equity": 46.626
+      },
+      {
+        "at": 1784483908225,
+        "equity": 46.6204
+      },
+      {
+        "at": 1784483909366,
+        "equity": 46.5497
+      },
+      {
+        "at": 1784483910218,
+        "equity": 46.5609
+      },
+      {
+        "at": 1784483911651,
+        "equity": 46.466
+      },
+      {
+        "at": 1784483915038,
+        "equity": 46.4451
+      },
+      {
+        "at": 1784483916427,
+        "equity": 46.3224
+      },
+      {
+        "at": 1784483917260,
+        "equity": 46.3619
+      },
+      {
+        "at": 1784483918214,
+        "equity": 46.3819
+      },
+      {
+        "at": 1784483919237,
+        "equity": 46.3694
+      },
+      {
+        "at": 1784483920611,
+        "equity": 46.3785
+      },
+      {
+        "at": 1784483922684,
+        "equity": 46.432
+      },
+      {
+        "at": 1784483923512,
+        "equity": 46.4609
+      },
+      {
+        "at": 1784483926423,
+        "equity": 46.4756
+      },
+      {
+        "at": 1784483927892,
+        "equity": 46.4649
+      },
+      {
+        "at": 1784483928865,
+        "equity": 46.5263
+      },
+      {
+        "at": 1784469530049,
+        "equity": 41.348266849794605
+      },
+      {
+        "at": 1784483930380,
+        "equity": 46.4649
+      },
+      {
+        "at": 1784483931208,
+        "equity": 46.4516
+      },
+      {
+        "at": 1784483932514,
+        "equity": 46.4558
+      },
+      {
+        "at": 1784483934841,
+        "equity": 46.4355
+      },
+      {
+        "at": 1784483935694,
+        "equity": 46.4243
+      },
+      {
+        "at": 1784483937285,
+        "equity": 46.4173
+      },
+      {
+        "at": 1784483939600,
+        "equity": 46.4026
+      },
+      {
+        "at": 1784483941043,
+        "equity": 46.445
+      },
+      {
+        "at": 1784483944150,
+        "equity": 46.2636
+      },
+      {
+        "at": 1784483945373,
+        "equity": 46.2714
+      },
+      {
+        "at": 1784483946866,
+        "equity": 46.2545
+      },
+      {
+        "at": 1784483948000,
+        "equity": 46.2286
+      },
+      {
+        "at": 1784483949131,
+        "equity": 46.2237
+      },
+      {
+        "at": 1784483950519,
+        "equity": 46.2178
+      },
+      {
+        "at": 1784483952114,
+        "equity": 46.2786
+      },
+      {
+        "at": 1784483953474,
+        "equity": 46.2846
+      },
+      {
+        "at": 1784483954636,
+        "equity": 46.307
+      },
+      {
+        "at": 1784469555535,
+        "equity": 41.348266849794605
+      },
+      {
+        "at": 1784483955974,
+        "equity": 46.3154
+      },
+      {
+        "at": 1784483956953,
+        "equity": 46.2955
+      },
+      {
+        "at": 1784483957966,
+        "equity": 46.32
+      },
+      {
+        "at": 1784483959348,
+        "equity": 46.322
+      },
+      {
+        "at": 1784483960405,
+        "equity": 46.2782
+      },
+      {
+        "at": 1784483961731,
+        "equity": 46.2761
+      },
+      {
+        "at": 1784483962773,
+        "equity": 46.2789
+      },
+      {
+        "at": 1784483964101,
+        "equity": 46.2356
+      },
+      {
+        "at": 1784483965078,
+        "equity": 46.2244
+      },
+      {
+        "at": 1784483966467,
+        "equity": 46.2188
+      },
+      {
+        "at": 1784483967401,
+        "equity": 46.2118
+      },
+      {
+        "at": 1784483968249,
+        "equity": 46.2129
+      },
+      {
+        "at": 1784483969641,
+        "equity": 46.261
+      },
+      {
+        "at": 1784483970515,
+        "equity": 46.2848
+      },
+      {
+        "at": 1784483972143,
+        "equity": 46.2264
+      },
+      {
+        "at": 1784483975490,
+        "equity": 46.2341
+      },
+      {
+        "at": 1784483977220,
+        "equity": 46.4218
+      },
+      {
+        "at": 1784483978896,
+        "equity": 46.417
+      },
+      {
+        "at": 1784483980337,
+        "equity": 46.4479
+      },
+      {
+        "at": 1784483983007,
+        "equity": 46.3953
+      },
+      {
+        "at": 1784469583095,
+        "equity": 41.348266849794605
+      },
+      {
+        "at": 1784483983971,
+        "equity": 46.3873
+      },
+      {
+        "at": 1784483984856,
+        "equity": 46.3999
+      },
+      {
+        "at": 1784483987327,
+        "equity": 46.4868
+      },
+      {
+        "at": 1784483988302,
+        "equity": 46.6445
+      },
+      {
+        "at": 1784483989166,
+        "equity": 46.6214
+      },
+      {
+        "at": 1784483990061,
+        "equity": 46.6186
+      },
+      {
+        "at": 1784483990914,
+        "equity": 46.6347
+      },
+      {
+        "at": 1784483991856,
+        "equity": 46.6193
+      },
+      {
+        "at": 1784483992684,
+        "equity": 46.6137
+      },
+      {
+        "at": 1784483994879,
+        "equity": 46.6109
+      },
+      {
+        "at": 1784483995710,
+        "equity": 46.6099
+      },
+      {
+        "at": 1784483996607,
+        "equity": 46.6102
+      },
+      {
+        "at": 1784483998228,
+        "equity": 46.6277
+      },
+      {
+        "at": 1784483999591,
+        "equity": 46.5405
+      },
+      {
+        "at": 1784484000889,
+        "equity": 46.6153
+      },
+      {
+        "at": 1784484002367,
+        "equity": 46.6437
+      },
+      {
+        "at": 1784484004123,
+        "equity": 46.6787
+      },
+      {
+        "at": 1784484005081,
+        "equity": 46.6795
+      },
+      {
+        "at": 1784484006121,
+        "equity": 46.7045
+      },
+      {
+        "at": 1784484007590,
+        "equity": 46.6716
+      },
+      {
+        "at": 1784469607883,
+        "equity": 41.348266849794605
+      },
+      {
+        "at": 1784484009055,
+        "equity": 46.6926
+      },
+      {
+        "at": 1784484009943,
+        "equity": 46.6856
+      },
+      {
+        "at": 1784484010874,
+        "equity": 46.7822
+      },
+      {
+        "at": 1784484012365,
+        "equity": 46.7149
+      },
+      {
+        "at": 1784484013258,
+        "equity": 46.7045
+      },
+      {
+        "at": 1784484014770,
+        "equity": 46.7003
+      },
+      {
+        "at": 1784484016255,
+        "equity": 46.7197
+      },
+      {
+        "at": 1784484017214,
+        "equity": 46.7344
+      },
+      {
+        "at": 1784484018688,
+        "equity": 46.7737
+      },
+      {
+        "at": 1784484020091,
+        "equity": 46.624
+      },
+      {
+        "at": 1784484021054,
+        "equity": 46.6669
+      },
+      {
+        "at": 1784484022709,
+        "equity": 46.71
+      },
+      {
+        "at": 1784484023803,
+        "equity": 46.7198
+      },
+      {
+        "at": 1784484024739,
+        "equity": 46.7707
+      },
+      {
+        "at": 1784484025731,
+        "equity": 46.7584
+      },
+      {
+        "at": 1784484026680,
+        "equity": 46.7381
+      },
+      {
+        "at": 1784484029341,
+        "equity": 46.772
+      },
+      {
+        "at": 1784484030830,
+        "equity": 46.7615
+      },
+      {
+        "at": 1784484032274,
+        "equity": 46.8082
+      },
+      {
+        "at": 1784469633065,
+        "equity": 41.348266849794605
+      },
+      {
+        "at": 1784484033233,
+        "equity": 46.792
+      },
+      {
+        "at": 1784484034075,
+        "equity": 46.8209
+      },
+      {
+        "at": 1784484035435,
+        "equity": 46.8293
+      },
+      {
+        "at": 1784484036691,
+        "equity": 46.7991
+      },
+      {
+        "at": 1784484038246,
+        "equity": 46.8131
+      },
+      {
+        "at": 1784484039752,
+        "equity": 46.8204
+      },
+      {
+        "at": 1784484041047,
+        "equity": 46.8467
+      },
+      {
+        "at": 1784484042466,
+        "equity": 46.7995
+      },
+      {
+        "at": 1784484043641,
+        "equity": 46.8142
+      },
+      {
+        "at": 1784484044836,
+        "equity": 46.8353
+      },
+      {
+        "at": 1784484045887,
+        "equity": 46.8752
+      },
+      {
+        "at": 1784484046847,
+        "equity": 46.7817
+      },
+      {
+        "at": 1784484047690,
+        "equity": 46.741
+      },
+      {
+        "at": 1784484048550,
+        "equity": 46.7656
+      },
+      {
+        "at": 1784484049893,
+        "equity": 46.7298
+      },
+      {
+        "at": 1784484051296,
+        "equity": 46.6629
+      },
+      {
+        "at": 1784484052268,
+        "equity": 46.5921
+      },
+      {
+        "at": 1784484053587,
+        "equity": 46.6362
+      },
+      {
+        "at": 1784484055059,
+        "equity": 46.6782
+      },
+      {
+        "at": 1784484056455,
+        "equity": 46.6592
+      },
+      {
+        "at": 1784469657238,
+        "equity": 41.348266849794605
+      },
+      {
+        "at": 1784484057509,
+        "equity": 46.5334
+      },
+      {
+        "at": 1784484058903,
+        "equity": 46.6378
+      },
+      {
+        "at": 1784484059783,
+        "equity": 46.6594
+      },
+      {
+        "at": 1784484062113,
+        "equity": 46.8223
+      },
+      {
+        "at": 1784484063061,
+        "equity": 47.026
+      },
+      {
+        "at": 1784484064376,
+        "equity": 46.948
+      },
+      {
+        "at": 1784484065742,
+        "equity": 46.8642
+      },
+      {
+        "at": 1784484066583,
+        "equity": 46.865
+      },
+      {
+        "at": 1784484068233,
+        "equity": 46.9275
+      },
+      {
+        "at": 1784484069499,
+        "equity": 46.9324
+      },
+      {
+        "at": 1784484070844,
+        "equity": 46.9072
+      },
+      {
+        "at": 1784484071670,
+        "equity": 46.9353
+      },
+      {
+        "at": 1784484072973,
+        "equity": 47.0359
+      },
+      {
+        "at": 1784484074501,
+        "equity": 47.0756
+      },
+      {
+        "at": 1784484075470,
+        "equity": 47.0875
+      },
+      {
+        "at": 1784484076461,
+        "equity": 47.1579
+      },
+      {
+        "at": 1784484077439,
+        "equity": 47.0727
+      },
+      {
+        "at": 1784484078973,
+        "equity": 47.0629
+      },
+      {
+        "at": 1784484080335,
+        "equity": 47.0671
+      },
+      {
+        "at": 1784484081605,
+        "equity": 47.1114
+      },
+      {
+        "at": 1784484082433,
+        "equity": 47.0864
+      },
+      {
+        "at": 1784469683209,
+        "equity": 41.348266849794605
+      },
+      {
+        "at": 1784484083825,
+        "equity": 47.1242
+      },
+      {
+        "at": 1784484084873,
+        "equity": 47.141
+      },
+      {
+        "at": 1784484085741,
+        "equity": 47.3813
+      },
+      {
+        "at": 1784484087009,
+        "equity": 47.3552
+      },
+      {
+        "at": 1784484088035,
+        "equity": 47.443
+      },
+      {
+        "at": 1784484089441,
+        "equity": 47.4641
+      },
+      {
+        "at": 1784484090558,
+        "equity": 47.496
+      },
+      {
+        "at": 1784484091386,
+        "equity": 47.4925
+      },
+      {
+        "at": 1784484092945,
+        "equity": 47.6201
+      },
+      {
+        "at": 1784484094268,
+        "equity": 47.6468
+      },
+      {
+        "at": 1784484095354,
+        "equity": 47.6637
+      },
+      {
+        "at": 1784484096815,
+        "equity": 47.6678
+      },
+      {
+        "at": 1784484098208,
+        "equity": 47.6288
+      },
+      {
+        "at": 1784484099598,
+        "equity": 47.5937
+      },
+      {
+        "at": 1784484100401,
+        "equity": 47.6266
+      },
+      {
+        "at": 1784484101308,
+        "equity": 47.6344
+      },
+      {
+        "at": 1784484102152,
+        "equity": 47.6043
+      },
+      {
+        "at": 1784484102980,
+        "equity": 47.6138
+      },
+      {
+        "at": 1784484103818,
+        "equity": 47.6236
+      },
+      {
+        "at": 1784484105459,
+        "equity": 47.5542
+      },
+      {
+        "at": 1784484107084,
+        "equity": 47.5922
+      },
+      {
+        "at": 1784484108035,
+        "equity": 47.5929
+      },
+      {
+        "at": 1784484108904,
+        "equity": 47.4908
+      },
+      {
+        "at": 1784469709154,
+        "equity": 41.348266849794605
+      },
+      {
+        "at": 1784484109885,
+        "equity": 47.4044
+      },
+      {
+        "at": 1784484111523,
+        "equity": 47.5336
+      },
+      {
+        "at": 1784484112972,
+        "equity": 47.4617
+      },
+      {
+        "at": 1784484113857,
+        "equity": 47.4148
+      },
+      {
+        "at": 1784484115194,
+        "equity": 47.3875
+      },
+      {
+        "at": 1784484116693,
+        "equity": 47.4358
+      },
+      {
+        "at": 1784484118238,
+        "equity": 47.5774
+      },
+      {
+        "at": 1784484120007,
+        "equity": 47.5872
+      },
+      {
+        "at": 1784484121056,
+        "equity": 47.5978
+      },
+      {
+        "at": 1784484122625,
+        "equity": 47.6377
+      },
+      {
+        "at": 1784484123595,
+        "equity": 47.7167
+      },
+      {
+        "at": 1784484125198,
+        "equity": 47.6734
+      },
+      {
+        "at": 1784484126168,
+        "equity": 47.6806
+      },
+      {
+        "at": 1784484127119,
+        "equity": 47.6304
+      },
+      {
+        "at": 1784484128914,
+        "equity": 47.6793
+      },
+      {
+        "at": 1784484130303,
+        "equity": 47.8964
+      },
+      {
+        "at": 1784484131801,
+        "equity": 47.8733
+      },
+      {
+        "at": 1784484133537,
+        "equity": 47.8934
+      },
+      {
+        "at": 1784469733680,
+        "equity": 41.348266849794605
+      },
+      {
+        "at": 1784484135292,
+        "equity": 48.0003
+      },
+      {
+        "at": 1784484136850,
+        "equity": 47.9336
+      },
+      {
+        "at": 1784484138995,
+        "equity": 47.9262
+      },
+      {
+        "at": 1784484139967,
+        "equity": 47.9038
+      },
+      {
+        "at": 1784484140933,
+        "equity": 47.9073
+      },
+      {
+        "at": 1784484141946,
+        "equity": 47.9708
+      },
+      {
+        "at": 1784484143456,
+        "equity": 48.0446
+      },
+      {
+        "at": 1784484144342,
+        "equity": 48.0172
+      },
+      {
+        "at": 1784484145369,
+        "equity": 48.056
+      },
+      {
+        "at": 1784484146948,
+        "equity": 48.0791
+      },
+      {
+        "at": 1784484148422,
+        "equity": 48.1962
+      },
+      {
+        "at": 1784484149713,
+        "equity": 48.1927
+      },
+      {
+        "at": 1784484151228,
+        "equity": 48.1728
+      },
+      {
+        "at": 1784484152153,
+        "equity": 48.191
+      },
+      {
+        "at": 1784484154086,
+        "equity": 48.1875
+      },
+      {
+        "at": 1784484155675,
+        "equity": 48.1721
+      },
+      {
+        "at": 1784484156556,
+        "equity": 48.1826
+      },
+      {
+        "at": 1784484157799,
+        "equity": 48.0724
+      },
+      {
+        "at": 1784484158580,
+        "equity": 48.0801
+      },
+      {
+        "at": 1784469759584,
+        "equity": 41.348266849794605
+      },
+      {
+        "at": 1784484159834,
+        "equity": 48.0829
+      },
+      {
+        "at": 1784484160651,
+        "equity": 48.0598
+      },
+      {
+        "at": 1784484162719,
+        "equity": 48.0661
+      },
+      {
+        "at": 1784484165434,
+        "equity": 48.1661
+      },
+      {
+        "at": 1784484166350,
+        "equity": 48.1549
+      },
+      {
+        "at": 1784484167158,
+        "equity": 48.1465
+      },
+      {
+        "at": 1784484169553,
+        "equity": 48.1416
+      },
+      {
+        "at": 1784484171022,
+        "equity": 48.2439
+      },
+      {
+        "at": 1784484172309,
+        "equity": 48.2039
+      },
+      {
+        "at": 1784484173221,
+        "equity": 48.1671
+      },
+      {
+        "at": 1784484174618,
+        "equity": 48.1456
+      },
+      {
+        "at": 1784484176107,
+        "equity": 48.1729
+      },
+      {
+        "at": 1784484177501,
+        "equity": 48.2102
+      },
+      {
+        "at": 1784484178314,
+        "equity": 48.1856
+      },
+      {
+        "at": 1784484179825,
+        "equity": 48.1793
+      },
+      {
+        "at": 1784484180753,
+        "equity": 48.1947
+      },
+      {
+        "at": 1784484182077,
+        "equity": 48.2659
+      },
+      {
+        "at": 1784484182949,
+        "equity": 48.2964
+      },
+      {
+        "at": 1784484183843,
+        "equity": 48.3511
+      },
+      {
+        "at": 1784469785510,
+        "equity": 41.348266849794605
+      },
+      {
+        "at": 1784484186258,
+        "equity": 48.4295
+      },
+      {
+        "at": 1784484187050,
+        "equity": 48.4043
+      },
+      {
+        "at": 1784484188554,
+        "equity": 48.4038
+      },
+      {
+        "at": 1784484189363,
+        "equity": 48.4645
+      },
+      {
+        "at": 1784484190933,
+        "equity": 48.4378
+      },
+      {
+        "at": 1784484191903,
+        "equity": 48.4097
+      },
+      {
+        "at": 1784484193624,
+        "equity": 48.2692
+      },
+      {
+        "at": 1784484194613,
+        "equity": 48.2474
+      },
+      {
+        "at": 1784484195891,
+        "equity": 48.2628
+      },
+      {
+        "at": 1784484197371,
+        "equity": 48.1918
+      },
+      {
+        "at": 1784484198294,
+        "equity": 48.0917
+      },
+      {
+        "at": 1784484199783,
+        "equity": 48.0914
+      },
+      {
+        "at": 1784484200617,
+        "equity": 48.0872
+      },
+      {
+        "at": 1784484202384,
+        "equity": 48.0788
+      },
+      {
+        "at": 1784484203375,
+        "equity": 48.0382
+      },
+      {
+        "at": 1784484204678,
+        "equity": 48.0731
+      },
+      {
+        "at": 1784484206432,
+        "equity": 48.0957
+      },
+      {
+        "at": 1784484207680,
+        "equity": 48.0766
+      },
+      {
+        "at": 1784484208538,
+        "equity": 48.1741
+      },
+      {
+        "at": 1784484210059,
+        "equity": 48.1547
+      },
+      {
+        "at": 1784484211572,
+        "equity": 48.2355
+      },
+      {
+        "at": 1784484212859,
+        "equity": 48.2966
+      },
+      {
+        "at": 1784469813134,
+        "equity": 41.348266849794605
+      },
+      {
+        "at": 1784484213855,
+        "equity": 48.2521
+      },
+      {
+        "at": 1784484214850,
+        "equity": 48.245
+      },
+      {
+        "at": 1784484215725,
+        "equity": 48.252
+      },
+      {
+        "at": 1784484217044,
+        "equity": 48.2471
+      },
+      {
+        "at": 1784484217889,
+        "equity": 48.2611
+      },
+      {
+        "at": 1784484219332,
+        "equity": 48.193
+      },
+      {
+        "at": 1784484220169,
+        "equity": 48.2365
+      },
+      {
+        "at": 1784484221040,
+        "equity": 48.2124
+      },
+      {
+        "at": 1784484222520,
+        "equity": 48.2075
+      }
+    ],
+    "positions": {
+      "KAITO-USDT:short": {
+        "symbol": "KAITO-USDT",
+        "side": "short",
+        "size": 35126.0,
+        "entry_price": 0.9675,
+        "mark_price": 0.8924,
+        "unrealized_pnl": 2.6379907257185904,
+        "realized_pnl": 0.0,
+        "leverage": 7.0,
+        "margin": 4.854966762664512,
+        "notional": 33.98476733865159,
+        "tp_price": 0.8804232038180536,
+        "sl_price": 0.9961730844978769,
+        "pattern_id": "KAITO-USDT:short:1784461232588"
+      },
+      "BILL-USDT:short": {
+        "symbol": "BILL-USDT",
+        "side": "short",
+        "size": 1247894.0,
+        "entry_price": 0.0272,
+        "mark_price": 0.02622,
+        "unrealized_pnl": 1.2229369810960802,
+        "realized_pnl": 0.0,
+        "leverage": 7.0,
+        "margin": 4.848962957115662,
+        "notional": 33.94274069980963,
+        "tp_price": 0.02257595701773856,
+        "sl_price": 0.02872262808194229,
+        "pattern_id": "BILL-USDT:short:1784461280041"
+      },
+      "SKL-USDT:short": {
+        "symbol": "SKL-USDT",
+        "side": "short",
+        "size": 8243259.0,
+        "entry_price": 0.00411,
+        "mark_price": 0.003986,
+        "unrealized_pnl": 1.0221642269654794,
+        "realized_pnl": 0.0,
+        "leverage": 7.0,
+        "margin": 4.839971166852673,
+        "notional": 33.879798167968715,
+        "tp_price": 0.0038280710287551738,
+        "sl_price": 0.004202834986693945,
+        "pattern_id": "SKL-USDT:short:1784461374443"
+      },
+      "ZORA-USDT:short": {
+        "symbol": "ZORA-USDT",
+        "side": "short",
+        "size": 5083910.0,
+        "entry_price": 0.00666,
+        "mark_price": 0.00635,
+        "unrealized_pnl": 1.576012224384994,
+        "realized_pnl": 0.0,
+        "leverage": 7.0,
+        "margin": 4.836977610324446,
+        "notional": 33.85884327227112,
+        "tp_price": 0.006141260889255676,
+        "sl_price": 0.00683081301801282,
+        "pattern_id": "ZORA-USDT:short:1784461413179"
+      },
+      "LAB-USDT:long": {
+        "symbol": "LAB-USDT",
+        "side": "long",
+        "size": 199398.0,
+        "entry_price": 0.1697,
+        "mark_price": 0.1703,
+        "unrealized_pnl": 0.1196390147459974,
+        "realized_pnl": 0.0,
+        "leverage": 7.0,
+        "margin": 4.8339859053321845,
+        "notional": 33.83790133732529,
+        "tp_price": 0.19564970096991255,
+        "sl_price": 0.16115515221930954,
+        "pattern_id": "LAB-USDT:long:1784461453833"
+      },
+      "HOME-USDT:short": {
+        "symbol": "HOME-USDT",
+        "side": "short",
+        "size": 3947371.0,
+        "entry_price": 0.00828,
+        "mark_price": 0.00804,
+        "unrealized_pnl": 0.9473691523883147,
+        "realized_pnl": 0.0,
+        "leverage": 7.0,
+        "margin": 4.669176536771001,
+        "notional": 32.684235757397005,
+        "tp_price": 0.006921336874561552,
+        "sl_price": 0.008727387413271906,
+        "pattern_id": "HOME-USDT:short:1784464018339"
+      },
+      "BANK-USDT:short": {
+        "symbol": "BANK-USDT",
+        "side": "short",
+        "size": 70040.0,
+        "entry_price": 0.17802,
+        "mark_price": 0.18918,
+        "unrealized_pnl": -0.7816490333831907,
+        "realized_pnl": 0.0,
+        "leverage": 5.0,
+        "margin": 2.4937125613418627,
+        "notional": 12.468562806709313,
+        "tp_price": 0.13449944551480184,
+        "sl_price": 0.1923506666168692,
+        "pattern_id": "BANK-USDT:short:1784465028598"
+      },
+      "VANRY-USDT:short": {
+        "symbol": "VANRY-USDT",
+        "side": "short",
+        "size": 7170063.0,
+        "entry_price": 0.0057,
+        "mark_price": 0.005684,
+        "unrealized_pnl": 0.11472101004075715,
+        "realized_pnl": 0.0,
+        "leverage": 8.0,
+        "margin": 5.108669978377343,
+        "notional": 40.86935982701874,
+        "tp_price": 0.004985491043038655,
+        "sl_price": 0.00593527709557245,
+        "pattern_id": "VANRY-USDT:short:1784468547023"
+      }
+    },
+    "universe_size": 481
+  },
+  "_last_lesson_peak": 41.37751517767846,
+  "last_executed_decision": {
+    "ts": 1784468548.2519453,
+    "action": "open",
+    "instId": "VANRY-USDT",
+    "side": "sell",
+    "ok": true
+  },
+  "_lesson_throttle": {
+    "drawdown_recovery": 1784460926.161163
+  }
+}

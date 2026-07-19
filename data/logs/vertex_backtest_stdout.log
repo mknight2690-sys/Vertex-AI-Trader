@@ -1,0 +1,123 @@
+Universe: 486 USDT swap instruments
+Testing sample: 486 assets
+[20/486] AIA-USDT error: HTTP 429 /api/v1/market/candles?instId=AIA-USDT&bar=5m&limit=1000
+[21/486] AIGENSYN-USDT error: HTTP 429 /api/v1/market/candles?instId=AIGENSYN-USDT&bar=5m&limit=1000
+[22/486] AIXBT-USDT error: HTTP 429 /api/v1/market/candles?instId=AIXBT-USDT&bar=5m&limit=1000
+[23/486] AKT-USDT error: HTTP 429 /api/v1/market/candles?instId=AKT-USDT&bar=5m&limit=1000
+[24/486] ALAB-USDT error: HTTP 429 /api/v1/market/candles?instId=ALAB-USDT&bar=5m&limit=1000
+[25/486] ALCH-USDT error: HTTP 429 /api/v1/market/candles?instId=ALCH-USDT&bar=5m&limit=1000
+[26/486] ALGO-USDT error: HTTP 429 /api/v1/market/candles?instId=ALGO-USDT&bar=5m&limit=1000
+[27/486] ALICE-USDT error: HTTP 429 /api/v1/market/candles?instId=ALICE-USDT&bar=5m&limit=1000
+[28/486] ALT-USDT error: HTTP 429 /api/v1/market/candles?instId=ALT-USDT&bar=5m&limit=1000
+[29/486] AMAT-USDT error: HTTP 429 /api/v1/market/candles?instId=AMAT-USDT&bar=5m&limit=1000
+[30/486] AMD-USDT error: HTTP 429 /api/v1/market/candles?instId=AMD-USDT&bar=5m&limit=1000
+[31/486] AMZN-USDT error: HTTP 429 /api/v1/market/candles?instId=AMZN-USDT&bar=5m&limit=1000
+[32/486] ANIME-USDT error: HTTP 429 /api/v1/market/candles?instId=ANIME-USDT&bar=5m&limit=1000
+[33/486] ANKR-USDT error: HTTP 429 /api/v1/market/candles?instId=ANKR-USDT&bar=5m&limit=1000
+[34/486] ANTHROPIC-USDT error: HTTP 429 /api/v1/market/candles?instId=ANTHROPIC-USDT&bar=5m&limit=1000
+[35/486] APE-USDT error: HTTP 429 /api/v1/market/candles?instId=APE-USDT&bar=5m&limit=1000
+[36/486] APEX-USDT error: HTTP 429 /api/v1/market/candles?instId=APEX-USDT&bar=5m&limit=1000
+[37/486] API3-USDT error: HTTP 429 /api/v1/market/candles?instId=API3-USDT&bar=5m&limit=1000
+[38/486] APR-USDT error: HTTP 429 /api/v1/market/candles?instId=APR-USDT&bar=5m&limit=1000
+[39/486] APT-USDT error: HTTP 429 /api/v1/market/candles?instId=APT-USDT&bar=5m&limit=1000
+[40/486] AR-USDT error: HTTP 429 /api/v1/market/candles?instId=AR-USDT&bar=5m&limit=1000
+[41/486] ARB-USDT error: HTTP 429 /api/v1/market/candles?instId=ARB-USDT&bar=5m&limit=1000
+[42/486] ARC-USDT error: HTTP 429 /api/v1/market/candles?instId=ARC-USDT&bar=5m&limit=1000
+[43/486] ARKM-USDT error: HTTP 429 /api/v1/market/candles?instId=ARKM-USDT&bar=5m&limit=1000
+[44/486] ARM-USDT error: HTTP 429 /api/v1/market/candles?instId=ARM-USDT&bar=5m&limit=1000
+[45/486] ARPA-USDT error: HTTP 429 /api/v1/market/candles?instId=ARPA-USDT&bar=5m&limit=1000
+[46/486] ARX-USDT error: HTTP 429 /api/v1/market/candles?instId=ARX-USDT&bar=5m&limit=1000
+[47/486] ASML-USDT error: HTTP 429 /api/v1/market/candles?instId=ASML-USDT&bar=5m&limit=1000
+[48/486] ASTER-USDT error: HTTP 429 /api/v1/market/candles?instId=ASTER-USDT&bar=5m&limit=1000
+[49/486] ASTR-USDT error: HTTP 429 /api/v1/market/candles?instId=ASTR-USDT&bar=5m&limit=1000
+[50/486] ASTS-USDT error: HTTP 429 /api/v1/market/candles?instId=ASTS-USDT&bar=5m&limit=1000
+[51/486] AT-USDT error: HTTP 429 /api/v1/market/candles?instId=AT-USDT&bar=5m&limit=1000
+[52/486] ATH-USDT error: HTTP 429 /api/v1/market/candles?instId=ATH-USDT&bar=5m&limit=1000
+[53/486] ATOM-USDT error: HTTP 429 /api/v1/market/candles?instId=ATOM-USDT&bar=5m&limit=1000
+[54/486] AVAAI-USDT error: HTTP 429 /api/v1/market/candles?instId=AVAAI-USDT&bar=5m&limit=1000
+[55/486] AVAX-USDT error: HTTP 429 /api/v1/market/candles?instId=AVAX-USDT&bar=5m&limit=1000
+[56/486] AVGO-USDT error: HTTP 429 /api/v1/market/candles?instId=AVGO-USDT&bar=5m&limit=1000
+[57/486] AVNT-USDT error: HTTP 429 /api/v1/market/candles?instId=AVNT-USDT&bar=5m&limit=1000
+[58/486] AWE-USDT error: HTTP 429 /api/v1/market/candles?instId=AWE-USDT&bar=5m&limit=1000
+[59/486] AXL-USDT error: HTTP 429 /api/v1/market/candles?instId=AXL-USDT&bar=5m&limit=1000
+[60/486] AXS-USDT error: HTTP 429 /api/v1/market/candles?instId=AXS-USDT&bar=5m&limit=1000
+[61/486] AXTI-USDT error: HTTP 429 /api/v1/market/candles?instId=AXTI-USDT&bar=5m&limit=1000
+[62/486] AZTEC-USDT error: HTTP 429 /api/v1/market/candles?instId=AZTEC-USDT&bar=5m&limit=1000
+[63/486] B-USDT error: HTTP 429 /api/v1/market/candles?instId=B-USDT&bar=5m&limit=1000
+[64/486] BABY-USDT error: HTTP 429 /api/v1/market/candles?instId=BABY-USDT&bar=5m&limit=1000
+[65/486] BAN-USDT error: HTTP 429 /api/v1/market/candles?instId=BAN-USDT&bar=5m&limit=1000
+[66/486] BANANA-USDT error: HTTP 429 /api/v1/market/candles?instId=BANANA-USDT&bar=5m&limit=1000
+[67/486] BANANAS31-USDT error: HTTP 429 /api/v1/market/candles?instId=BANANAS31-USDT&bar=5m&limit=1000
+[68/486] BAND-USDT error: HTTP 429 /api/v1/market/candles?instId=BAND-USDT&bar=5m&limit=1000
+[69/486] BANK-USDT error: HTTP 429 /api/v1/market/candles?instId=BANK-USDT&bar=5m&limit=1000
+[70/486] BARD-USDT error: HTTP 429 /api/v1/market/candles?instId=BARD-USDT&bar=5m&limit=1000
+[71/486] BAS-USDT error: HTTP 429 /api/v1/market/candles?instId=BAS-USDT&bar=5m&limit=1000
+[72/486] BASED-USDT error: HTTP 429 /api/v1/market/candles?instId=BASED-USDT&bar=5m&limit=1000
+[73/486] BAT-USDT error: HTTP 429 /api/v1/market/candles?instId=BAT-USDT&bar=5m&limit=1000
+[74/486] BCH-USDT error: HTTP 429 /api/v1/market/candles?instId=BCH-USDT&bar=5m&limit=1000
+[75/486] BE-USDT error: HTTP 429 /api/v1/market/candles?instId=BE-USDT&bar=5m&limit=1000
+[76/486] BEAM-USDT error: HTTP 429 /api/v1/market/candles?instId=BEAM-USDT&bar=5m&limit=1000
+[77/486] BEAT-USDT error: HTTP 429 /api/v1/market/candles?instId=BEAT-USDT&bar=5m&limit=1000
+[78/486] BERA-USDT error: HTTP 429 /api/v1/market/candles?instId=BERA-USDT&bar=5m&limit=1000
+[79/486] BIGTIME-USDT error: HTTP 429 /api/v1/market/candles?instId=BIGTIME-USDT&bar=5m&limit=1000
+[80/486] BILL-USDT error: HTTP 429 /api/v1/market/candles?instId=BILL-USDT&bar=5m&limit=1000
+[81/486] BIO-USDT error: HTTP 429 /api/v1/market/candles?instId=BIO-USDT&bar=5m&limit=1000
+[82/486] BIRB-USDT error: HTTP 429 /api/v1/market/candles?instId=BIRB-USDT&bar=5m&limit=1000
+[83/486] BLEND-USDT error: HTTP 429 /api/v1/market/candles?instId=BLEND-USDT&bar=5m&limit=1000
+[84/486] BLESS-USDT error: HTTP 429 /api/v1/market/candles?instId=BLESS-USDT&bar=5m&limit=1000
+[85/486] BLUAI-USDT error: HTTP 429 /api/v1/market/candles?instId=BLUAI-USDT&bar=5m&limit=1000
+[86/486] BLUR-USDT error: HTTP 429 /api/v1/market/candles?instId=BLUR-USDT&bar=5m&limit=1000
+[87/486] BMNR-USDT error: HTTP 429 /api/v1/market/candles?instId=BMNR-USDT&bar=5m&limit=1000
+[88/486] BNB-USDT error: HTTP 429 /api/v1/market/candles?instId=BNB-USDT&bar=5m&limit=1000
+[89/486] BOME-USDT error: HTTP 429 /api/v1/market/candles?instId=BOME-USDT&bar=5m&limit=1000
+[90/486] BRETT-USDT error: HTTP 429 /api/v1/market/candles?instId=BRETT-USDT&bar=5m&limit=1000
+[91/486] BREV-USDT error: HTTP 429 /api/v1/market/candles?instId=BREV-USDT&bar=5m&limit=1000
+[92/486] BSB-USDT error: HTTP 429 /api/v1/market/candles?instId=BSB-USDT&bar=5m&limit=1000
+[93/486] BSV-USDT error: HTTP 429 /api/v1/market/candles?instId=BSV-USDT&bar=5m&limit=1000
+[94/486] BTC-USDT error: HTTP 429 /api/v1/market/candles?instId=BTC-USDT&bar=5m&limit=1000
+[95/486] BTCDOM-USDT error: HTTP 429 /api/v1/market/candles?instId=BTCDOM-USDT&bar=5m&limit=1000
+[96/486] BTW-USDT error: HTTP 429 /api/v1/market/candles?instId=BTW-USDT&bar=5m&limit=1000
+[97/486] BZ-USDT error: HTTP 429 /api/v1/market/candles?instId=BZ-USDT&bar=5m&limit=1000
+[98/486] C-USDT error: HTTP 429 /api/v1/market/candles?instId=C-USDT&bar=5m&limit=1000
+[99/486] C98-USDT error: HTTP 429 /api/v1/market/candles?instId=C98-USDT&bar=5m&limit=1000
+[100/486] CAKE-USDT error: HTTP 429 /api/v1/market/candles?instId=CAKE-USDT&bar=5m&limit=1000
+[101/486] CAP-USDT error: HTTP 429 /api/v1/market/candles?instId=CAP-USDT&bar=5m&limit=1000
+[102/486] CARV-USDT error: HTTP 429 /api/v1/market/candles?instId=CARV-USDT&bar=5m&limit=1000
+[103/486] CATI-USDT error: HTTP 429 /api/v1/market/candles?instId=CATI-USDT&bar=5m&limit=1000
+[104/486] CBRS-USDT error: HTTP 429 /api/v1/market/candles?instId=CBRS-USDT&bar=5m&limit=1000
+[105/486] CC-USDT error: HTTP 429 /api/v1/market/candles?instId=CC-USDT&bar=5m&limit=1000
+[106/486] CELO-USDT error: HTTP 429 /api/v1/market/candles?instId=CELO-USDT&bar=5m&limit=1000
+[107/486] CELR-USDT error: HTTP 429 /api/v1/market/candles?instId=CELR-USDT&bar=5m&limit=1000
+[108/486] CETUS-USDT error: HTTP 429 /api/v1/market/candles?instId=CETUS-USDT&bar=5m&limit=1000
+[109/486] CFG-USDT error: HTTP 429 /api/v1/market/candles?instId=CFG-USDT&bar=5m&limit=1000
+[110/486] CGPT-USDT error: HTTP 429 /api/v1/market/candles?instId=CGPT-USDT&bar=5m&limit=1000
+[111/486] CHILLGUY-USDT error: HTTP 429 /api/v1/market/candles?instId=CHILLGUY-USDT&bar=5m&limit=1000
+[112/486] CHIP-USDT error: HTTP 429 /api/v1/market/candles?instId=CHIP-USDT&bar=5m&limit=1000
+[113/486] CHR-USDT error: HTTP 429 /api/v1/market/candles?instId=CHR-USDT&bar=5m&limit=1000
+[114/486] CHZ-USDT error: HTTP 429 /api/v1/market/candles?instId=CHZ-USDT&bar=5m&limit=1000
+[115/486] CL-USDT error: HTTP 429 /api/v1/market/candles?instId=CL-USDT&bar=5m&limit=1000
+[116/486] CLANKER-USDT error: HTTP 429 /api/v1/market/candles?instId=CLANKER-USDT&bar=5m&limit=1000
+[117/486] CLO-USDT error: HTTP 429 /api/v1/market/candles?instId=CLO-USDT&bar=5m&limit=1000
+[118/486] COHR-USDT error: HTTP 429 /api/v1/market/candles?instId=COHR-USDT&bar=5m&limit=1000
+[119/486] COIN-USDT error: HTTP 429 /api/v1/market/candles?instId=COIN-USDT&bar=5m&limit=1000
+[120/486] COLLECT-USDT error: HTTP 429 /api/v1/market/candles?instId=COLLECT-USDT&bar=5m&limit=1000
+  fetched 140/486
+  fetched 160/486
+  fetched 180/486
+  fetched 200/486
+  fetched 220/486
+  fetched 240/486
+  fetched 260/486
+  fetched 280/486
+  fetched 300/486
+  fetched 320/486
+  fetched 340/486
+  fetched 360/486
+  fetched 380/486
+  fetched 400/486
+  fetched 420/486
+  fetched 440/486
+  fetched 460/486
+  fetched 480/486
+Fetch done in 6936.0s, 385 assets usable
+Window: 2026-07-12T03:50:00+00:00 -> 2026-07-15T17:00:00+00:00

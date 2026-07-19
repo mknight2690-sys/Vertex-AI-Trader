@@ -1,0 +1,105 @@
+{
+  "mode": "offline_params_plus_persistent_learning",
+  "note": "Params = current $880.74 config. Learning = copy of live learning_memory.json + same evaluate_setup/size_mult/lev_mult/veto rules as demo. No writes to live demo files; demo process not controlled.",
+  "params_label_final_equity": 880.74,
+  "live_learning_seed_trades": 17,
+  "params_only_90d": {
+    "final_equity": 880.74,
+    "total_trades": 783
+  },
+  "with_learning_90d": {
+    "final_equity": 456.42,
+    "return_pct": 1041.05,
+    "total_trades": 724,
+    "wins": 202,
+    "losses": 522,
+    "win_rate": 0.279,
+    "fees_paid": 28.16,
+    "max_equity": 520.09,
+    "min_equity": 16.51,
+    "target_met": true,
+    "learn_skips": 208,
+    "learn_takes": 732,
+    "learn_memory_trades": 749,
+    "assets": 481,
+    "bars": 2160,
+    "start_equity": 40.0
+  },
+  "fresh_40_each_month_live_learn_seed": [
+    {
+      "month_index": 1,
+      "label": "month_1",
+      "final_equity": 30.68,
+      "gain_usd": -9.32,
+      "return_pct": -23.3,
+      "total_trades": 222,
+      "win_rate": 0.2748,
+      "min_equity": 16.51,
+      "max_equity": 73.88,
+      "learn_skips": 18,
+      "learn_takes": 230,
+      "target_met_120": false
+    },
+    {
+      "month_index": 2,
+      "label": "month_2",
+      "final_equity": 19.0,
+      "gain_usd": -21.0,
+      "return_pct": -52.49,
+      "total_trades": 383,
+      "win_rate": 0.2376,
+      "min_equity": 9.56,
+      "max_equity": 40.63,
+      "learn_skips": 84,
+      "learn_takes": 400,
+      "target_met_120": false
+    },
+    {
+      "month_index": 3,
+      "label": "month_3",
+      "final_equity": 134.73,
+      "gain_usd": 94.73,
+      "return_pct": 236.82,
+      "total_trades": 333,
+      "win_rate": 0.2643,
+      "min_equity": 19.79,
+      "max_equity": 166.98,
+      "learn_skips": 59,
+      "learn_takes": 341,
+      "target_met_120": true
+    }
+  ],
+  "average_monthly_end_equity_fresh_40": 61.47,
+  "average_monthly_gain_usd_fresh_40": 21.47,
+  "average_monthly_return_pct_fresh_40": 53.68,
+  "compounded_carry_learn_and_equity": [
+    {
+      "month": 1,
+      "equity_before": 40.0,
+      "equity_after": 30.68,
+      "trades": 222,
+      "learn_skips": 18,
+      "min_equity": 16.51,
+      "max_equity": 73.88
+    },
+    {
+      "month": 2,
+      "equity_before": 30.68,
+      "equity_after": 18.07,
+      "trades": 388,
+      "learn_skips": 185,
+      "min_equity": 12.31,
+      "max_equity": 30.68
+    },
+    {
+      "month": 3,
+      "equity_before": 18.07,
+      "equity_after": 17.3,
+      "trades": 320,
+      "learn_skips": 195,
+      "min_equity": 13.57,
+      "max_equity": 58.73
+    }
+  ],
+  "compounded_end_equity": 17.3
+}

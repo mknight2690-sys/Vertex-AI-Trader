@@ -1,0 +1,723 @@
+{
+  "trades": [
+    {
+      "pattern_id": "BANK-USDT:short:1784460923694",
+      "symbol": "BANK-USDT",
+      "direction": "short",
+      "trend_direction": "short",
+      "momentum_score": 46.846919093222795,
+      "volume_ratio": 1.6020792857432065,
+      "timeframe_alignment": {
+        "1H": "short"
+      },
+      "candlestick_patterns": [
+        "momentum_burst"
+      ],
+      "entry_price": 0.17396,
+      "leverage_used": 9.0,
+      "position_size_pct": 13.58113688578041,
+      "signal_strength": 100.0,
+      "exit_price": 0.17418,
+      "pnl_pct": -0.011381926879742366,
+      "pnl_usd": -0.06183180279108982,
+      "exit_reason": "sl",
+      "entry_time": "2026-07-19T11:35:24.611744+00:00",
+      "exit_time": "2026-07-19T11:35:26.141087+00:00",
+      "lessons_learned": "LOSER: SHORT BANK-USDT. Failed patterns: momentum_burst. Signal: 100. Avoid repeating this setup.",
+      "confidence_adjustment": -5.0,
+      "pattern_hash": "278801fbd6d6e3ae",
+      "tp_pct": 8.0,
+      "sl_pct": 0.4112942448465943
+    },
+    {
+      "pattern_id": "BANK-USDT:short:1784460958443",
+      "symbol": "BANK-USDT",
+      "direction": "short",
+      "trend_direction": "short",
+      "momentum_score": 48.04285473257971,
+      "volume_ratio": 1.6020792857432065,
+      "timeframe_alignment": {
+        "1H": "short"
+      },
+      "candlestick_patterns": [
+        "momentum_burst"
+      ],
+      "entry_price": 0.17549,
+      "leverage_used": 9.0,
+      "position_size_pct": 13.58113688578041,
+      "signal_strength": 100.0,
+      "exit_price": 0.17501,
+      "pnl_pct": 0.013816787281326992,
+      "pnl_usd": 0.07451684193126443,
+      "exit_reason": "tp",
+      "entry_time": "2026-07-19T11:35:59.564411+00:00",
+      "exit_time": "2026-07-19T11:36:01.149761+00:00",
+      "lessons_learned": "WINNER: SHORT BANK-USDT. Patterns: momentum_burst. Signal strength: 100. Leverage: 9x was optimal.",
+      "confidence_adjustment": 3.0,
+      "pattern_hash": "278801fbd6d6e3ae",
+      "tp_pct": 8.0,
+      "sl_pct": 0.4112942448465943
+    },
+    {
+      "pattern_id": "BANK-USDT:short:1784460993484",
+      "symbol": "BANK-USDT",
+      "direction": "short",
+      "trend_direction": "short",
+      "momentum_score": 47.18318774528421,
+      "volume_ratio": 1.6153538622961396,
+      "timeframe_alignment": {
+        "1H": "short"
+      },
+      "candlestick_patterns": [
+        "momentum_burst"
+      ],
+      "entry_price": 0.17439,
+      "leverage_used": 9.0,
+      "position_size_pct": 13.58113688578041,
+      "signal_strength": 100.0,
+      "exit_price": 0.1746,
+      "pnl_pct": -0.010837777395493676,
+      "pnl_usd": -0.05865354279563964,
+      "exit_reason": "sl",
+      "entry_time": "2026-07-19T11:36:34.223366+00:00",
+      "exit_time": "2026-07-19T11:36:35.703332+00:00",
+      "lessons_learned": "LOSER: SHORT BANK-USDT. Failed patterns: momentum_burst. Signal: 100. Avoid repeating this setup.",
+      "confidence_adjustment": -2.0,
+      "pattern_hash": "278801fbd6d6e3ae",
+      "tp_pct": 8.0,
+      "sl_pct": 0.4112942448465943
+    },
+    {
+      "pattern_id": "BANK-USDT:short:1784461028413",
+      "symbol": "BANK-USDT",
+      "direction": "short",
+      "trend_direction": "short",
+      "momentum_score": 47.80847922379243,
+      "volume_ratio": 1.6181283026012712,
+      "timeframe_alignment": {
+        "1H": "short"
+      },
+      "candlestick_patterns": [
+        "momentum_burst"
+      ],
+      "entry_price": 0.17519,
+      "leverage_used": 9.0,
+      "position_size_pct": 12.346488077982192,
+      "signal_strength": 100.0,
+      "exit_price": 0.17571,
+      "pnl_pct": -0.02671385353045227,
+      "pnl_usd": -0.13114281152750215,
+      "exit_reason": "sl",
+      "entry_time": "2026-07-19T11:37:09.131432+00:00",
+      "exit_time": "2026-07-19T11:37:10.649010+00:00",
+      "lessons_learned": "LOSER: SHORT BANK-USDT. Failed patterns: momentum_burst. Signal: 100. Avoid repeating this setup.",
+      "confidence_adjustment": -5.0,
+      "pattern_hash": "278801fbd6d6e3ae",
+      "tp_pct": 8.0,
+      "sl_pct": 0.4112942448465943
+    },
+    {
+      "pattern_id": "BANK-USDT:short:1784461062954",
+      "symbol": "BANK-USDT",
+      "direction": "short",
+      "trend_direction": "short",
+      "momentum_score": 48.136588328581304,
+      "volume_ratio": 1.6181283026012712,
+      "timeframe_alignment": {
+        "1H": "short"
+      },
+      "candlestick_patterns": [
+        "momentum_burst"
+      ],
+      "entry_price": 0.17561,
+      "leverage_used": 6.0,
+      "position_size_pct": 6.790568442890205,
+      "signal_strength": 91.0,
+      "exit_price": null,
+      "pnl_pct": null,
+      "pnl_usd": null,
+      "exit_reason": null,
+      "entry_time": "2026-07-19T11:37:43.680460+00:00",
+      "exit_time": null,
+      "lessons_learned": "",
+      "confidence_adjustment": 0.0,
+      "pattern_hash": "278801fbd6d6e3ae",
+      "tp_pct": 8.0,
+      "sl_pct": 0.4112942448465943
+    },
+    {
+      "pattern_id": "HOME-USDT:short:1784461098314",
+      "symbol": "HOME-USDT",
+      "direction": "short",
+      "trend_direction": "short",
+      "momentum_score": 10.470127975598437,
+      "volume_ratio": 1.3393502789192167,
+      "timeframe_alignment": {
+        "1H": "short"
+      },
+      "candlestick_patterns": [
+        "momentum_burst"
+      ],
+      "entry_price": 0.00833,
+      "leverage_used": 7.0,
+      "position_size_pct": 12.34648807798219,
+      "signal_strength": 100.0,
+      "exit_price": 0.00835,
+      "pnl_pct": -0.016806722689074943,
+      "pnl_usd": -0.08214680259419464,
+      "exit_reason": "sl",
+      "entry_time": "2026-07-19T11:38:19.067307+00:00",
+      "exit_time": "2026-07-19T11:38:21.520419+00:00",
+      "lessons_learned": "LOSER: SHORT HOME-USDT. Failed patterns: momentum_burst. Signal: 100. Avoid repeating this setup.",
+      "confidence_adjustment": -5.0,
+      "pattern_hash": "dec7a8409d9baeee",
+      "tp_pct": 8.0,
+      "sl_pct": 0.4112942448465943
+    },
+    {
+      "pattern_id": "HOME-USDT:short:1784461135366",
+      "symbol": "HOME-USDT",
+      "direction": "short",
+      "trend_direction": "short",
+      "momentum_score": 10.971163407358329,
+      "volume_ratio": 1.3393502789192167,
+      "timeframe_alignment": {
+        "1H": "short"
+      },
+      "candlestick_patterns": [
+        "momentum_burst"
+      ],
+      "entry_price": 0.00837,
+      "leverage_used": 7.0,
+      "position_size_pct": 12.34648807798219,
+      "signal_strength": 100.0,
+      "exit_price": null,
+      "pnl_pct": null,
+      "pnl_usd": null,
+      "exit_reason": null,
+      "entry_time": "2026-07-19T11:38:56.152652+00:00",
+      "exit_time": null,
+      "lessons_learned": "",
+      "confidence_adjustment": 0.0,
+      "pattern_hash": "dec7a8409d9baeee",
+      "tp_pct": 8.0,
+      "sl_pct": 0.4112942448465943
+    },
+    {
+      "pattern_id": "YB-USDT:short:1784461172932",
+      "symbol": "YB-USDT",
+      "direction": "short",
+      "trend_direction": "short",
+      "momentum_score": 8.862681206376214,
+      "volume_ratio": 2.756961692188759,
+      "timeframe_alignment": {
+        "1H": "short"
+      },
+      "candlestick_patterns": [
+        "momentum_burst"
+      ],
+      "entry_price": 0.0882,
+      "leverage_used": 7.0,
+      "position_size_pct": 12.346488077982192,
+      "signal_strength": 100.0,
+      "exit_price": 0.0882,
+      "pnl_pct": -0.0084,
+      "pnl_usd": -0.040865884351575364,
+      "exit_reason": "sl",
+      "entry_time": "2026-07-19T11:39:33.678632+00:00",
+      "exit_time": "2026-07-19T11:39:36.855157+00:00",
+      "lessons_learned": "LOSER: SHORT YB-USDT. Failed patterns: momentum_burst. Signal: 100. Avoid repeating this setup.",
+      "confidence_adjustment": -1.0,
+      "pattern_hash": "2d1dfb05e0a2385e",
+      "tp_pct": 8.0,
+      "sl_pct": 0.4112942448465943
+    },
+    {
+      "pattern_id": "YB-USDT:short:1784461211542",
+      "symbol": "YB-USDT",
+      "direction": "short",
+      "trend_direction": "short",
+      "momentum_score": 9.096069949833069,
+      "volume_ratio": 2.7582522356654393,
+      "timeframe_alignment": {
+        "1H": "short"
+      },
+      "candlestick_patterns": [
+        "momentum_burst"
+      ],
+      "entry_price": 0.0884,
+      "leverage_used": 7.0,
+      "position_size_pct": 12.34648807798219,
+      "signal_strength": 100.0,
+      "exit_price": 0.0884,
+      "pnl_pct": -0.0084,
+      "pnl_usd": -0.04082378088971963,
+      "exit_reason": "sl",
+      "entry_time": "2026-07-19T11:40:12.350635+00:00",
+      "exit_time": "2026-07-19T11:40:15.483087+00:00",
+      "lessons_learned": "LOSER: SHORT YB-USDT. Failed patterns: momentum_burst. Signal: 100. Avoid repeating this setup.",
+      "confidence_adjustment": -1.0,
+      "pattern_hash": "2d1dfb05e0a2385e",
+      "tp_pct": 8.0,
+      "sl_pct": 0.4112942448465943
+    },
+    {
+      "pattern_id": "KAITO-USDT:short:1784461232588",
+      "symbol": "KAITO-USDT",
+      "direction": "short",
+      "trend_direction": "short",
+      "momentum_score": 11.129892460583449,
+      "volume_ratio": 3.403872949723488,
+      "timeframe_alignment": {
+        "1H": "short"
+      },
+      "candlestick_patterns": [
+        "momentum_burst"
+      ],
+      "entry_price": 0.9675,
+      "leverage_used": 7.0,
+      "position_size_pct": 12.346488077982189,
+      "signal_strength": 100.0,
+      "exit_price": null,
+      "pnl_pct": null,
+      "pnl_usd": null,
+      "exit_reason": null,
+      "entry_time": "2026-07-19T11:40:33.523993+00:00",
+      "exit_time": null,
+      "lessons_learned": "",
+      "confidence_adjustment": 0.0,
+      "pattern_hash": "390a5e398d0004fd",
+      "tp_pct": 8.0,
+      "sl_pct": 0.4112942448465943
+    },
+    {
+      "pattern_id": "BLESS-USDT:short:1784461255300",
+      "symbol": "BLESS-USDT",
+      "direction": "short",
+      "trend_direction": "short",
+      "momentum_score": 9.35143288084465,
+      "volume_ratio": 1.542941954152012,
+      "timeframe_alignment": {
+        "1H": "short"
+      },
+      "candlestick_patterns": [
+        "momentum_burst"
+      ],
+      "entry_price": 0.009503,
+      "leverage_used": 7.0,
+      "position_size_pct": 12.34648807798219,
+      "signal_strength": 100.0,
+      "exit_price": 0.009795942227451962,
+      "pnl_pct": -0.030826289324630402,
+      "pnl_usd": -1.0712826051849367,
+      "exit_reason": "sl",
+      "entry_time": "2026-07-19T11:40:56.079214+00:00",
+      "exit_time": "2026-07-19T12:43:23.781281+00:00",
+      "lessons_learned": "LOSER: SHORT BLESS-USDT. Failed patterns: momentum_burst. Signal: 100. Avoid repeating this setup.",
+      "confidence_adjustment": -5.0,
+      "pattern_hash": "423940816fdd1eed",
+      "tp_pct": 8.0,
+      "sl_pct": 0.4112942448465943
+    },
+    {
+      "pattern_id": "BILL-USDT:short:1784461280041",
+      "symbol": "BILL-USDT",
+      "direction": "short",
+      "trend_direction": "short",
+      "momentum_score": 5.312628507646831,
+      "volume_ratio": 1.1793279099008092,
+      "timeframe_alignment": {
+        "1H": "short"
+      },
+      "candlestick_patterns": [
+        "momentum_burst"
+      ],
+      "entry_price": 0.0272,
+      "leverage_used": 7.0,
+      "position_size_pct": 12.34648807798219,
+      "signal_strength": 100.0,
+      "exit_price": null,
+      "pnl_pct": null,
+      "pnl_usd": null,
+      "exit_reason": null,
+      "entry_time": "2026-07-19T11:41:20.766393+00:00",
+      "exit_time": null,
+      "lessons_learned": "",
+      "confidence_adjustment": 0.0,
+      "pattern_hash": "2593b3fe8c8ed693",
+      "tp_pct": 8.0,
+      "sl_pct": 0.4112942448465943
+    },
+    {
+      "pattern_id": "ZEREBRO-USDT:short:1784461307713",
+      "symbol": "ZEREBRO-USDT",
+      "direction": "short",
+      "trend_direction": "short",
+      "momentum_score": 6.230563288673051,
+      "volume_ratio": 3.3211037618850763,
+      "timeframe_alignment": {
+        "1H": "short"
+      },
+      "candlestick_patterns": [
+        "momentum_burst"
+      ],
+      "entry_price": 0.03725,
+      "leverage_used": 7.0,
+      "position_size_pct": 12.34648807798219,
+      "signal_strength": 100.0,
+      "exit_price": 0.037943744272174916,
+      "pnl_pct": -0.018624007306709198,
+      "pnl_usd": -0.6560351013178426,
+      "exit_reason": "sl",
+      "entry_time": "2026-07-19T11:41:48.438161+00:00",
+      "exit_time": "2026-07-19T11:58:23.061161+00:00",
+      "lessons_learned": "LOSER: SHORT ZEREBRO-USDT. Failed patterns: momentum_burst. Signal: 100. Avoid repeating this setup.",
+      "confidence_adjustment": -5.0,
+      "pattern_hash": "ea0a8a32597b435e",
+      "tp_pct": 8.0,
+      "sl_pct": 0.4112942448465943
+    },
+    {
+      "pattern_id": "AVAAI-USDT:long:1784461338252",
+      "symbol": "AVAAI-USDT",
+      "direction": "long",
+      "trend_direction": "long",
+      "momentum_score": -6.125772307102841,
+      "volume_ratio": 2.566951482770248,
+      "timeframe_alignment": {
+        "1H": "long"
+      },
+      "candlestick_patterns": [
+        "momentum_burst"
+      ],
+      "entry_price": 0.00774,
+      "leverage_used": 7.0,
+      "position_size_pct": 12.34648807798219,
+      "signal_strength": 100.0,
+      "exit_price": 0.008811890889768982,
+      "pnl_pct": 0.1384871950605919,
+      "pnl_usd": 4.670560773578967,
+      "exit_reason": "tp",
+      "entry_time": "2026-07-19T11:42:18.970368+00:00",
+      "exit_time": "2026-07-19T13:41:56.825123+00:00",
+      "lessons_learned": "WINNER: LONG AVAAI-USDT. Patterns: momentum_burst. Signal strength: 100. Leverage: 7x was optimal.",
+      "confidence_adjustment": 3.0,
+      "pattern_hash": "05fddaa88bab9170",
+      "tp_pct": 8.0,
+      "sl_pct": 0.4112942448465943
+    },
+    {
+      "pattern_id": "SKL-USDT:short:1784461374443",
+      "symbol": "SKL-USDT",
+      "direction": "short",
+      "trend_direction": "short",
+      "momentum_score": 8.583247156153046,
+      "volume_ratio": 4.933075064277616,
+      "timeframe_alignment": {
+        "1H": "short"
+      },
+      "candlestick_patterns": [
+        "momentum_burst"
+      ],
+      "entry_price": 0.00411,
+      "leverage_used": 7.0,
+      "position_size_pct": 12.346488077982192,
+      "signal_strength": 100.0,
+      "exit_price": null,
+      "pnl_pct": null,
+      "pnl_usd": null,
+      "exit_reason": null,
+      "entry_time": "2026-07-19T11:42:55.161379+00:00",
+      "exit_time": null,
+      "lessons_learned": "",
+      "confidence_adjustment": 0.0,
+      "pattern_hash": "bc265842426af615",
+      "tp_pct": 8.0,
+      "sl_pct": 0.4112942448465943
+    },
+    {
+      "pattern_id": "ZORA-USDT:short:1784461413179",
+      "symbol": "ZORA-USDT",
+      "direction": "short",
+      "trend_direction": "short",
+      "momentum_score": 7.151399186797433,
+      "volume_ratio": 1.4130798954680484,
+      "timeframe_alignment": {
+        "1H": "short"
+      },
+      "candlestick_patterns": [
+        "momentum_burst"
+      ],
+      "entry_price": 0.00666,
+      "leverage_used": 7.0,
+      "position_size_pct": 12.34648807798219,
+      "signal_strength": 100.0,
+      "exit_price": null,
+      "pnl_pct": null,
+      "pnl_usd": null,
+      "exit_reason": null,
+      "entry_time": "2026-07-19T11:43:34.016457+00:00",
+      "exit_time": null,
+      "lessons_learned": "",
+      "confidence_adjustment": 0.0,
+      "pattern_hash": "2734b1d63de854af",
+      "tp_pct": 8.0,
+      "sl_pct": 0.4112942448465943
+    },
+    {
+      "pattern_id": "LAB-USDT:long:1784461453833",
+      "symbol": "LAB-USDT",
+      "direction": "long",
+      "trend_direction": "long",
+      "momentum_score": -7.242452957899024,
+      "volume_ratio": 1.7446415790861491,
+      "timeframe_alignment": {
+        "1H": "long"
+      },
+      "candlestick_patterns": [
+        "momentum_burst"
+      ],
+      "entry_price": 0.1697,
+      "leverage_used": 7.0,
+      "position_size_pct": 12.34648807798219,
+      "signal_strength": 100.0,
+      "exit_price": null,
+      "pnl_pct": null,
+      "pnl_usd": null,
+      "exit_reason": null,
+      "entry_time": "2026-07-19T11:44:14.597011+00:00",
+      "exit_time": null,
+      "lessons_learned": "",
+      "confidence_adjustment": 0.0,
+      "pattern_hash": "b59f2a091aad548c",
+      "tp_pct": 8.0,
+      "sl_pct": 0.4112942448465943
+    },
+    {
+      "pattern_id": "ZEREBRO-USDT:short:1784462328266",
+      "symbol": "ZEREBRO-USDT",
+      "direction": "short",
+      "trend_direction": "short",
+      "momentum_score": 6.230563288673051,
+      "volume_ratio": 3.3211037618850763,
+      "timeframe_alignment": {
+        "1H": "short"
+      },
+      "candlestick_patterns": [
+        "momentum_burst"
+      ],
+      "entry_price": 0.038,
+      "leverage_used": 7.0,
+      "position_size_pct": 12.346488077982192,
+      "signal_strength": 100.0,
+      "exit_price": 0.03869374427217492,
+      "pnl_pct": -0.018256428215129412,
+      "pnl_usd": -0.6308215740650559,
+      "exit_reason": "sl",
+      "entry_time": "2026-07-19T11:58:49.141399+00:00",
+      "exit_time": "2026-07-19T12:21:14.385097+00:00",
+      "lessons_learned": "LOSER: SHORT ZEREBRO-USDT. Failed patterns: momentum_burst. Signal: 100. Avoid repeating this setup.",
+      "confidence_adjustment": -5.0,
+      "pattern_hash": "ea0a8a32597b435e",
+      "tp_pct": 8.0,
+      "sl_pct": 0.4112942448465943
+    },
+    {
+      "pattern_id": "HOME-USDT:short:1784464018339",
+      "symbol": "HOME-USDT",
+      "direction": "short",
+      "trend_direction": "short",
+      "momentum_score": 9.592676131086646,
+      "volume_ratio": 1.7148209905554088,
+      "timeframe_alignment": {
+        "1H": "short"
+      },
+      "candlestick_patterns": [
+        "momentum_burst"
+      ],
+      "entry_price": 0.00828,
+      "leverage_used": 7.0,
+      "position_size_pct": 12.34648807798219,
+      "signal_strength": 100.0,
+      "exit_price": null,
+      "pnl_pct": null,
+      "pnl_usd": null,
+      "exit_reason": null,
+      "entry_time": "2026-07-19T12:26:58.936915+00:00",
+      "exit_time": null,
+      "lessons_learned": "",
+      "confidence_adjustment": 0.0,
+      "pattern_hash": "dec7a8409d9baeee",
+      "tp_pct": 8.0,
+      "sl_pct": 0.4112942448465943
+    },
+    {
+      "pattern_id": "BANK-USDT:short:1784465028598",
+      "symbol": "BANK-USDT",
+      "direction": "short",
+      "trend_direction": "short",
+      "momentum_score": 57.18386945134644,
+      "volume_ratio": 1.9177896918082635,
+      "timeframe_alignment": {
+        "1H": "short"
+      },
+      "candlestick_patterns": [
+        "momentum_burst"
+      ],
+      "entry_price": 0.17802,
+      "leverage_used": 5.0,
+      "position_size_pct": 6.790568442890205,
+      "signal_strength": 91.0,
+      "exit_price": null,
+      "pnl_pct": null,
+      "pnl_usd": null,
+      "exit_reason": null,
+      "entry_time": "2026-07-19T12:43:49.956229+00:00",
+      "exit_time": null,
+      "lessons_learned": "",
+      "confidence_adjustment": 0.0,
+      "pattern_hash": "278801fbd6d6e3ae",
+      "tp_pct": 4.5,
+      "sl_pct": 0.4112942448465943
+    },
+    {
+      "pattern_id": "VANRY-USDT:short:1784468547023",
+      "symbol": "VANRY-USDT",
+      "direction": "short",
+      "trend_direction": "short",
+      "momentum_score": 5.218530794727491,
+      "volume_ratio": 2.471847133757962,
+      "timeframe_alignment": {
+        "1H": "short"
+      },
+      "candlestick_patterns": [
+        "momentum_burst"
+      ],
+      "entry_price": 0.0057,
+      "leverage_used": 8.0,
+      "position_size_pct": 12.34648807798219,
+      "signal_strength": 100.0,
+      "exit_price": null,
+      "pnl_pct": null,
+      "pnl_usd": null,
+      "exit_reason": null,
+      "entry_time": "2026-07-19T13:42:28.251945+00:00",
+      "exit_time": null,
+      "lessons_learned": "",
+      "confidence_adjustment": 0.0,
+      "pattern_hash": "c94fd9e2550248fb",
+      "tp_pct": 8.0,
+      "sl_pct": 0.4112942448465943
+    }
+  ],
+  "asset_behavior": {
+    "BANK-USDT": {
+      "symbol": "BANK-USDT",
+      "total_trades": 4,
+      "winning_trades": 1,
+      "losing_trades": 3,
+      "total_pnl_usd": -0.1771113151829672,
+      "avg_win_pct": 0.0,
+      "avg_loss_pct": 0.0,
+      "best_setup": "",
+      "worst_setup": "",
+      "optimal_leverage_avg": 15.0,
+      "optimal_tp_avg_pct": 1.0,
+      "optimal_sl_avg_pct": 0.6,
+      "volatility_class": "medium",
+      "momentum_sustain_rate": 0.5,
+      "pattern_scores": {}
+    },
+    "HOME-USDT": {
+      "symbol": "HOME-USDT",
+      "total_trades": 1,
+      "winning_trades": 0,
+      "losing_trades": 1,
+      "total_pnl_usd": -0.08214680259419464,
+      "avg_win_pct": 0.0,
+      "avg_loss_pct": 0.0,
+      "best_setup": "",
+      "worst_setup": "",
+      "optimal_leverage_avg": 15.0,
+      "optimal_tp_avg_pct": 1.0,
+      "optimal_sl_avg_pct": 0.6,
+      "volatility_class": "medium",
+      "momentum_sustain_rate": 0.5,
+      "pattern_scores": {}
+    },
+    "YB-USDT": {
+      "symbol": "YB-USDT",
+      "total_trades": 2,
+      "winning_trades": 0,
+      "losing_trades": 2,
+      "total_pnl_usd": -0.08168966524129499,
+      "avg_win_pct": 0.0,
+      "avg_loss_pct": 0.0,
+      "best_setup": "",
+      "worst_setup": "",
+      "optimal_leverage_avg": 15.0,
+      "optimal_tp_avg_pct": 1.0,
+      "optimal_sl_avg_pct": 0.6,
+      "volatility_class": "medium",
+      "momentum_sustain_rate": 0.5,
+      "pattern_scores": {}
+    },
+    "ZEREBRO-USDT": {
+      "symbol": "ZEREBRO-USDT",
+      "total_trades": 2,
+      "winning_trades": 0,
+      "losing_trades": 2,
+      "total_pnl_usd": -1.2868566753828985,
+      "avg_win_pct": 0.0,
+      "avg_loss_pct": -0.018440217760919305,
+      "best_setup": "",
+      "worst_setup": "['momentum_burst']",
+      "optimal_leverage_avg": 15.0,
+      "optimal_tp_avg_pct": 1.0,
+      "optimal_sl_avg_pct": 0.6,
+      "volatility_class": "medium",
+      "momentum_sustain_rate": 0.5,
+      "pattern_scores": {
+        "momentum_burst": -0.03688043552183861
+      }
+    },
+    "BLESS-USDT": {
+      "symbol": "BLESS-USDT",
+      "total_trades": 1,
+      "winning_trades": 0,
+      "losing_trades": 1,
+      "total_pnl_usd": -1.0712826051849367,
+      "avg_win_pct": 0.0,
+      "avg_loss_pct": -0.030826289324630402,
+      "best_setup": "",
+      "worst_setup": "['momentum_burst']",
+      "optimal_leverage_avg": 15.0,
+      "optimal_tp_avg_pct": 1.0,
+      "optimal_sl_avg_pct": 0.6,
+      "volatility_class": "medium",
+      "momentum_sustain_rate": 0.5,
+      "pattern_scores": {
+        "momentum_burst": -0.030826289324630402
+      }
+    },
+    "AVAAI-USDT": {
+      "symbol": "AVAAI-USDT",
+      "total_trades": 1,
+      "winning_trades": 1,
+      "losing_trades": 0,
+      "total_pnl_usd": 4.670560773578967,
+      "avg_win_pct": 0.1384871950605919,
+      "avg_loss_pct": 0.0,
+      "best_setup": "['momentum_burst']",
+      "worst_setup": "",
+      "optimal_leverage_avg": 7.0,
+      "optimal_tp_avg_pct": 0.08,
+      "optimal_sl_avg_pct": 0.004112942448465943,
+      "volatility_class": "medium",
+      "momentum_sustain_rate": 0.5,
+      "pattern_scores": {
+        "momentum_burst": 0.1384871950605919
+      }
+    }
+  }
+}

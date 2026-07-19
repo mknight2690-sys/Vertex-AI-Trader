@@ -1,0 +1,22 @@
+{
+  "strategy": "mean_reversion",
+  "sma_period": 20,
+  "atr_period": 14,
+  "cooldown_bars": 0,
+  "base_size_pct": 12.34648807798219,
+  "leverage_scale": 4.959229046689101,
+  "max_leverage": 10,
+  "max_notional_per_trade": 133.8763460917708,
+  "sl_atr_mult": 1.1751264138474125,
+  "tp_atr_mult": 3.5687211549978013,
+  "min_volume_ratio": 1.1034869211738751,
+  "fee_rate": 0.0007156541724081106,
+  "max_open_trades": 8,
+  "max_new_per_bar": 1,
+  "min_momentum_pct": 1.6414824240140438,
+  "seed": 775053407,
+  "mean_reversion_threshold": 1.9895962376736203,
+  "final_equity": 880.74,
+  "passing_score": 472.975,
+  "horizon_days": 90
+}

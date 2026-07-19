@@ -1,0 +1,43 @@
+{
+  "source": "portfolio_full_universe_3m",
+  "target": 120.0,
+  "equity_start": 40.0,
+  "horizon_days": 90,
+  "best": {
+    "final_equity": 880.74,
+    "return_pct": 2101.85,
+    "total_trades": 783,
+    "wins": 219,
+    "losses": 564,
+    "win_rate": 0.2797,
+    "expectancy_r": -0.1609,
+    "fees_paid": 33.66,
+    "max_equity": 951.68,
+    "min_equity": 15.18,
+    "target_met": true,
+    "open_left": 7,
+    "assets": 481,
+    "bars": 2160,
+    "score": 472.975,
+    "params": {
+      "strategy": "mean_reversion",
+      "sma_period": 20,
+      "atr_period": 14,
+      "cooldown_bars": 0,
+      "base_size_pct": 12.34648807798219,
+      "leverage_scale": 4.959229046689101,
+      "max_leverage": 10,
+      "max_notional_per_trade": 133.8763460917708,
+      "sl_atr_mult": 1.1751264138474125,
+      "tp_atr_mult": 3.5687211549978013,
+      "min_volume_ratio": 1.1034869211738751,
+      "fee_rate": 0.0007156541724081106,
+      "max_open_trades": 8,
+      "max_new_per_bar": 1,
+      "min_momentum_pct": 1.6414824240140438,
+      "seed": 775053407,
+      "mean_reversion_threshold": 1.9895962376736203
+    }
+  },
+  "note": "Best 3-month full-board winner ($40->$880.74 over 90 days, not monthly avg). Mirrored into demo agent stack."
+}

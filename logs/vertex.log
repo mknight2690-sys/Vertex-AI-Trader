@@ -1,0 +1,605 @@
+2026-07-15 10:54:33,032 - Dashboard - INFO - Dashboard server started in background at http://127.0.0.1:18080
+2026-07-15 10:54:33,315 - Dashboard - ERROR - Dashboard thread error: cannot import name 'trading_agent' from 'trading_agent' (C:\Users\mknig\vertex-ai-trader\trading_agent.py)
+2026-07-15 10:54:36,033 - VertexAgent - INFO - VERTEX AI TRADER STARTING
+2026-07-15 10:54:36,819 - Vertex - INFO - ======================================================================
+2026-07-15 10:54:36,819 - Vertex - INFO -   VERTEX AI TRADER — SMART ENOUGH TO REACH $123M
+2026-07-15 10:54:36,819 - Vertex - INFO -   Dashboard: http://127.0.0.1:18080
+2026-07-15 10:54:36,819 - Vertex - INFO - ======================================================================
+2026-07-15 10:55:54,980 - Dashboard - INFO - Dashboard server started in background at http://127.0.0.1:18080
+2026-07-15 10:55:55,281 - Dashboard - ERROR - Dashboard thread error: cannot import name 'trading_agent' from 'trading_agent' (C:\Users\mknig\vertex-ai-trader\trading_agent.py)
+2026-07-15 10:55:57,981 - VertexAgent - INFO - VERTEX AI TRADER STARTING
+2026-07-15 10:55:58,758 - Vertex - INFO - ======================================================================
+2026-07-15 10:55:58,758 - Vertex - INFO -   VERTEX AI TRADER — SMART ENOUGH TO REACH $123M
+2026-07-15 10:55:58,758 - Vertex - INFO -   Dashboard: http://127.0.0.1:18080
+2026-07-15 10:55:58,758 - Vertex - INFO - ======================================================================
+2026-07-15 11:00:05,451 - Dashboard - INFO - Dashboard server started in background at http://127.0.0.1:18080
+2026-07-15 11:00:08,464 - VertexAgent - INFO - VERTEX AI TRADER STARTING
+2026-07-15 11:00:09,268 - Vertex - INFO - ======================================================================
+2026-07-15 11:00:09,268 - Vertex - INFO -   VERTEX AI TRADER — SMART ENOUGH TO REACH $123M
+2026-07-15 11:00:09,268 - Vertex - INFO -   Dashboard: http://127.0.0.1:18080
+2026-07-15 11:00:09,268 - Vertex - INFO - ======================================================================
+2026-07-15 11:06:24,358 - Dashboard - INFO - Dashboard server started in background at http://127.0.0.1:18080
+2026-07-15 11:06:27,359 - VertexAgent - INFO - VERTEX AI TRADER STARTING
+2026-07-15 11:06:28,097 - Vertex - INFO - ======================================================================
+2026-07-15 11:06:28,097 - Vertex - INFO -   VERTEX AI TRADER — SMART ENOUGH TO REACH $123M
+2026-07-15 11:06:28,097 - Vertex - INFO -   Dashboard: http://127.0.0.1:18080
+2026-07-15 11:06:28,097 - Vertex - INFO - ======================================================================
+2026-07-15 11:07:21,706 - Dashboard - INFO - Dashboard server started in background at http://127.0.0.1:18080
+2026-07-15 11:07:24,708 - VertexAgent - INFO - VERTEX AI TRADER STARTING
+2026-07-15 11:07:25,504 - Vertex - INFO - ======================================================================
+2026-07-15 11:07:25,504 - Vertex - INFO -   VERTEX AI TRADER — SMART ENOUGH TO REACH $123M
+2026-07-15 11:07:25,504 - Vertex - INFO -   Dashboard: http://127.0.0.1:18080
+2026-07-15 11:07:25,504 - Vertex - INFO - ======================================================================
+2026-07-15 11:19:56,920 - Dashboard - INFO - Dashboard server started in background at http://127.0.0.1:18080
+2026-07-15 11:19:59,930 - VertexAgent - INFO - VERTEX AI TRADER STARTING
+2026-07-15 11:20:16,531 - VertexAgent - INFO - Trading universe: 510 symbols
+2026-07-15 11:20:16,531 - Vertex - INFO - ======================================================================
+2026-07-15 11:20:16,531 - Vertex - INFO -   VERTEX AI TRADER — SMART ENOUGH TO REACH $123M
+2026-07-15 11:20:16,531 - Vertex - INFO -   Dashboard: http://127.0.0.1:18080
+2026-07-15 11:20:16,531 - Vertex - INFO - ======================================================================
+2026-07-15 11:21:00,331 - VertexAgent - ERROR - Account refresh error: HTTP 429 /api/v1/account/balance?accountType=futures
+2026-07-15 11:21:43,911 - VertexAgent - ERROR - Position refresh error: HTTP 429 /api/v1/account/positions?accountType=futures
+2026-07-15 11:22:57,505 - VertexAgent - ERROR - Account refresh error: HTTP 429 /api/v1/account/balance?accountType=futures
+2026-07-15 11:23:41,104 - VertexAgent - ERROR - Position refresh error: HTTP 429 /api/v1/account/positions?accountType=futures
+2026-07-15 11:24:54,506 - VertexAgent - ERROR - Account refresh error: HTTP 429 /api/v1/account/balance?accountType=futures
+2026-07-15 12:33:44,504 - Dashboard - INFO - Dashboard server started in background at http://127.0.0.1:18080
+2026-07-15 12:33:47,508 - VertexAgent - INFO - VERTEX AI TRADER STARTING
+2026-07-15 12:33:48,388 - VertexAgent - INFO - Trading universe: 510 symbols
+2026-07-15 12:33:48,388 - Vertex - INFO - ======================================================================
+2026-07-15 12:33:48,388 - Vertex - INFO -   VERTEX AI TRADER — SMART ENOUGH TO REACH $123M
+2026-07-15 12:33:48,388 - Vertex - INFO -   Dashboard: http://127.0.0.1:18080
+2026-07-15 12:33:48,388 - Vertex - INFO - ======================================================================
+2026-07-15 13:16:39,350 - Dashboard - INFO - Dashboard server started in background at http://127.0.0.1:18080
+2026-07-15 13:16:42,352 - VertexAgent - INFO - VERTEX AI TRADER STARTING
+2026-07-15 13:16:43,133 - VertexAgent - INFO - Trading universe: 510 symbols
+2026-07-15 13:16:43,133 - Vertex - INFO - ======================================================================
+2026-07-15 13:16:43,133 - Vertex - INFO -   VERTEX AI TRADER — SMART ENOUGH TO REACH $123M
+2026-07-15 13:16:43,133 - Vertex - INFO -   Dashboard: http://127.0.0.1:18080
+2026-07-15 13:16:43,133 - Vertex - INFO - ======================================================================
+2026-07-15 14:08:05,743 - Dashboard - INFO - Dashboard server started in background at http://127.0.0.1:18080
+2026-07-15 14:08:08,746 - VertexAgent - INFO - VERTEX AI TRADER STARTING
+2026-07-15 14:08:09,530 - VertexAgent - INFO - Trading universe: 510 symbols
+2026-07-15 14:08:09,530 - Vertex - INFO - ======================================================================
+2026-07-15 14:08:09,532 - Vertex - INFO -   VERTEX AI TRADER — SMART ENOUGH TO REACH $123M
+2026-07-15 14:08:09,572 - Vertex - INFO -   Dashboard: http://127.0.0.1:18080
+2026-07-15 14:08:09,574 - Vertex - INFO - ======================================================================
+2026-07-16 00:32:02,379 - Dashboard - INFO - Dashboard server started in background at http://127.0.0.1:18080
+2026-07-16 00:32:05,959 - VertexAgent - INFO - VERTEX AI TRADER STARTING
+2026-07-16 00:32:07,650 - VertexAgent - INFO - Trading universe: 486 symbols
+2026-07-16 00:32:07,650 - Vertex - INFO - ======================================================================
+2026-07-16 00:32:07,650 - Vertex - INFO -   VERTEX AI TRADER — SMART ENOUGH TO REACH $123M
+2026-07-16 00:32:07,652 - Vertex - INFO -   Dashboard: http://127.0.0.1:18080
+2026-07-16 00:32:07,653 - Vertex - INFO - ======================================================================
+2026-07-16 00:32:07,653 - VertexAgent - WARNING - Account refresh returned no data and no previous snapshot available
+2026-07-16 00:32:07,653 - VertexAgent - INFO - Skipping scan: no account data yet
+2026-07-16 00:32:37,663 - VertexAgent - WARNING - Account refresh returned no data and no previous snapshot available
+2026-07-16 00:32:37,663 - VertexAgent - INFO - Skipping scan: no account data yet
+2026-07-16 00:33:07,870 - VertexAgent - WARNING - Account refresh returned no data and no previous snapshot available
+2026-07-16 00:33:08,009 - VertexAgent - INFO - Skipping scan: no account data yet
+2026-07-16 00:33:30,832 - Dashboard - INFO - Dashboard server started in background at http://127.0.0.1:18080
+2026-07-16 00:33:33,849 - VertexAgent - INFO - VERTEX AI TRADER STARTING
+2026-07-16 00:33:35,209 - VertexAgent - INFO - Trading universe: 486 symbols
+2026-07-16 00:33:35,209 - Vertex - INFO - ======================================================================
+2026-07-16 00:33:35,211 - Vertex - INFO -   VERTEX AI TRADER — SMART ENOUGH TO REACH $123M
+2026-07-16 00:33:35,212 - Vertex - INFO -   Dashboard: http://127.0.0.1:18080
+2026-07-16 00:33:35,212 - Vertex - INFO - ======================================================================
+2026-07-16 00:33:35,212 - VertexAgent - WARNING - Account refresh returned no data and no previous snapshot available
+2026-07-16 00:33:35,212 - VertexAgent - INFO - Skipping scan: no account data yet
+2026-07-16 00:33:38,305 - VertexAgent - WARNING - Account refresh returned no data and no previous snapshot available
+2026-07-16 00:33:38,454 - VertexAgent - INFO - Skipping scan: no account data yet
+2026-07-16 00:34:05,222 - VertexAgent - WARNING - Account refresh returned no data and no previous snapshot available
+2026-07-16 00:34:05,565 - VertexAgent - INFO - Skipping scan: no account data yet
+2026-07-16 00:34:08,786 - VertexAgent - WARNING - Account refresh returned no data and no previous snapshot available
+2026-07-16 00:34:09,074 - VertexAgent - INFO - Skipping scan: no account data yet
+2026-07-16 00:34:36,267 - VertexAgent - WARNING - Account refresh returned no data and no previous snapshot available
+2026-07-16 00:34:36,666 - VertexAgent - INFO - Skipping scan: no account data yet
+2026-07-16 00:34:39,360 - VertexAgent - WARNING - Account refresh returned no data and no previous snapshot available
+2026-07-16 00:34:39,559 - VertexAgent - INFO - Skipping scan: no account data yet
+2026-07-16 00:35:07,154 - VertexAgent - WARNING - Account refresh returned no data and no previous snapshot available
+2026-07-16 00:35:07,540 - VertexAgent - INFO - Skipping scan: no account data yet
+2026-07-16 00:35:09,886 - VertexAgent - WARNING - Account refresh returned no data and no previous snapshot available
+2026-07-16 00:35:10,120 - VertexAgent - INFO - Skipping scan: no account data yet
+2026-07-16 00:35:37,921 - VertexAgent - WARNING - Account refresh returned no data and no previous snapshot available
+2026-07-16 00:35:38,059 - VertexAgent - INFO - Skipping scan: no account data yet
+2026-07-16 00:35:40,346 - VertexAgent - WARNING - Account refresh returned no data and no previous snapshot available
+2026-07-16 00:35:40,459 - VertexAgent - INFO - Skipping scan: no account data yet
+2026-07-16 00:36:08,431 - VertexAgent - WARNING - Account refresh returned no data and no previous snapshot available
+2026-07-16 00:36:08,606 - VertexAgent - INFO - Skipping scan: no account data yet
+2026-07-16 00:36:10,725 - VertexAgent - WARNING - Account refresh returned no data and no previous snapshot available
+2026-07-16 00:36:10,861 - VertexAgent - INFO - Skipping scan: no account data yet
+2026-07-16 00:36:39,115 - VertexAgent - WARNING - Account refresh returned no data and no previous snapshot available
+2026-07-16 00:36:39,259 - VertexAgent - INFO - Skipping scan: no account data yet
+2026-07-16 00:36:41,155 - VertexAgent - WARNING - Account refresh returned no data and no previous snapshot available
+2026-07-16 00:36:41,293 - VertexAgent - INFO - Skipping scan: no account data yet
+2026-07-16 00:50:15,609 - Dashboard - INFO - Dashboard server started in background at http://127.0.0.1:18080
+2026-07-16 00:50:18,852 - VertexAgent - INFO - VERTEX AI TRADER STARTING
+2026-07-16 00:50:19,972 - VertexAgent - INFO - Trading universe: 486 symbols
+2026-07-16 00:50:20,027 - Vertex - INFO - ======================================================================
+2026-07-16 00:50:20,045 - Vertex - INFO -   VERTEX AI TRADER — SMART ENOUGH TO REACH $123M
+2026-07-16 00:50:20,047 - Vertex - INFO -   Dashboard: http://127.0.0.1:18080
+2026-07-16 00:50:20,047 - Vertex - INFO - ======================================================================
+2026-07-16 00:50:20,047 - VertexAgent - WARNING - Account refresh returned no data and no previous snapshot available
+2026-07-16 00:50:20,047 - VertexAgent - INFO - Skipping scan: no account data yet
+2026-07-16 00:50:50,081 - VertexAgent - WARNING - Account refresh returned no data and no previous snapshot available
+2026-07-16 00:50:50,146 - VertexAgent - INFO - Skipping scan: no account data yet
+2026-07-16 00:51:20,226 - VertexAgent - WARNING - Account refresh returned no data and no previous snapshot available
+2026-07-16 00:51:20,309 - VertexAgent - INFO - Skipping scan: no account data yet
+2026-07-16 00:51:50,395 - VertexAgent - WARNING - Account refresh returned no data and no previous snapshot available
+2026-07-16 00:51:50,477 - VertexAgent - INFO - Skipping scan: no account data yet
+2026-07-16 00:52:04,008 - Dashboard - INFO - Dashboard server started in background at http://127.0.0.1:18080
+2026-07-16 00:52:07,145 - VertexAgent - INFO - VERTEX AI TRADER STARTING
+2026-07-16 00:52:08,427 - VertexAgent - INFO - Trading universe: 486 symbols
+2026-07-16 00:52:08,454 - Vertex - INFO - ======================================================================
+2026-07-16 00:52:08,454 - Vertex - INFO -   VERTEX AI TRADER — SMART ENOUGH TO REACH $123M
+2026-07-16 00:52:08,454 - Vertex - INFO -   Dashboard: http://127.0.0.1:18080
+2026-07-16 00:52:08,455 - Vertex - INFO - ======================================================================
+2026-07-16 00:52:08,507 - VertexAgent - WARNING - Account refresh returned no data and no previous snapshot available
+2026-07-16 00:52:08,548 - VertexAgent - INFO - Skipping scan: no account data yet
+2026-07-19 04:16:43,463 - Dashboard - INFO - Dashboard server started in background at http://127.0.0.1:18080
+2026-07-19 04:16:46,465 - VertexAgent - INFO - VERTEX AI TRADER STARTING (DEMO) target_equity=$40.00
+2026-07-19 04:16:46,467 - BlofinClient - INFO - Local demo equity reset to $40.00
+2026-07-19 04:16:46,467 - VertexAgent - INFO - Demo equity bootstrap: {'ok': True, 'reason': 'local_demo_reset', 'target': 40.0, 'equity_before': 40.0, 'equity_after': 40.0, 'adjusted': 0.0, 'broker': 'local_demo'}
+2026-07-19 04:16:46,467 - VertexAgent - INFO - Loaded best-equity params: strategy=mean_reversion inst=BTW-USDT final_equity=234.23
+2026-07-19 04:16:46,467 - VertexAgent - INFO - Trading universe: 12 symbols
+2026-07-19 04:16:46,467 - Vertex - INFO - ======================================================================
+2026-07-19 04:16:46,467 - Vertex - INFO -   VERTEX AI TRADER — DEMO MODE
+2026-07-19 04:16:46,470 - Vertex - INFO -   Starting equity: $40.00 USDT (dashboard shows as live account)
+2026-07-19 04:16:46,470 - Vertex - INFO -   Market data: LIVE BloFin public feed
+2026-07-19 04:16:46,470 - Vertex - INFO -   Dashboard: http://127.0.0.1:18080
+2026-07-19 04:16:46,470 - Vertex - INFO - ======================================================================
+2026-07-19 04:16:46,946 - VertexAgent - ERROR - Agent step error: No Blofin client available
+2026-07-19 04:18:33,080 - Dashboard - INFO - Dashboard server started in background at http://127.0.0.1:18080
+2026-07-19 04:18:36,082 - VertexAgent - INFO - VERTEX AI TRADER STARTING (DEMO) target_equity=$40.00
+2026-07-19 04:18:36,085 - BlofinClient - INFO - Local demo equity reset to $40.00
+2026-07-19 04:18:36,085 - VertexAgent - INFO - Demo equity bootstrap: {'ok': True, 'reason': 'local_demo_reset', 'target': 40.0, 'equity_before': 40.0, 'equity_after': 40.0, 'adjusted': 0.0, 'broker': 'local_demo'}
+2026-07-19 04:18:36,085 - VertexAgent - INFO - Loaded best-equity params: strategy=mean_reversion inst=BTW-USDT final_equity=234.23
+2026-07-19 04:18:36,086 - VertexAgent - INFO - Trading universe: 12 symbols
+2026-07-19 04:18:36,086 - Vertex - INFO - ======================================================================
+2026-07-19 04:18:36,086 - Vertex - INFO -   VERTEX AI TRADER — DEMO MODE
+2026-07-19 04:18:36,086 - Vertex - INFO -   Starting equity: $40.00 USDT (dashboard shows as live account)
+2026-07-19 04:18:36,086 - Vertex - INFO -   Market data: LIVE BloFin public feed
+2026-07-19 04:18:36,086 - Vertex - INFO -   Dashboard: http://127.0.0.1:18080
+2026-07-19 04:18:36,086 - Vertex - INFO - ======================================================================
+2026-07-19 05:04:41,702 - Dashboard - INFO - Dashboard server started in background at http://127.0.0.1:18080
+2026-07-19 05:04:44,774 - VertexAgent - INFO - VERTEX AI TRADER STARTING (DEMO) target_equity=$40.00
+2026-07-19 05:04:44,848 - BlofinClient - INFO - Local demo equity reset to $40.00
+2026-07-19 05:04:44,881 - VertexAgent - INFO - Demo equity bootstrap: {'ok': True, 'reason': 'local_demo_reset', 'target': 40.0, 'equity_before': 40.0, 'equity_after': 40.0, 'adjusted': 0.0, 'broker': 'local_demo'}
+2026-07-19 05:04:44,905 - VertexAgent - INFO - Loaded best-equity params: strategy=mean_reversion inst=BTW-USDT final_equity=234.23
+2026-07-19 05:04:45,778 - VertexAgent - INFO - Trading universe: 481 symbols
+2026-07-19 05:04:45,786 - Vertex - INFO - ======================================================================
+2026-07-19 05:04:45,786 - Vertex - INFO -   VERTEX AI TRADER — DEMO MODE
+2026-07-19 05:04:45,786 - Vertex - INFO -   Starting equity: $40.00 USDT (dashboard shows as live account)
+2026-07-19 05:04:45,786 - Vertex - INFO -   Market data: LIVE BloFin public feed
+2026-07-19 05:04:45,786 - Vertex - INFO -   Dashboard: http://127.0.0.1:18080
+2026-07-19 05:04:45,786 - Vertex - INFO - ======================================================================
+2026-07-19 05:04:50,653 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': '876656d1-f72d-4050-93b5-0d0910d5d286', 'instId': 'HOME-USDT', 'side': 'sell', 'size': '1709824', 'price': 0.00798, 'fee': 0.008639999999999998, 'ts': 1784451890653, 'reduceOnly': False}]}
+2026-07-19 05:04:50,661 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'HOME-USDT'}]}
+2026-07-19 05:04:53,935 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': '1628bccf-92c0-4c0b-b409-a6418593d7a9', 'instId': 'BILL-USDT', 'side': 'sell', 'size': '522974', 'price': 0.02609, 'fee': 0.00863813376, 'ts': 1784451893935, 'reduceOnly': False}]}
+2026-07-19 05:04:53,962 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'BILL-USDT'}]}
+2026-07-19 05:05:00,869 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': 'a5a352d6-6e17-4d7e-9e61-ffde6fab284a', 'instId': 'TRADOOR-USDT', 'side': 'sell', 'size': '26753', 'price': 0.51, 'fee': 0.008636267923107838, 'ts': 1784451900867, 'reduceOnly': False}]}
+2026-07-19 05:05:00,891 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'TRADOOR-USDT'}]}
+2026-07-19 05:05:06,078 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': 'a083eed4-6432-4c22-af45-3c6b916c409a', 'instId': 'COLLECT-USDT', 'side': 'buy', 'size': '300537', 'price': 0.0454, 'fee': 0.008634402489236446, 'ts': 1784451906076, 'reduceOnly': False}]}
+2026-07-19 05:05:06,094 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'COLLECT-USDT'}]}
+2026-07-19 05:05:08,310 - Dashboard - INFO - Dashboard client connected (1 total)
+2026-07-19 05:05:12,801 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': '02c01577-7ee9-4ff3-837e-bbec14a0ef87', 'instId': 'NEO-USDT', 'side': 'buy', 'size': '6711', 'price': 2.033, 'fee': 0.008632537458298771, 'ts': 1784451912800, 'reduceOnly': False}]}
+2026-07-19 05:05:12,810 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'NEO-USDT'}]}
+2026-07-19 05:05:17,916 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': '3ee55dc3-1f7b-40ee-83b6-ecdc0e2f2da9', 'instId': 'RE-USDT', 'side': 'sell', 'size': '32127', 'price': 0.4247, 'fee': 0.00863067283020778, 'ts': 1784451917914, 'reduceOnly': False}]}
+2026-07-19 05:05:17,941 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'RE-USDT'}]}
+2026-07-19 05:06:05,017 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': 'a5b8382d-46ea-45ff-b006-2915e5b131ff', 'instId': 'BILL-USDT', 'side': 'sell', 'size': '509160', 'price': 0.02606, 'fee': 0.008402101255479976, 'ts': 1784451965013, 'reduceOnly': False}]}
+2026-07-19 05:06:05,045 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'BILL-USDT'}]}
+2026-07-19 05:06:09,068 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': '6cd64802-9bbd-4b32-9908-6c13b8216fd3', 'instId': 'YB-USDT', 'side': 'buy', 'size': '157212', 'price': 0.0844, 'fee': 0.008400286401608795, 'ts': 1784451969057, 'reduceOnly': False}]}
+2026-07-19 05:06:09,124 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'YB-USDT'}]}
+2026-07-19 05:06:12,765 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': '97a9c028-6e30-4d4d-838a-5a6abbc9db52', 'instId': 'ALCH-USDT', 'side': 'buy', 'size': '479360', 'price': 0.02768, 'fee': 0.008398471939746046, 'ts': 1784451972762, 'reduceOnly': False}]}
+2026-07-19 05:06:12,857 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'ALCH-USDT'}]}
+2026-07-19 05:06:27,716 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': 'cf268c97-c688-434d-88b7-d8bcc98b1796', 'instId': 'RE-USDT', 'side': 'sell', 'size': '31191', 'price': 0.4254, 'fee': 0.00839665786980706, 'ts': 1784451987713, 'reduceOnly': False}]}
+2026-07-19 05:06:27,718 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'RE-USDT'}]}
+2026-07-19 05:06:32,167 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': 'f3e6bccc-2fca-4a36-978e-89c05d9840de', 'instId': 'HUMA-USDT', 'side': 'buy', 'size': '582702', 'price': 0.022771, 'fee': 0.00839484419170718, 'ts': 1784451992165, 'reduceOnly': False}]}
+2026-07-19 05:06:32,186 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'HUMA-USDT'}]}
+2026-07-19 05:06:37,965 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': '169b775e-93dc-41fb-9b69-805f06d53c10', 'instId': 'TOSHI-USDT', 'side': 'sell', 'size': '117111301', 'price': 0.0001133, 'fee': 0.008393030905361773, 'ts': 1784451997963, 'reduceOnly': False}]}
+2026-07-19 05:06:38,006 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'TOSHI-USDT'}]}
+2026-07-19 05:07:23,206 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': '8ed901a9-377e-441c-bead-225b21e2438f', 'instId': 'ZBT-USDT', 'side': 'sell', 'size': '134422', 'price': 0.09824, 'fee': 0.008362208643076708, 'ts': 1784452043204, 'reduceOnly': False}]}
+2026-07-19 05:07:23,282 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'ZBT-USDT'}]}
+2026-07-19 05:07:28,464 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': '7428a95c-0e41-43fe-961a-2d63630e7cd8', 'instId': 'ALCH-USDT', 'side': 'buy', 'size': '476912', 'price': 0.02769, 'fee': 0.008360402406009802, 'ts': 1784452048454, 'reduceOnly': False}]}
+2026-07-19 05:07:28,549 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'ALCH-USDT'}]}
+2026-07-19 05:07:37,933 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': 'fc66013d-e028-498d-85c8-3c6ad8706fc7', 'instId': 'WOO-USDT', 'side': 'sell', 'size': '1062406', 'price': 0.01243, 'fee': 0.008358596559090105, 'ts': 1784452057930, 'reduceOnly': False}]}
+2026-07-19 05:07:37,951 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'WOO-USDT'}]}
+2026-07-19 05:07:43,122 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': '38b6ee97-f12c-4c43-a94c-24f1822e492a', 'instId': 'BSB-USDT', 'side': 'buy', 'size': '97878', 'price': 0.13492, 'fee': 0.00835679110223334, 'ts': 1784452063120, 'reduceOnly': False}]}
+2026-07-19 05:07:43,168 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'BSB-USDT'}]}
+2026-07-19 05:07:49,638 - Dashboard - INFO - Dashboard client connected (2 total)
+2026-07-19 05:08:03,079 - Dashboard - INFO - Dashboard client connected (2 total)
+2026-07-19 05:08:28,611 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': 'ef5076fb-c07c-4868-bcc4-56fa7162f342', 'instId': 'BANK-USDT', 'side': 'sell', 'size': '111400', 'price': 0.11869, 'fee': 0.008372625854209507, 'ts': 1784452108470, 'reduceOnly': False}]}
+2026-07-19 05:08:29,521 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'BANK-USDT'}]}
+2026-07-19 05:08:33,187 - Dashboard - INFO - Dashboard client connected (2 total)
+2026-07-19 05:08:34,646 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': 'c2459f0c-e71f-4dee-acea-d72338484960', 'instId': 'B-USDT', 'side': 'sell', 'size': '70934', 'price': 0.1864, 'fee': 0.008370817367024996, 'ts': 1784452114615, 'reduceOnly': False}]}
+2026-07-19 05:08:34,678 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'B-USDT'}]}
+2026-07-19 05:08:38,663 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': '272f3ec2-0dbb-4ae0-916f-35de732a890d', 'instId': 'HOME-USDT', 'side': 'sell', 'size': '1663165', 'price': 0.00795, 'fee': 0.00836900927047372, 'ts': 1784452118660, 'reduceOnly': False}]}
+2026-07-19 05:08:38,696 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'HOME-USDT'}]}
+2026-07-19 05:09:27,308 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': 'd7566c1f-fc53-4cb1-9361-09915990ef48', 'instId': 'LAB-USDT', 'side': 'sell', 'size': '69411', 'price': 0.1735, 'fee': 0.007625935981660435, 'ts': 1784452167276, 'reduceOnly': False}]}
+2026-07-19 05:09:27,364 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'LAB-USDT'}]}
+2026-07-19 05:09:30,585 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': '16d7da20-8a5a-4eea-87ca-3c32810f1d64', 'instId': 'CLO-USDT', 'side': 'sell', 'size': '75457', 'price': 0.1596, 'fee': 0.007624288779488397, 'ts': 1784452170560, 'reduceOnly': False}]}
+2026-07-19 05:09:30,621 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'CLO-USDT'}]}
+2026-07-19 05:09:34,387 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': 'e4ab8f78-f513-406e-b5a1-14c88800a50e', 'instId': 'BLESS-USDT', 'side': 'sell', 'size': '1335289', 'price': 0.009019, 'fee': 0.007622641933112028, 'ts': 1784452174385, 'reduceOnly': False}]}
+2026-07-19 05:09:34,434 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'BLESS-USDT'}]}
+2026-07-19 05:10:21,463 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': 'ff5515e7-d168-4da2-8b85-e3b8c24a634c', 'instId': 'KAITO-USDT', 'side': 'buy', 'size': '13204', 'price': 0.9185, 'fee': 0.00767995555043773, 'ts': 1784452221446, 'reduceOnly': False}]}
+2026-07-19 05:10:21,530 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'KAITO-USDT'}]}
+2026-07-19 05:10:24,560 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': 'd4d286dd-1eee-41e1-b1c1-aceba557b890', 'instId': 'TRADOOR-USDT', 'side': 'sell', 'size': '23954', 'price': 0.5063, 'fee': 0.007678296680038835, 'ts': 1784452224532, 'reduceOnly': False}]}
+2026-07-19 05:10:24,607 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'TRADOOR-USDT'}]}
+2026-07-19 05:10:39,728 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': 'c74c51d5-79d0-4281-a982-63c83301fcbb', 'instId': 'ATH-USDT', 'side': 'sell', 'size': '2619500', 'price': 0.00463, 'fee': 0.007676638167955946, 'ts': 1784452239720, 'reduceOnly': False}]}
+2026-07-19 05:10:39,782 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'ATH-USDT'}]}
+2026-07-19 05:11:22,107 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': '98ef5aee-c36b-4376-90aa-2f340b005f91', 'instId': 'BILL-USDT', 'side': 'sell', 'size': '475532', 'price': 0.0258, 'fee': 0.00776888716862838, 'ts': 1784452282034, 'reduceOnly': False}]}
+2026-07-19 05:11:22,198 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'BILL-USDT'}]}
+2026-07-19 05:11:29,511 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': 'dd0d3ab8-448c-4d5a-9325-c6cb54785094', 'instId': 'ALCH-USDT', 'side': 'sell', 'size': '444680', 'price': 0.02759, 'fee': 0.007767209088999956, 'ts': 1784452289497, 'reduceOnly': False}]}
+2026-07-19 05:11:29,583 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'ALCH-USDT'}]}
+2026-07-19 05:12:11,348 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': 'bf19739c-b220-4ee2-8c4c-e5c3a9a0e689', 'instId': 'B-USDT', 'side': 'sell', 'size': '64759', 'price': 0.1854, 'fee': 0.00760278971707347, 'ts': 1784452331340, 'reduceOnly': False}]}
+2026-07-19 05:12:11,371 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'B-USDT'}]}
+2026-07-19 05:12:26,295 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': 'df8959cb-fc2e-436c-9c45-273def5cbd58', 'instId': 'NEO-USDT', 'side': 'sell', 'size': '5911', 'price': 2.031, 'fee': 0.007601147514494581, 'ts': 1784452346291, 'reduceOnly': False}]}
+2026-07-19 05:12:26,350 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'NEO-USDT'}]}
+2026-07-19 05:13:12,752 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': 'aa57aacd-c9b4-45f0-98c9-905d48f7506a', 'instId': 'KAITO-USDT', 'side': 'sell', 'size': '12805', 'price': 0.9149, 'fee': 0.007418746291546853, 'ts': 1784452392713, 'reduceOnly': False}]}
+2026-07-19 05:13:12,852 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'KAITO-USDT'}]}
+2026-07-19 05:13:18,339 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': '54b865db-eed0-4a83-ae4c-636f7e1383d2', 'instId': 'CLO-USDT', 'side': 'sell', 'size': '73407', 'price': 0.1596, 'fee': 0.007417143842347878, 'ts': 1784452398337, 'reduceOnly': False}]}
+2026-07-19 05:13:18,371 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'CLO-USDT'}]}
+2026-07-19 05:14:07,385 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': '605b9974-a906-48bd-a726-65ec62c7f05b', 'instId': 'CLO-USDT', 'side': 'sell', 'size': '73757', 'price': 0.1604, 'fee': 0.007491505022580443, 'ts': 1784452447382, 'reduceOnly': False}]}
+2026-07-19 05:14:07,458 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'CLO-USDT'}]}
+2026-07-19 05:14:49,499 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': '38707755-c502-497d-97eb-a32f226b1f85', 'instId': 'B-USDT', 'side': 'sell', 'size': '64821', 'price': 0.1847, 'fee': 0.007581348067587977, 'ts': 1784452489451, 'reduceOnly': False}]}
+2026-07-19 05:14:49,652 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'B-USDT'}]}
+2026-07-19 05:15:31,676 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': '2f29608e-d8d5-44a1-94dd-63f563105949', 'instId': 'BILL-USDT', 'side': 'sell', 'size': '447738', 'price': 0.02624, 'fee': 0.0074395570397696896, 'ts': 1784452531673, 'reduceOnly': False}]}
+2026-07-19 05:15:31,733 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'BILL-USDT'}]}
+2026-07-19 05:16:11,677 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': 'ab21229d-1705-47c0-a2e3-b1e80c37394b', 'instId': 'BANK-USDT', 'side': 'sell', 'size': '92136', 'price': 0.12653, 'fee': 0.007382197544777358, 'ts': 1784452571672, 'reduceOnly': False}]}
+2026-07-19 05:16:11,693 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'BANK-USDT'}]}
+2026-07-19 05:16:50,649 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': 'f170318a-2ba3-4ef9-88ba-7cc3fe96273f', 'instId': 'BANK-USDT', 'side': 'sell', 'size': '90120', 'price': 0.12653, 'fee': 0.00722062867705608, 'ts': 1784452610643, 'reduceOnly': False}]}
+2026-07-19 05:16:50,680 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'BANK-USDT'}]}
+2026-07-19 05:17:33,922 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': 'a1eef47e-6f86-497e-8891-27a117055832', 'instId': 'YB-USDT', 'side': 'sell', 'size': '132974', 'price': 0.0838, 'fee': 0.007056227326056374, 'ts': 1784452653919, 'reduceOnly': False}]}
+2026-07-19 05:17:33,973 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'YB-USDT'}]}
+2026-07-19 05:18:15,034 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': '26d3eda9-7508-46ac-b3bb-7b72de840ba6', 'instId': 'B-USDT', 'side': 'buy', 'size': '59487', 'price': 0.1875, 'fee': 0.007062912669460151, 'ts': 1784452695013, 'reduceOnly': False}]}
+2026-07-19 05:18:15,103 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'B-USDT'}]}
+2026-07-19 05:18:56,718 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': 'a72c372a-d831-44be-b1d2-e2eb967a1891', 'instId': 'B-USDT', 'side': 'buy', 'size': '60241', 'price': 0.1875, 'fee': 0.007152414448019639, 'ts': 1784452736633, 'reduceOnly': False}]}
+2026-07-19 05:18:56,788 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'B-USDT'}]}
+2026-07-19 05:19:39,578 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': '9b86ff97-8c5e-4f13-9991-40d02b18681b', 'instId': 'HOME-USDT', 'side': 'buy', 'size': '1392954', 'price': 0.00821, 'fee': 0.007241677136502671, 'ts': 1784452779569, 'reduceOnly': False}]}
+2026-07-19 05:19:39,644 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'HOME-USDT'}]}
+2026-07-19 05:20:20,072 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': '0019567f-529f-4a76-a899-68bde07b715f', 'instId': 'BANK-USDT', 'side': 'sell', 'size': '90851', 'price': 0.12724, 'fee': 0.00732006690527507, 'ts': 1784452820009, 'reduceOnly': False}]}
+2026-07-19 05:20:20,179 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'BANK-USDT'}]}
+2026-07-19 05:21:00,833 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': '002a6af0-cfce-4f80-9e30-46734c8267de', 'instId': 'BANK-USDT', 'side': 'sell', 'size': '89097', 'price': 0.12724, 'fee': 0.007178746561964179, 'ts': 1784452860829, 'reduceOnly': False}]}
+2026-07-19 05:21:00,867 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'BANK-USDT'}]}
+2026-07-19 05:21:53,296 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': '4a195910-a57e-43d4-8e91-1d703d33eb82', 'instId': 'PHA-USDT', 'side': 'sell', 'size': '461728', 'price': 0.02409, 'fee': 0.007043404263668818, 'ts': 1784452913272, 'reduceOnly': False}]}
+2026-07-19 05:21:53,339 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'PHA-USDT'}]}
+2026-07-19 05:39:00,085 - Dashboard - INFO - Dashboard server started in background at http://127.0.0.1:18080
+2026-07-19 05:39:01,184 - VertexAgent - INFO - Loaded persistent learning: lessons=1 closes=1 peak=$0.00
+2026-07-19 05:39:03,092 - VertexAgent - INFO - VERTEX AI TRADER STARTING (DEMO) target_equity=$40.00
+2026-07-19 05:39:03,098 - BlofinClient - INFO - Local demo equity reset to $40.00
+2026-07-19 05:39:03,106 - VertexAgent - INFO - Demo equity bootstrap: {'ok': True, 'reason': 'local_demo_reset', 'target': 40.0, 'equity_before': 40.0, 'equity_after': 40.0, 'adjusted': 0.0, 'broker': 'local_demo'}
+2026-07-19 05:39:03,107 - VertexAgent - INFO - Loaded best-equity params: strategy=mean_reversion inst=None final_equity=1343.65
+2026-07-19 05:39:03,876 - VertexAgent - INFO - Trading universe: 481 symbols
+2026-07-19 05:39:03,912 - Vertex - INFO - ======================================================================
+2026-07-19 05:39:03,974 - Vertex - INFO -   VERTEX AI TRADER — DEMO MODE
+2026-07-19 05:39:04,023 - Vertex - INFO -   Starting equity: $40.00 USDT (dashboard shows as live account)
+2026-07-19 05:39:04,055 - Vertex - INFO -   Market data: LIVE BloFin public feed
+2026-07-19 05:39:04,082 - Vertex - INFO -   Dashboard: http://127.0.0.1:18080
+2026-07-19 05:39:04,097 - Vertex - INFO - ======================================================================
+2026-07-19 05:40:13,486 - Dashboard - INFO - Dashboard client connected (1 total)
+2026-07-19 05:42:39,896 - Dashboard - INFO - Dashboard client connected (2 total)
+2026-07-19 06:48:20,899 - Dashboard - INFO - Dashboard server started in background at http://127.0.0.1:18080
+2026-07-19 06:48:23,429 - Dashboard - INFO - Dashboard client connected (1 total)
+2026-07-19 06:48:23,430 - VertexAgent - INFO - Loaded persistent learning: lessons=2 closes=1 peak=$40.00
+2026-07-19 06:48:23,941 - VertexAgent - INFO - VERTEX AI TRADER STARTING (DEMO) target_equity=$40.00
+2026-07-19 06:48:23,944 - BlofinClient - INFO - Local demo equity reset to $40.00
+2026-07-19 06:48:23,945 - VertexAgent - INFO - Demo equity bootstrap: {'ok': True, 'reason': 'local_demo_reset', 'target': 40.0, 'equity_before': 40.0, 'equity_after': 40.0, 'adjusted': 0.0, 'broker': 'local_demo'}
+2026-07-19 06:48:23,945 - VertexAgent - INFO - Loaded best-equity params: strategy=mean_reversion inst=None final_equity=880.74
+2026-07-19 06:48:24,808 - VertexAgent - INFO - Trading universe: 481 symbols
+2026-07-19 06:48:24,812 - Vertex - INFO - ======================================================================
+2026-07-19 06:48:24,812 - Vertex - INFO -   VERTEX AI TRADER — DEMO MODE
+2026-07-19 06:48:24,812 - Vertex - INFO -   Starting equity: $40.00 USDT (dashboard shows as live account)
+2026-07-19 06:48:24,812 - Vertex - INFO -   Market data: LIVE BloFin public feed
+2026-07-19 06:48:24,812 - Vertex - INFO -   Dashboard: http://127.0.0.1:18080
+2026-07-19 06:48:24,812 - Vertex - INFO - ======================================================================
+2026-07-19 06:48:39,775 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': 'a43b249e-0291-4fe8-9064-0d577783ffde', 'instId': 'SKL-USDT', 'side': 'buy', 'size': '10078765', 'price': 0.00392, 'fee': 0.023039999999999998, 'ts': 1784458119774, 'reduceOnly': False}]}
+2026-07-19 06:48:39,778 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'SKL-USDT'}]}
+2026-07-19 06:48:39,780 - LearningEngine - INFO - Learning entry stored: SKL-USDT long id=SKL-USDT:long:1784458118755 mom=-2.56 vol=3.07
+2026-07-19 06:49:11,860 - Dashboard - INFO - Dashboard client connected (2 total)
+2026-07-19 06:49:19,958 - Dashboard - INFO - Dashboard client connected (2 total)
+2026-07-19 06:49:22,944 - LearningEngine - INFO - Trade closed: SKL-USDT long PnL=2.09 PnL%=42.3 reason=tp adj=+3.0
+2026-07-19 06:50:12,168 - VertexAgent - INFO - HERMES GUARD BLOCK LONG SKL-USDT: opened SKL-USDT 1m ago — no repeat add
+2026-07-19 06:56:48,420 - Dashboard - INFO - Dashboard server started in background at http://127.0.0.1:18080
+2026-07-19 06:56:49,348 - VertexAgent - INFO - Loaded persistent learning: lessons=6 closes=2 peak=$42.04
+2026-07-19 06:56:51,503 - VertexAgent - INFO - VERTEX AI TRADER STARTING (DEMO) target_equity=$40.00
+2026-07-19 06:56:51,505 - BlofinClient - INFO - Local demo equity reset to $40.00
+2026-07-19 06:56:51,506 - VertexAgent - INFO - Demo equity bootstrap: {'ok': True, 'reason': 'local_demo_reset', 'target': 40.0, 'equity_before': 40.0, 'equity_after': 40.0, 'adjusted': 0.0, 'broker': 'local_demo'}
+2026-07-19 06:56:51,506 - VertexAgent - INFO - Loaded best-equity params: strategy=mean_reversion inst=None final_equity=880.74
+2026-07-19 06:56:52,562 - VertexAgent - INFO - Trading universe: 481 symbols
+2026-07-19 06:56:52,565 - Vertex - INFO - ======================================================================
+2026-07-19 06:56:52,565 - Vertex - INFO -   VERTEX AI TRADER — DEMO MODE
+2026-07-19 06:56:52,565 - Vertex - INFO -   Starting equity: $40.00 USDT (dashboard shows as live account)
+2026-07-19 06:56:52,566 - Vertex - INFO -   Market data: LIVE BloFin public feed
+2026-07-19 06:56:52,566 - Vertex - INFO -   Dashboard: http://127.0.0.1:18080
+2026-07-19 06:56:52,566 - Vertex - INFO - ======================================================================
+2026-07-19 06:59:03,621 - Dashboard - INFO - Dashboard server started in background at http://127.0.0.1:18080
+2026-07-19 06:59:05,904 - VertexAgent - INFO - Loaded persistent learning: lessons=6 closes=2 peak=$42.04
+2026-07-19 06:59:06,710 - VertexAgent - INFO - VERTEX AI TRADER STARTING (DEMO) target_equity=$40.00
+2026-07-19 06:59:06,714 - BlofinClient - INFO - Local demo equity ensure: reason=preserved_demo_equity equity=$42.0393
+2026-07-19 06:59:06,714 - VertexAgent - INFO - Demo equity bootstrap: {'ok': True, 'reason': 'preserved_demo_equity', 'target': 40.0, 'equity_before': 42.039303, 'equity_after': 42.039303, 'adjusted': 0.0, 'broker': 'local_demo', 'fills': 2}
+2026-07-19 06:59:06,715 - VertexAgent - INFO - Loaded best-equity params: strategy=mean_reversion inst=None final_equity=880.74
+2026-07-19 06:59:07,514 - VertexAgent - INFO - Trading universe: 481 symbols
+2026-07-19 06:59:07,518 - Vertex - INFO - ======================================================================
+2026-07-19 06:59:07,518 - Vertex - INFO -   VERTEX AI TRADER — DEMO MODE
+2026-07-19 06:59:07,518 - Vertex - INFO -   Starting equity: $40.00 USDT (dashboard shows as live account)
+2026-07-19 06:59:07,518 - Vertex - INFO -   Market data: LIVE BloFin public feed
+2026-07-19 06:59:07,518 - Vertex - INFO -   Dashboard: http://127.0.0.1:18080
+2026-07-19 06:59:07,518 - Vertex - INFO - ======================================================================
+2026-07-19 07:00:02,639 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': '349ffac7-7c03-411b-97e4-07cf49523a46', 'instId': 'ATH-USDT', 'side': 'sell', 'size': '8632644', 'price': 0.00481, 'fee': 0.024214638521247868, 'ts': 1784458802638, 'reduceOnly': False}]}
+2026-07-19 07:00:02,668 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'ATH-USDT'}]}
+2026-07-19 07:00:02,669 - LearningEngine - INFO - Learning entry stored: ATH-USDT short id=ATH-USDT:short:1784458801621 mom=4.55 vol=1.31
+2026-07-19 07:00:04,356 - LearningEngine - INFO - Trade closed: ATH-USDT short PnL=2.37 PnL%=45.6 reason=tp adj=+3.0
+2026-07-19 07:01:11,074 - Dashboard - INFO - Dashboard server started in background at http://127.0.0.1:18080
+2026-07-19 07:01:13,933 - VertexAgent - INFO - Loaded persistent learning: lessons=7 closes=3 peak=$42.04
+2026-07-19 07:01:14,105 - VertexAgent - INFO - VERTEX AI TRADER STARTING (DEMO) target_equity=$40.00
+2026-07-19 07:01:14,109 - BlofinClient - INFO - Local demo equity ensure: reason=preserved_demo_equity equity=$44.3493
+2026-07-19 07:01:14,110 - VertexAgent - INFO - Demo equity bootstrap: {'ok': True, 'reason': 'preserved_demo_equity', 'target': 40.0, 'equity_before': 44.3493, 'equity_after': 44.3493, 'adjusted': 0.0, 'broker': 'local_demo', 'fills': 4}
+2026-07-19 07:01:14,110 - VertexAgent - INFO - Loaded best-equity params: strategy=mean_reversion inst=None final_equity=880.74
+2026-07-19 07:01:15,170 - VertexAgent - INFO - Trading universe: 481 symbols
+2026-07-19 07:01:15,199 - Vertex - INFO - ======================================================================
+2026-07-19 07:01:15,200 - Vertex - INFO -   VERTEX AI TRADER — DEMO MODE
+2026-07-19 07:01:15,200 - Vertex - INFO -   Starting equity: $40.00 USDT (dashboard shows as live account)
+2026-07-19 07:01:15,203 - Vertex - INFO -   Market data: LIVE BloFin public feed
+2026-07-19 07:01:15,203 - Vertex - INFO -   Dashboard: http://127.0.0.1:18080
+2026-07-19 07:01:15,203 - Vertex - INFO - ======================================================================
+2026-07-19 07:21:42,211 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': 'e502005e-78a5-415f-86cd-d27954d0e319', 'instId': 'ZEREBRO-USDT', 'side': 'buy', 'size': '1267128', 'price': 0.03457, 'fee': 0.025545196799999996, 'ts': 1784460102209, 'reduceOnly': False}]}
+2026-07-19 07:21:42,213 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'ZEREBRO-USDT'}]}
+2026-07-19 07:21:42,214 - LearningEngine - INFO - Learning entry stored: ZEREBRO-USDT long id=ZEREBRO-USDT:long:1784460101309 mom=-3.19 vol=1.23
+2026-07-19 07:21:43,733 - LearningEngine - INFO - Trade closed: ZEREBRO-USDT long PnL=3.13 PnL%=57.1 reason=tp adj=+3.0
+2026-07-19 07:25:21,174 - Dashboard - INFO - Dashboard server started in background at http://127.0.0.1:18080
+2026-07-19 07:25:21,936 - VertexAgent - INFO - Loaded persistent learning: lessons=9 closes=4 peak=$44.35
+2026-07-19 07:25:24,175 - VertexAgent - INFO - VERTEX AI TRADER STARTING (DEMO) target_equity=$40.00
+2026-07-19 07:25:24,181 - BlofinClient - INFO - Local demo equity ensure: reason=preserved_demo_equity equity=$47.3990
+2026-07-19 07:25:24,181 - VertexAgent - INFO - Demo equity bootstrap: {'ok': True, 'reason': 'preserved_demo_equity', 'target': 40.0, 'equity_before': 47.399036, 'equity_after': 47.399036, 'adjusted': 0.0, 'broker': 'local_demo', 'fills': 6}
+2026-07-19 07:25:24,181 - VertexAgent - INFO - Loaded best-equity params: strategy=mean_reversion inst=None final_equity=880.74
+2026-07-19 07:25:24,912 - VertexAgent - INFO - Trading universe: 481 symbols
+2026-07-19 07:25:24,916 - Vertex - INFO - ======================================================================
+2026-07-19 07:25:24,916 - Vertex - INFO -   VERTEX AI TRADER — DEMO MODE
+2026-07-19 07:25:24,916 - Vertex - INFO -   Starting equity: $40.00 USDT (dashboard shows as live account)
+2026-07-19 07:25:24,916 - Vertex - INFO -   Market data: LIVE BloFin public feed
+2026-07-19 07:25:24,916 - Vertex - INFO -   Dashboard: http://127.0.0.1:18080
+2026-07-19 07:25:24,916 - Vertex - INFO - ======================================================================
+2026-07-19 07:25:27,861 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': '63179d1f-e41f-4061-901b-8e8e1685c7cb', 'instId': 'BANK-USDT', 'side': 'buy', 'size': '1198112', 'price': 0.04396, 'fee': 0.03071457503396034, 'ts': 1784460327859, 'reduceOnly': False}]}
+2026-07-19 07:25:27,863 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'BANK-USDT'}]}
+2026-07-19 07:25:27,866 - LearningEngine - INFO - Learning entry stored: BANK-USDT long id=BANK-USDT:long:1784460327133 mom=-11.96 vol=1.47
+2026-07-19 07:25:29,351 - LearningEngine - INFO - Trade closed: BANK-USDT long PnL=150.30 PnL%=2568.3 reason=tp adj=+3.0
+2026-07-19 07:26:02,316 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': '2bff3d0f-472b-42c1-83e2-8a449d7175ff', 'instId': 'BANK-USDT', 'side': 'buy', 'size': '3045412', 'price': 0.04396, 'fee': 0.08032580765506248, 'ts': 1784460362314, 'reduceOnly': False}]}
+2026-07-19 07:26:02,319 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'BANK-USDT'}]}
+2026-07-19 07:26:02,321 - LearningEngine - INFO - Learning entry stored: BANK-USDT long id=BANK-USDT:long:1784460361600 mom=-11.96 vol=1.47
+2026-07-19 07:26:03,830 - LearningEngine - INFO - Trade closed: BANK-USDT long PnL=386.15 PnL%=1616.4 reason=tp adj=+3.0
+2026-07-19 07:26:36,856 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': 'b9dc5b53-17bd-4a30-b71e-ed48fa662667', 'instId': 'BANK-USDT', 'side': 'buy', 'size': '3045412', 'price': 0.04396, 'fee': 0.08032580765506248, 'ts': 1784460396854, 'reduceOnly': False}]}
+2026-07-19 07:26:36,858 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'BANK-USDT'}]}
+2026-07-19 07:26:36,860 - LearningEngine - INFO - Learning entry stored: BANK-USDT long id=BANK-USDT:long:1784460396127 mom=-11.96 vol=1.47
+2026-07-19 07:26:38,411 - LearningEngine - INFO - Trade closed: BANK-USDT long PnL=384.20 PnL%=537.0 reason=tp adj=+3.0
+2026-07-19 07:27:11,516 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': '71611e4d-24a5-4d66-b61c-d857f3a27714', 'instId': 'BANK-USDT', 'side': 'buy', 'size': '3045412', 'price': 0.04396, 'fee': 0.08032580765506248, 'ts': 1784460431514, 'reduceOnly': False}]}
+2026-07-19 07:27:11,518 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'BANK-USDT'}]}
+2026-07-19 07:27:11,520 - LearningEngine - INFO - Learning entry stored: BANK-USDT long id=BANK-USDT:long:1784460430645 mom=-11.96 vol=1.47
+2026-07-19 07:27:13,014 - LearningEngine - INFO - Trade closed: BANK-USDT long PnL=383.71 PnL%=280.4 reason=tp adj=+3.0
+2026-07-19 07:35:17,462 - Dashboard - INFO - Dashboard server started in background at http://127.0.0.1:18080
+2026-07-19 07:35:18,614 - VertexAgent - INFO - Loaded persistent learning: lessons=17 closes=4 peak=$47.40
+2026-07-19 07:35:20,480 - VertexAgent - INFO - VERTEX AI TRADER STARTING (DEMO) target_equity=$40.00
+2026-07-19 07:35:20,499 - BlofinClient - INFO - Local demo equity ensure: reason=preserved_demo_equity equity=$40.0000
+2026-07-19 07:35:20,527 - VertexAgent - INFO - Demo equity bootstrap: {'ok': True, 'reason': 'preserved_demo_equity', 'target': 40.0, 'equity_before': 40.0, 'equity_after': 40.0, 'adjusted': 0.0, 'broker': 'local_demo', 'fills': 0}
+2026-07-19 07:35:20,544 - VertexAgent - INFO - Loaded best-equity params: strategy=mean_reversion inst=None final_equity=880.74
+2026-07-19 07:35:21,346 - VertexAgent - INFO - Trading universe: 481 symbols
+2026-07-19 07:35:21,363 - Vertex - INFO - ======================================================================
+2026-07-19 07:35:21,364 - Vertex - INFO -   VERTEX AI TRADER — DEMO MODE
+2026-07-19 07:35:21,364 - Vertex - INFO -   Starting equity: $40.00 USDT (dashboard shows as live account)
+2026-07-19 07:35:21,364 - Vertex - INFO -   Market data: LIVE BloFin public feed
+2026-07-19 07:35:21,364 - Vertex - INFO -   Dashboard: http://127.0.0.1:18080
+2026-07-19 07:35:21,364 - Vertex - INFO - ======================================================================
+2026-07-19 07:35:24,599 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': '0a7c81c2-43e8-4e5e-9000-3c9663bde7bf', 'instId': 'BANK-USDT', 'side': 'sell', 'size': '281053', 'price': 0.17396, 'fee': 0.030916260248030375, 'ts': 1784460924598, 'reduceOnly': False}]}
+2026-07-19 07:35:24,611 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'BANK-USDT'}]}
+2026-07-19 07:35:24,613 - LearningEngine - INFO - Learning entry stored: BANK-USDT short id=BANK-USDT:short:1784460923694 mom=46.85 vol=1.60
+2026-07-19 07:35:26,142 - LearningEngine - INFO - Trade closed: BANK-USDT short PnL=-0.06 PnL%=-1.1 reason=sl adj=-5.0
+2026-07-19 07:35:33,708 - Dashboard - INFO - Dashboard client connected (1 total)
+2026-07-19 07:35:59,536 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': '71b0a6bb-5056-461b-8077-fb997cdb41f0', 'instId': 'BANK-USDT', 'side': 'sell', 'size': '276590', 'price': 0.17549, 'fee': 0.030692919911194876, 'ts': 1784460959535, 'reduceOnly': False}]}
+2026-07-19 07:35:59,548 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'BANK-USDT'}]}
+2026-07-19 07:35:59,565 - LearningEngine - INFO - Learning entry stored: BANK-USDT short id=BANK-USDT:short:1784460958443 mom=48.04 vol=1.60
+2026-07-19 07:36:01,159 - LearningEngine - INFO - Trade closed: BANK-USDT short PnL=0.07 PnL%=1.4 reason=tp adj=+3.0
+2026-07-19 07:36:34,220 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': 'b2f363c0-30ff-43c3-8ac8-40af1476787f', 'instId': 'BANK-USDT', 'side': 'sell', 'size': '279302', 'price': 0.17439, 'fee': 0.03079958463565111, 'ts': 1784460994219, 'reduceOnly': False}]}
+2026-07-19 07:36:34,222 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'BANK-USDT'}]}
+2026-07-19 07:36:34,225 - LearningEngine - INFO - Learning entry stored: BANK-USDT short id=BANK-USDT:short:1784460993484 mom=47.18 vol=1.62
+2026-07-19 07:36:35,706 - LearningEngine - INFO - Trade closed: BANK-USDT short PnL=-0.06 PnL%=-1.1 reason=sl adj=-2.0
+2026-07-19 07:37:09,124 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': '8152d2af-e024-4ae5-92e6-5e12d73f8679', 'instId': 'BANK-USDT', 'side': 'sell', 'size': '252197', 'price': 0.17519, 'fee': 0.030732045777751876, 'ts': 1784461029123, 'reduceOnly': False}]}
+2026-07-19 07:37:09,128 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'BANK-USDT'}]}
+2026-07-19 07:37:09,134 - LearningEngine - INFO - Learning entry stored: BANK-USDT short id=BANK-USDT:short:1784461028413 mom=47.81 vol=1.62
+2026-07-19 07:37:10,658 - LearningEngine - INFO - Trade closed: BANK-USDT short PnL=-0.13 PnL%=-2.7 reason=sl adj=-5.0
+2026-07-19 07:37:43,675 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': '5f287fac-4af0-4bc7-81fa-78d8cf1d7a5a', 'instId': 'BANK-USDT', 'side': 'sell', 'size': '91895', 'price': 0.17561, 'fee': 0.020409094165591054, 'ts': 1784461063672, 'reduceOnly': False}]}
+2026-07-19 07:37:43,679 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'BANK-USDT'}]}
+2026-07-19 07:37:43,708 - LearningEngine - INFO - Learning entry stored: BANK-USDT short id=BANK-USDT:short:1784461062954 mom=48.14 vol=1.62
+2026-07-19 07:38:19,038 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': '93382a55-9ce7-4f1d-bcd3-7980fdd2a599', 'instId': 'HOME-USDT', 'side': 'sell', 'size': '4107340', 'price': 0.00833, 'fee': 0.023798340943004703, 'ts': 1784461099036, 'reduceOnly': False}]}
+2026-07-19 07:38:19,047 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'HOME-USDT'}]}
+2026-07-19 07:38:19,071 - LearningEngine - INFO - Learning entry stored: HOME-USDT short id=HOME-USDT:short:1784461098314 mom=10.47 vol=1.34
+2026-07-19 07:38:21,523 - LearningEngine - INFO - Trade closed: HOME-USDT short PnL=-0.08 PnL%=-1.7 reason=sl adj=-5.0
+2026-07-19 07:38:56,104 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': '2689eedb-5486-40b4-bb82-9600c3a92d60', 'instId': 'HOME-USDT', 'side': 'sell', 'size': '4071133', 'price': 0.00837, 'fee': 0.023701826914975927, 'ts': 1784461136086, 'reduceOnly': False}]}
+2026-07-19 07:38:56,143 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'HOME-USDT'}]}
+2026-07-19 07:38:56,162 - LearningEngine - INFO - Learning entry stored: HOME-USDT short id=HOME-USDT:short:1784461135366 mom=10.97 vol=1.34
+2026-07-19 07:39:33,648 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': '16aec49d-bf6a-455b-84f3-21f1d822908a', 'instId': 'YB-USDT', 'side': 'sell', 'size': '386110', 'price': 0.0882, 'fee': 0.023687578573462594, 'ts': 1784461173647, 'reduceOnly': False}]}
+2026-07-19 07:39:33,662 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'YB-USDT'}]}
+2026-07-19 07:39:33,728 - LearningEngine - INFO - Learning entry stored: YB-USDT short id=YB-USDT:short:1784461172932 mom=8.86 vol=2.76
+2026-07-19 07:39:36,864 - LearningEngine - INFO - Trade closed: YB-USDT short PnL=-0.04 PnL%=-0.8 reason=sl adj=-1.0
+2026-07-19 07:40:12,319 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': '94a568dc-28b4-4648-89e4-1b8405240932', 'instId': 'YB-USDT', 'side': 'sell', 'size': '384839', 'price': 0.0884, 'fee': 0.023663173643121618, 'ts': 1784461212318, 'reduceOnly': False}]}
+2026-07-19 07:40:12,326 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'YB-USDT'}]}
+2026-07-19 07:40:12,355 - LearningEngine - INFO - Learning entry stored: YB-USDT short id=YB-USDT:short:1784461211542 mom=9.10 vol=2.76
+2026-07-19 07:40:15,493 - LearningEngine - INFO - Trade closed: YB-USDT short PnL=-0.04 PnL%=-0.8 reason=sl adj=-1.0
+2026-07-19 07:40:24,398 - Dashboard - INFO - Dashboard server started in background at http://127.0.0.1:18080
+2026-07-19 07:40:25,433 - Dashboard - INFO - Dashboard client connected (1 total)
+2026-07-19 07:40:25,435 - VertexAgent - INFO - Loaded persistent learning: lessons=25 closes=11 peak=$47.40
+2026-07-19 07:40:27,399 - VertexAgent - INFO - VERTEX AI TRADER STARTING (DEMO) target_equity=$40.00
+2026-07-19 07:40:27,403 - BlofinClient - INFO - Local demo equity ensure: reason=preserved_demo_equity equity=$39.3227
+2026-07-19 07:40:27,404 - VertexAgent - INFO - Demo equity bootstrap: {'ok': True, 'reason': 'preserved_demo_equity', 'target': 40.0, 'equity_before': 39.322654, 'equity_after': 39.322654, 'adjusted': 0.0, 'broker': 'local_demo', 'fills': 16}
+2026-07-19 07:40:27,404 - VertexAgent - INFO - Loaded best-equity params: strategy=mean_reversion inst=None final_equity=880.74
+2026-07-19 07:40:28,163 - VertexAgent - INFO - Trading universe: 481 symbols
+2026-07-19 07:40:28,169 - Vertex - INFO - ======================================================================
+2026-07-19 07:40:28,169 - Vertex - INFO -   VERTEX AI TRADER — DEMO MODE
+2026-07-19 07:40:28,170 - Vertex - INFO -   Starting equity: $40.00 USDT (dashboard shows as live account)
+2026-07-19 07:40:28,170 - Vertex - INFO -   Market data: LIVE BloFin public feed
+2026-07-19 07:40:28,170 - Vertex - INFO -   Dashboard: http://127.0.0.1:18080
+2026-07-19 07:40:28,170 - Vertex - INFO - ======================================================================
+2026-07-19 07:40:33,493 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': '21fcf983-05b8-4c48-9e37-08abd0e17234', 'instId': 'KAITO-USDT', 'side': 'sell', 'size': '35126', 'price': 0.9675, 'fee': 0.024321340544224888, 'ts': 1784461233488, 'reduceOnly': False}]}
+2026-07-19 07:40:33,498 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'KAITO-USDT'}]}
+2026-07-19 07:40:33,528 - LearningEngine - INFO - Learning entry stored: KAITO-USDT short id=KAITO-USDT:short:1784461232588 mom=11.13 vol=3.40
+2026-07-19 07:40:35,137 - Dashboard - INFO - Dashboard client connected (1 total)
+2026-07-19 07:40:56,075 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': '18ca5913-903e-4f39-aa3b-e63f01fa9ba2', 'instId': 'BLESS-USDT', 'side': 'sell', 'size': '3574002', 'price': 0.009503, 'fee': 0.02430629762242816, 'ts': 1784461256074, 'reduceOnly': False}]}
+2026-07-19 07:40:56,077 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'BLESS-USDT'}]}
+2026-07-19 07:40:56,084 - LearningEngine - INFO - Learning entry stored: BLESS-USDT short id=BLESS-USDT:short:1784461255300 mom=9.35 vol=1.54
+2026-07-19 07:41:20,762 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': '42bdb2c0-4f9d-479b-b06c-f4ac3abe2ddd', 'instId': 'BILL-USDT', 'side': 'sell', 'size': '1247894', 'price': 0.0272, 'fee': 0.024291264004785356, 'ts': 1784461280760, 'reduceOnly': False}]}
+2026-07-19 07:41:20,765 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'BILL-USDT'}]}
+2026-07-19 07:41:20,769 - LearningEngine - INFO - Learning entry stored: BILL-USDT short id=BILL-USDT:short:1784461280041 mom=5.31 vol=1.18
+2026-07-19 07:41:48,434 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': 'a8841bd0-55d5-4ddf-8304-bae7c3773a45', 'instId': 'ZEREBRO-USDT', 'side': 'sell', 'size': '910650', 'price': 0.03725, 'fee': 0.0242762396855418, 'ts': 1784461308432, 'reduceOnly': False}]}
+2026-07-19 07:41:48,436 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'ZEREBRO-USDT'}]}
+2026-07-19 07:41:48,440 - LearningEngine - INFO - Learning entry stored: ZEREBRO-USDT short id=ZEREBRO-USDT:short:1784461307713 mom=6.23 vol=3.32
+2026-07-19 07:42:18,965 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': 'a58331cf-8570-477a-81c4-5ec4bf2b0c8c', 'instId': 'AVAAI-USDT', 'side': 'buy', 'size': '4379943', 'price': 0.00774, 'fee': 0.024261224658946354, 'ts': 1784461338963, 'reduceOnly': False}]}
+2026-07-19 07:42:18,968 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'AVAAI-USDT'}]}
+2026-07-19 07:42:18,972 - LearningEngine - INFO - Learning entry stored: AVAAI-USDT long id=AVAAI-USDT:long:1784461338252 mom=-6.13 vol=2.57
+2026-07-19 07:42:55,157 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': '4adb4eca-03f8-4c92-8873-42d18b5f5497', 'instId': 'SKL-USDT', 'side': 'sell', 'size': '8243259', 'price': 0.00411, 'fee': 0.024246218919251473, 'ts': 1784461375155, 'reduceOnly': False}]}
+2026-07-19 07:42:55,159 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'SKL-USDT'}]}
+2026-07-19 07:42:55,164 - LearningEngine - INFO - Learning entry stored: SKL-USDT short id=SKL-USDT:short:1784461374443 mom=8.58 vol=4.93
+2026-07-19 07:43:33,982 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': 'aee5a5f8-a98f-42e7-a1bb-ccca78e9a193', 'instId': 'ZORA-USDT', 'side': 'sell', 'size': '5083910', 'price': 0.00666, 'fee': 0.024231222460713114, 'ts': 1784461413978, 'reduceOnly': False}]}
+2026-07-19 07:43:34,003 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'ZORA-USDT'}]}
+2026-07-19 07:43:34,048 - LearningEngine - INFO - Learning entry stored: ZORA-USDT short id=ZORA-USDT:short:1784461413179 mom=7.15 vol=1.41
+2026-07-19 07:44:14,593 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': '88badccf-2ac0-4754-b75b-165977e9a406', 'instId': 'LAB-USDT', 'side': 'buy', 'size': '199398', 'price': 0.1697, 'fee': 0.02421623527759083, 'ts': 1784461454591, 'reduceOnly': False}]}
+2026-07-19 07:44:14,595 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'LAB-USDT'}]}
+2026-07-19 07:44:14,600 - LearningEngine - INFO - Learning entry stored: LAB-USDT long id=LAB-USDT:long:1784461453833 mom=-7.24 vol=1.74
+2026-07-19 07:45:41,556 - Dashboard - INFO - Dashboard server started in background at http://127.0.0.1:18080
+2026-07-19 07:45:42,976 - Dashboard - INFO - Dashboard client connected (1 total)
+2026-07-19 07:45:42,978 - VertexAgent - INFO - Loaded persistent learning: lessons=15 closes=7 peak=$40.00
+2026-07-19 07:45:44,563 - VertexAgent - INFO - VERTEX AI TRADER STARTING (DEMO) target_equity=$40.00
+2026-07-19 07:45:44,566 - BlofinClient - INFO - Local demo equity ensure: reason=preserved_demo_equity equity=$39.1285
+2026-07-19 07:45:44,567 - VertexAgent - INFO - Demo equity bootstrap: {'ok': True, 'reason': 'preserved_demo_equity', 'target': 40.0, 'equity_before': 39.128504, 'equity_after': 39.128504, 'adjusted': 0.0, 'broker': 'local_demo', 'fills': 24}
+2026-07-19 07:45:44,567 - VertexAgent - INFO - Loaded best-equity params: strategy=mean_reversion inst=None final_equity=880.74
+2026-07-19 07:45:45,308 - VertexAgent - INFO - Trading universe: 481 symbols
+2026-07-19 07:45:45,315 - Vertex - INFO - ======================================================================
+2026-07-19 07:45:45,316 - Vertex - INFO -   VERTEX AI TRADER — DEMO MODE
+2026-07-19 07:45:45,316 - Vertex - INFO -   Starting equity: $40.00 USDT (dashboard shows as live account)
+2026-07-19 07:45:45,316 - Vertex - INFO -   Market data: LIVE BloFin public feed
+2026-07-19 07:45:45,316 - Vertex - INFO -   Dashboard: http://127.0.0.1:18080
+2026-07-19 07:45:45,316 - Vertex - INFO - ======================================================================
+2026-07-19 07:49:11,677 - Dashboard - INFO - Dashboard client connected (1 total)
+2026-07-19 07:56:47,185 - Dashboard - INFO - Dashboard server started in background at http://127.0.0.1:18080
+2026-07-19 07:56:48,015 - VertexAgent - INFO - Loaded persistent learning: lessons=15 closes=7 peak=$40.00
+2026-07-19 07:56:50,212 - VertexAgent - INFO - VERTEX AI TRADER STARTING (DEMO) target_equity=$40.00
+2026-07-19 07:56:50,215 - BlofinClient - INFO - Local demo equity ensure: reason=preserved_demo_equity equity=$39.1285
+2026-07-19 07:56:50,215 - VertexAgent - INFO - Demo equity bootstrap: {'ok': True, 'reason': 'preserved_demo_equity', 'target': 40.0, 'equity_before': 39.128504, 'equity_after': 39.128504, 'adjusted': 0.0, 'broker': 'local_demo', 'fills': 24}
+2026-07-19 07:56:50,216 - VertexAgent - INFO - Loaded best-equity params: strategy=mean_reversion inst=None final_equity=880.74
+2026-07-19 07:56:51,022 - VertexAgent - INFO - Trading universe: 481 symbols
+2026-07-19 07:56:51,029 - Vertex - INFO - ======================================================================
+2026-07-19 07:56:51,029 - Vertex - INFO -   VERTEX AI TRADER — DEMO MODE
+2026-07-19 07:56:51,029 - Vertex - INFO -   Starting equity: $40.00 USDT (dashboard shows as live account)
+2026-07-19 07:56:51,029 - Vertex - INFO -   Market data: LIVE BloFin public feed
+2026-07-19 07:56:51,029 - Vertex - INFO -   Dashboard: http://127.0.0.1:18080
+2026-07-19 07:56:51,029 - Vertex - INFO - ======================================================================
+2026-07-19 07:56:51,194 - Dashboard - INFO - Dashboard client connected (1 total)
+2026-07-19 07:58:23,070 - LearningEngine - INFO - Trade closed: ZEREBRO-USDT short PnL=-0.66 PnL%=-1.9 reason=sl adj=-5.0
+2026-07-19 07:58:48,266 - VertexAgent - INFO - VERTEX DECISION: SHORT ZEREBRO-USDT size=874999 lev=7x entry=0.038000 tp=0.035893 sl=0.038694 learn_conf=100.0 size_x=1.00
+2026-07-19 07:58:49,133 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': 'f3d608b0-49fa-4377-a41f-27a01eade0bd', 'instId': 'ZEREBRO-USDT', 'side': 'sell', 'size': '874999', 'price': 0.038, 'fee': 0.02379549499644067, 'marginMode': 'isolated', 'ts': 1784462329128, 'reduceOnly': False}]}
+2026-07-19 07:58:49,137 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'ZEREBRO-USDT'}]}
+2026-07-19 07:58:49,155 - LearningEngine - INFO - Learning entry stored: ZEREBRO-USDT short id=ZEREBRO-USDT:short:1784462328266 mom=6.23 vol=3.32
+2026-07-19 08:05:34,108 - VertexAgent - ERROR - Review error for KAITO-USDT: No Blofin client available
+2026-07-19 08:05:34,667 - VertexAgent - ERROR - Review error for BLESS-USDT: No Blofin client available
+2026-07-19 08:05:35,365 - VertexAgent - ERROR - Review error for BILL-USDT: No Blofin client available
+2026-07-19 08:05:36,191 - VertexAgent - ERROR - Review error for AVAAI-USDT: No Blofin client available
+2026-07-19 08:05:36,677 - VertexAgent - ERROR - Review error for SKL-USDT: No Blofin client available
+2026-07-19 08:05:37,193 - VertexAgent - ERROR - Review error for ZORA-USDT: No Blofin client available
+2026-07-19 08:05:37,678 - VertexAgent - ERROR - Review error for LAB-USDT: No Blofin client available
+2026-07-19 08:05:38,187 - VertexAgent - ERROR - Review error for ZEREBRO-USDT: No Blofin client available
+2026-07-19 08:05:53,719 - VertexAgent - ERROR - Ticker board fetch failed: No Blofin client available
+2026-07-19 08:05:54,215 - VertexAgent - ERROR - Review error for KAITO-USDT: No Blofin client available
+2026-07-19 08:07:25,860 - VertexAgent - ERROR - Review error for BLESS-USDT: No Blofin client available
+2026-07-19 08:08:29,127 - VertexAgent - ERROR - Review error for BILL-USDT: No Blofin client available
+2026-07-19 08:10:29,268 - VertexAgent - ERROR - Review error for AVAAI-USDT: No Blofin client available
+2026-07-19 08:12:29,375 - VertexAgent - ERROR - Review error for SKL-USDT: No Blofin client available
+2026-07-19 08:13:33,225 - VertexAgent - ERROR - Review error for ZORA-USDT: No Blofin client available
+2026-07-19 08:14:18,392 - VertexAgent - ERROR - Review error for LAB-USDT: No Blofin client available
+2026-07-19 08:15:45,668 - Dashboard - INFO - Dashboard client connected (1 total)
+2026-07-19 08:17:19,310 - VertexAgent - ERROR - Review error for LAB-USDT: No Blofin client available
+2026-07-19 08:19:09,063 - VertexAgent - ERROR - Review error for ZEREBRO-USDT: No Blofin client available
+2026-07-19 08:20:20,437 - VertexAgent - ERROR - Ticker board fetch failed: No Blofin client available
+2026-07-19 08:21:14,387 - LearningEngine - INFO - Trade closed: ZEREBRO-USDT short PnL=-0.63 PnL%=-1.8 reason=sl adj=-5.0
+2026-07-19 08:26:45,689 - VertexAgent - ERROR - Trade analysis error for BANK-USDT: No Blofin client available (Failed to perform, curl: (6) Could not resolve host: openapi.blofin.com. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.)
+2026-07-19 08:26:58,141 - Dashboard - INFO - Dashboard client connected (2 total)
+2026-07-19 08:26:58,339 - VertexAgent - INFO - VERTEX DECISION: SHORT HOME-USDT size=3947371 lev=7x entry=0.008280 tp=0.006921 sl=0.008727 learn_conf=100.0 size_x=1.00
+2026-07-19 08:26:58,931 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': '2a108588-485a-4dfc-9502-877af9b75855', 'instId': 'HOME-USDT', 'side': 'sell', 'size': '3947371', 'price': 0.00828, 'fee': 0.02339060969175153, 'marginMode': 'isolated', 'ts': 1784464018930, 'reduceOnly': False}]}
+2026-07-19 08:26:58,934 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'HOME-USDT'}]}
+2026-07-19 08:26:58,938 - LearningEngine - INFO - Learning entry stored: HOME-USDT short id=HOME-USDT:short:1784464018339 mom=9.59 vol=1.71
+2026-07-19 08:32:02,432 - VertexAgent - ERROR - Review error for BILL-USDT: No Blofin client available
+2026-07-19 08:32:50,768 - VertexAgent - ERROR - Review error for AVAAI-USDT: No Blofin client available
+2026-07-19 08:40:26,836 - Dashboard - INFO - Dashboard server started in background at http://127.0.0.1:18080
+2026-07-19 08:40:29,862 - VertexAgent - INFO - Loaded persistent learning: lessons=17 closes=9 peak=$40.00
+2026-07-19 08:40:29,881 - VertexAgent - INFO - VERTEX AI TRADER STARTING (DEMO) target_equity=$40.00
+2026-07-19 08:40:29,907 - BlofinClient - INFO - Local demo equity ensure: reason=preserved_demo_equity equity=$37.7945
+2026-07-19 08:40:29,911 - VertexAgent - INFO - Demo equity bootstrap: {'ok': True, 'reason': 'preserved_demo_equity', 'target': 40.0, 'equity_before': 37.794461, 'equity_after': 37.794461, 'adjusted': 0.0, 'broker': 'local_demo', 'fills': 28}
+2026-07-19 08:40:29,932 - VertexAgent - INFO - Loaded best-equity params: strategy=mean_reversion inst=None final_equity=880.74
+2026-07-19 08:40:30,976 - VertexAgent - INFO - Trading universe: 481 symbols
+2026-07-19 08:40:31,013 - Vertex - INFO - ======================================================================
+2026-07-19 08:40:31,017 - Vertex - INFO -   VERTEX AI TRADER — DEMO MODE
+2026-07-19 08:40:31,025 - Vertex - INFO -   Starting equity: $40.00 USDT (dashboard shows as live account)
+2026-07-19 08:40:31,039 - Vertex - INFO -   Market data: LIVE BloFin public feed
+2026-07-19 08:40:31,045 - Vertex - INFO -   Dashboard: http://127.0.0.1:18080
+2026-07-19 08:40:31,053 - Vertex - INFO - ======================================================================
+2026-07-19 08:40:46,338 - Dashboard - INFO - Dashboard client connected (1 total)
+2026-07-19 08:43:23,806 - LearningEngine - INFO - Trade closed: BLESS-USDT short PnL=-1.07 PnL%=-3.1 reason=sl adj=-5.0
+2026-07-19 08:43:48,598 - VertexAgent - INFO - VERTEX DECISION: SHORT BANK-USDT size=70040 lev=5x entry=0.178020 tp=0.134499 sl=0.192351 learn_conf=91.0 size_x=0.55
+2026-07-19 08:43:49,726 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': '25985a1c-a727-4234-845d-8f48ddfc5190', 'instId': 'BANK-USDT', 'side': 'sell', 'size': '70040', 'price': 0.17802, 'fee': 0.01622396181191655, 'marginMode': 'isolated', 'ts': 1784465029724, 'reduceOnly': False}]}
+2026-07-19 08:43:49,784 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'BANK-USDT'}]}
+2026-07-19 08:43:49,959 - LearningEngine - INFO - Learning entry stored: BANK-USDT short id=BANK-USDT:short:1784465028598 mom=57.18 vol=1.92
+2026-07-19 09:06:46,747 - Dashboard - INFO - Dashboard client connected (2 total)
+2026-07-19 09:08:33,781 - Dashboard - INFO - Dashboard client connected (2 total)
+2026-07-19 09:16:31,834 - Dashboard - INFO - Dashboard server started in background at http://127.0.0.1:18080
+2026-07-19 09:16:33,079 - VertexAgent - INFO - Loaded persistent learning: lessons=18 closes=10 peak=$40.00
+2026-07-19 09:16:34,940 - VertexAgent - INFO - VERTEX AI TRADER STARTING (DEMO) target_equity=$40.00
+2026-07-19 09:16:34,942 - BlofinClient - INFO - Local demo equity ensure: reason=preserved_demo_equity equity=$36.7070
+2026-07-19 09:16:34,942 - VertexAgent - INFO - Demo equity bootstrap: {'ok': True, 'reason': 'preserved_demo_equity', 'target': 40.0, 'equity_before': 36.706954, 'equity_after': 36.706954, 'adjusted': 0.0, 'broker': 'local_demo', 'fills': 30}
+2026-07-19 09:16:34,942 - VertexAgent - INFO - Loaded best-equity params: strategy=mean_reversion inst=None final_equity=880.74
+2026-07-19 09:16:35,672 - Dashboard - INFO - Dashboard client connected (1 total)
+2026-07-19 09:16:36,395 - VertexAgent - INFO - Trading universe: 481 symbols
+2026-07-19 09:16:36,403 - Vertex - INFO - ======================================================================
+2026-07-19 09:16:36,404 - Vertex - INFO -   VERTEX AI TRADER — DEMO MODE
+2026-07-19 09:16:36,404 - Vertex - INFO -   Starting equity: $40.00 USDT (dashboard shows as live account)
+2026-07-19 09:16:36,404 - Vertex - INFO -   Market data: LIVE BloFin public feed
+2026-07-19 09:16:36,404 - Vertex - INFO -   Dashboard: http://127.0.0.1:18080
+2026-07-19 09:16:36,404 - Vertex - INFO - ======================================================================
+2026-07-19 09:16:42,920 - Dashboard - INFO - Dashboard client connected (2 total)
+2026-07-19 09:25:12,399 - Dashboard - INFO - Dashboard client connected (2 total)
+2026-07-19 09:25:17,055 - Dashboard - INFO - Dashboard client connected (3 total)
+2026-07-19 09:25:28,225 - Dashboard - INFO - Dashboard client connected (4 total)
+2026-07-19 09:25:54,917 - Dashboard - INFO - Dashboard server started in background at http://127.0.0.1:18080
+2026-07-19 09:25:57,475 - VertexAgent - INFO - Loaded persistent learning: lessons=18 closes=10 peak=$40.00
+2026-07-19 09:25:58,165 - VertexAgent - INFO - VERTEX AI TRADER STARTING (DEMO) target_equity=$40.00
+2026-07-19 09:25:58,246 - BlofinClient - INFO - Local demo equity ensure: reason=preserved_demo_equity equity=$36.7070
+2026-07-19 09:25:58,251 - VertexAgent - INFO - Demo equity bootstrap: {'ok': True, 'reason': 'preserved_demo_equity', 'target': 40.0, 'equity_before': 36.706954, 'equity_after': 36.706954, 'adjusted': 0.0, 'broker': 'local_demo', 'fills': 30}
+2026-07-19 09:25:58,251 - VertexAgent - INFO - Loaded best-equity params: strategy=mean_reversion inst=None final_equity=880.74
+2026-07-19 09:25:59,529 - VertexAgent - INFO - Trading universe: 481 symbols
+2026-07-19 09:25:59,539 - Vertex - INFO - ======================================================================
+2026-07-19 09:25:59,539 - Vertex - INFO -   VERTEX AI TRADER — DEMO MODE
+2026-07-19 09:25:59,542 - Vertex - INFO -   Starting equity: $40.00 USDT (dashboard shows as live account)
+2026-07-19 09:25:59,543 - Vertex - INFO -   Market data: LIVE BloFin public feed
+2026-07-19 09:25:59,543 - Vertex - INFO -   Dashboard: http://127.0.0.1:18080
+2026-07-19 09:25:59,543 - Vertex - INFO - ======================================================================
+2026-07-19 09:26:08,598 - Dashboard - INFO - Dashboard client connected (1 total)
+2026-07-19 09:26:26,953 - Dashboard - INFO - Dashboard client connected (2 total)
+2026-07-19 09:26:43,030 - Dashboard - INFO - Dashboard client connected (3 total)
+2026-07-19 09:26:56,508 - Dashboard - INFO - Dashboard client connected (4 total)
+2026-07-19 09:30:09,982 - Dashboard - INFO - Dashboard server started in background at http://127.0.0.1:18080
+2026-07-19 09:30:12,211 - Dashboard - INFO - Dashboard client connected (1 total)
+2026-07-19 09:30:12,213 - VertexAgent - INFO - Loaded persistent learning: lessons=18 closes=10 peak=$40.00
+2026-07-19 09:30:13,309 - VertexAgent - INFO - VERTEX AI TRADER STARTING (DEMO) target_equity=$40.00
+2026-07-19 09:30:13,403 - BlofinClient - INFO - Local demo equity ensure: reason=preserved_demo_equity equity=$36.7070
+2026-07-19 09:30:13,403 - VertexAgent - INFO - Demo equity bootstrap: {'ok': True, 'reason': 'preserved_demo_equity', 'target': 40.0, 'equity_before': 36.706954, 'equity_after': 36.706954, 'adjusted': 0.0, 'broker': 'local_demo', 'fills': 30}
+2026-07-19 09:30:13,403 - VertexAgent - INFO - Loaded best-equity params: strategy=mean_reversion inst=None final_equity=880.74
+2026-07-19 09:30:14,615 - VertexAgent - INFO - Trading universe: 481 symbols
+2026-07-19 09:30:14,626 - Vertex - INFO - ======================================================================
+2026-07-19 09:30:14,626 - Vertex - INFO -   VERTEX AI TRADER — DEMO MODE
+2026-07-19 09:30:14,626 - Vertex - INFO -   Starting equity: $40.00 USDT (dashboard shows as live account)
+2026-07-19 09:30:14,626 - Vertex - INFO -   Market data: LIVE BloFin public feed
+2026-07-19 09:30:14,627 - Vertex - INFO -   Dashboard: http://127.0.0.1:18080
+2026-07-19 09:30:14,627 - Vertex - INFO - ======================================================================
+2026-07-19 09:30:20,635 - Dashboard - INFO - Dashboard client connected (2 total)
+2026-07-19 09:30:29,275 - Dashboard - INFO - Dashboard client connected (3 total)
+2026-07-19 09:30:39,196 - Dashboard - INFO - Dashboard client connected (4 total)
+2026-07-19 09:41:56,828 - LearningEngine - INFO - Trade closed: AVAAI-USDT long PnL=4.67 PnL%=13.8 reason=tp adj=+3.0
+2026-07-19 09:42:27,023 - VertexAgent - INFO - VERTEX DECISION: SHORT VANRY-USDT size=7170063 lev=8x entry=0.005700 tp=0.004985 sl=0.005935 learn_conf=100.0 size_x=1.00
+2026-07-19 09:42:28,246 - VertexAgent - INFO - ORDER FILLED: {'code': '0', 'msg': 'success', 'data': [{'orderId': 'b6c6eb6e-b844-4895-9973-105665a71fb5', 'instId': 'VANRY-USDT', 'side': 'sell', 'size': '7170063', 'price': 0.0057, 'fee': 0.02924832788385438, 'marginMode': 'isolated', 'ts': 1784468548244, 'reduceOnly': False}]}
+2026-07-19 09:42:28,249 - VertexAgent - INFO - TP/SL placed: {'code': '0', 'msg': 'local_tpsl_set', 'data': [{'instId': 'VANRY-USDT'}]}
+2026-07-19 09:42:28,254 - LearningEngine - INFO - Learning entry stored: VANRY-USDT short id=VANRY-USDT:short:1784468547023 mom=5.22 vol=2.47
+2026-07-19 09:46:32,787 - Dashboard - INFO - Dashboard client connected (4 total)

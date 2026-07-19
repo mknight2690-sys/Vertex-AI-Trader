@@ -1,0 +1,15 @@
+Universe: 486 USDT swap instruments
+Testing sample: 20 assets
+  fetched 20/20
+Fetch done in 17.7s, 20 assets usable
+Window: 2026-06-15T17:00:00+00:00 -> 2026-07-15T16:00:00+00:00
+Traceback (most recent call last):
+  File "C:\Users\mknig\vertex-ai-trader\backtest_vertex.py", line 309, in <module>
+    run_backtest()
+  File "C:\Users\mknig\vertex-ai-trader\backtest_vertex.py", line 195, in run_backtest
+    avg_vol = sum(candles[idx - 4 : idx]["volume"] for idx in range(max(1, idx - 4), idx + 1)) / max(idx, 1)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mknig\vertex-ai-trader\backtest_vertex.py", line 195, in <genexpr>
+    avg_vol = sum(candles[idx - 4 : idx]["volume"] for idx in range(max(1, idx - 4), idx + 1)) / max(idx, 1)
+                  ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+TypeError: list indices must be integers or slices, not str
