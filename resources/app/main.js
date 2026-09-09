@@ -168,6 +168,26 @@ function createWindow(loadPath = '/') {
             mainWindow.hide();
         }
     });
+    
+    // System tray
+    const trayIconPath = path.join(__dirname, 'icons', 'tray-icon.png');
+    let tray = null;
+    if (fs.existsSync(trayIconPath)) {
+        const trayImage = nativeImage.createFromPath(trayIconPath);
+        if (trayImage && !trayImage.isEmpty()) {
+            const trayMenu = Menu.buildFromTemplate([
+                { label: 'Show Window', click: () => mainWindow.show() },
+                { type: 'separator' },
+                { label: 'Quit', click: () => { app.isQuitting = true; app.quit(); } }
+            ]);
+            tray = new Tray(trayImage);
+            tray.setToolTip('Vertex AI Trader');
+            tray.setContextMenu(trayMenu);
+            tray.on('click', () => {
+                mainWindow.show();
+            });
+        }
+    }
 }
 
 app.whenReady().then(async () => {
