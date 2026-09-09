@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VERTEX AI Trader — Dashboard</title>
+  <link rel="stylesheet" href="static/dashboard.css?v=20260909082531" />
+</head>
+<body class="is-startup-loading">
+  <div class="stars" id="stars"></div>
+  <div id="startupLoader" class="startup-loader" aria-hidden="true">
+    <div class="startup-loader-track">
+      <div class="startup-loader-bar"></div>
+    </div>
+    <div class="startup-loader-text">Loading live session</div>
+  </div>
+  <main class="page-shell">
+    <header class="topbar">
+      <div>
+        <div class="brand-lockup">
+          <h1 class="brand-title">
+            <span class="brand-base">VERTEX AI Trader</span>
+            <span class="brand-shimmer">VERTEX AI Trader</span>
+          </h1>
+          <p class="meta-line" id="metaLinePrimary">Exchange: BloFin</p>
+          <p class="meta-line" id="metaLineSecondary">Signal status: checking...</p>
+          <p class="meta-line meta-line-nowrap" id="metaLineSync">Status: waiting...</p>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <button id="resetDashboardLayoutBtn" class="reset-layout-btn" type="button" title="Reset layout">Reset layout</button>
+        <div id="layoutToast" class="layout-toast" role="status" aria-live="polite"></div>
+        <div class="trading-controls" aria-label="Trading controls">
+          <div class="live-pill offline" id="livePill" role="status" aria-live="polite">
+            <span class="live-pill-dot" aria-hidden="true"></span>
+            <span class="live-pill-label">OFFLINE</span>
+          </div>
+          <button id="voiceAnnouncerBtn" class="voice-toggle-btn" type="button" aria-pressed="false" title="Toggle voice announcer">
+            <span class="voice-toggle-icon" aria-hidden="true">♪</span>
+            <span class="voice-toggle-label">Voice Off</span>
+          </button>
+          <button id="toggleTradingBtn" class="toggle-trading-btn" type="button" aria-pressed="false">
+            <span class="toggle-trading-icon" aria-hidden="true"></span>
+            <span class="toggle-trading-label">Start Trading</span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <section class="overview-grid">
+      <article class="summary-panel">
+        <div class="summary-rows">
+          <div class="summary-row">
+            <p class="metric-label">Account Value</p>
+            <div class="metric-values single-line" id="accountValueCard"></div>
+          </div>
+          <div class="summary-row">
+            <p class="metric-label">Available Balance</p>
+            <div class="metric-values single-line" id="accountBalanceCard"></div>
+          </div>
+          <div class="summary-row">
+            <p class="metric-label">Account Exposure</p>
+            <div class="metric-values single-line" id="exposureCard"></div>
+          </div>
+          <div class="summary-row">
+            <p class="metric-label" title="Realized closes today + live unrealized from open positions">Daily P&L</p>
+            <div class="metric-values single-line" id="dailyPnlCard"></div>
+            <p class="metric-label" title="Current open positions unrealized PnL">Unrealized PnL</p>
+            <div class="metric-values single-line" id="unrealizedPnlCard"></div>
+          </div>
+          <div class="summary-row">
+            <p class="metric-label" title="Total Trades Today">Trades Today</p>
+            <div class="metric-values single-line" id="tradesTodayCard"></div>
+          </div>
+          <div class="summary-row">
+            <p class="metric-label" title="Hourly TP hits">TP Hits This Hour</p>
+            <div class="metric-values single-line" id="hourlyTpHitsCard"></div>
+          </div>
+        </div>
+      </article>
+      <article class="activity-panel resizable-panel" data-resize-panel="activity">
+        <div class="panel-header compact">
+          <h2>Recent Activity</h2>
+          <p class="panel-caption">Live agent log</p>
+        </div>
+        <div class="sync-insight-panel">
+          <div class="sync-insight-list" id="syncInsightList"></div>
+        </div>
+        <div class="activity-log" id="activityLog">
+          <div class="empty-state">Loading...</div>
+        </div>
+        <button class="resize-handle" type="button" aria-label="Resize" title="Drag to resize"></button>
+      </article>
+    </section>
+    <section class="panel growth-panel" data-resize-panel="growth">
+      <div class="panel-header growth-header">
+        <div>
+          <h2>Account Growth</h2>
+          <p class="panel-caption" id="equityChartCaption">Tracking from first snapshot</p>
+        </div>
+        <div class="growth-header-right">
+          <div class="growth-timeframes" id="equityTimeframes" role="tablist" aria-label="Equity timeframe">
+            <button type="button" class="timeframe-chip active" data-range="1H" role="tab" aria-selected="true">1H</button>
+            <button type="button" class="timeframe-chip" data-range="1D" role="tab" aria-selected="false">1D</button>
+            <button type="button" class="timeframe-chip" data-range="1W" role="tab" aria-selected="false">1W</button>
+            <button type="button" class="timeframe-chip" data-range="1M" role="tab" aria-selected="false">1M</button>
+            <button type="button" class="timeframe-chip" data-range="ALL" role="tab" aria-selected="false">ALL</button>
+          </div>
+          <div class="growth-summary">
+            <div class="growth-total" id="equityChartValue">$0.00</div>
+            <div class="growth-change" id="equityChartChange">+$0.00 (+0.00%)</div>
+          </div>
+        </div>
+      </div>
+      <div class="growth-chart-wrap">
+        <canvas id="equityChartCanvas" class="growth-chart-canvas" width="1200" height="228"></canvas>
+        <div id="equityChartHover" class="equity-hover" style="display:none" role="status" aria-live="polite"></div>
+      </div>
+      <div class="growth-footer">
+        <div class="growth-axis-note" id="equityChartRange">No history yet</div>
+      </div>
+      <button class="resize-handle" type="button" aria-label="Resize" title="Drag to resize"></button>
+    </section>
+    <section class="panel positions-panel" data-resize-panel="positions">
+      <div class="panel-header">
+        <h2>Open Positions</h2>
+        <p class="panel-caption">Live isolated margin positions</p>
+      </div>
+      <div class="positions-table-wrap">
+        <table class="positions-table">
+          <thead>
+            <tr>
+              <th>Symbol</th>
+              <th>Side</th>
+              <th>Size</th>
+              <th>Entry</th>
+              <th>Mark</th>
+              <th>Margin</th>
+              <th>PnL</th>
+              <th>Leverage</th>
+              <th>Liq</th>
+            </tr>
+          </thead>
+          <tbody id="openPositionsBody"></tbody>
+        </table>
+      </div>
+      <button class="resize-handle" type="button" aria-label="Resize" title="Drag to resize"></button>
+    </section>
+    <section class="panel closed-panel" data-resize-panel="closed">
+      <div class="panel-header">
+        <h2>Closed Trades (48h)</h2>
+        <p class="panel-caption">Recent realized P&L</p>
+      </div>
+      <div class="closed-table-wrap">
+        <table class="positions-table">
+          <thead>
+            <tr><th>Symbol</th><th>Side</th><th>Entry</th><th>Exit</th><th>Margin</th><th>PnL $</th><th>PnL %</th><th>Reason</th><th>Time</th></tr>
+          </thead>
+          <tbody id="closedTradesBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <script src="static/dashboard.js?v=20260909082531"></script>
+</body>
+</html>

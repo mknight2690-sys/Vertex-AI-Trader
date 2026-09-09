@@ -1,0 +1,10 @@
+*.exe
+*.pak
+*.dat
+*.bin
+node_modules/
+*.log
+app-state.json
+credentials.json
+resources/app/node_modules/
+resources/app-extracted/
