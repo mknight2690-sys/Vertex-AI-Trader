@@ -945,7 +945,7 @@ async function connectWS() {
         if (msg.type === 'state_update' || msg.type === 'init') updateDashboard(msg.data);
       } catch (_) {}
     };
-    ws.onerror = () => {};
+    ws.onerror = () => { pollREST(); };
     ws.onclose = () => {
       const pill = $('livePill');
       const label = pill?.querySelector('.live-pill-label') || pill;
