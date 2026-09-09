@@ -1,4 +1,5 @@
 const { app, BrowserWindow, Tray, Menu, ipcMain, dialog, shell, nativeImage, screen } = require('electron');
+const { autoUpdater } = require('electron-updater');
 const path = require('path');
 const http = require('http');
 const fs = require('fs');
@@ -79,6 +80,35 @@ try {
         appState = JSON.parse(fs.readFileSync(statePath, 'utf-8'));
     }
 } catch(e) {}
+
+// Auto-updater configuration
+if (app.isPackaged) {
+    autoUpdater.autoDownload = false;
+    autoUpdater.autoInstallOnAppQuit = true;
+}
+
+ipcMain.handle('check-for-updates', async () => {
+    try {
+        if (app.isPackaged) {
+            await autoUpdater.checkForUpdates();
+            return { success: true, message: 'Update found!' };
+        }
+        return { success: true, message: 'Development mode - no auto-update' };
+    } catch (e) {
+        return { success: false, message: e.message };
+    }
+});
+
+ipcMain.handle('install-update', () => {
+    try {
+        if (app.isPackaged) {
+            autoUpdater.quitAndInstall();
+        }
+        return { success: true };
+    } catch (e) {
+        return { success: false, message: e.message };
+    }
+});
 
 function createWindow(loadPath = '/') {
     if (mainWindow && !mainWindow.isDestroyed()) {
