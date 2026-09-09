@@ -1,8 +1,13 @@
+import warnings
+warnings.filterwarnings("ignore", category=DeprecationWarning)
+
 """
 VERTEX AI TRADER - Dashboard Server
 Exposes REST API + WebSocket for real-time dashboard updates.
 Demo $40 account is shaped identically to live money on the UI.
 """
+import warnings
+warnings.filterwarnings("ignore", category=DeprecationWarning)
 import asyncio
 import json
 import logging
@@ -84,6 +89,9 @@ def _compose_dashboard_payload() -> dict[str, Any]:
         }
     account = state.get("account") or {}
     equity = float(account.get("total_equity", account.get("totalEquity", 0)) or 0)
+    total_margin = float(account.get("total_margin", 0) or 0)
+    available = float(account.get("available_balance", account.get("availBal", 0)) or 0)
+    total_unrealized = round(equity - total_margin - available, 4)
 
     # Agent already throttles/compacts equity_history — don't re-append every poll.
     hist = [
@@ -118,6 +126,7 @@ def _compose_dashboard_payload() -> dict[str, Any]:
 
     state["equity_history"] = dashboard_state["equity_history"]
     state["closed_trades_48h"] = dashboard_state["closed_trades_48h"]
+    state["unrealized_pnl"] = total_unrealized
     state["sync_insights"] = insights
     return state
 
@@ -225,3 +234,8 @@ def run_dashboard(host: str = "127.0.0.1", port: int = 18080):
 
     logger.info("Dashboard server starting at http://%s:%d", host, port)
     uvicorn.Server(uvicorn.Config(app, host=host, port=port, log_level="warning")).run()
+
+
+if __name__ == "__main__":
+    import uvicorn
+    uvicorn.run(app, host="127.0.0.1", port=18080)
